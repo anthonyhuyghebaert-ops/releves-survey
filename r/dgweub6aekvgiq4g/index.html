@@ -1245,6 +1245,7 @@ function answer() {
       o.arrivee = r.cm || ''; o.points = (r.cm === 'vue' || r.cm === 'supposee') && e.photo ? (r.pts || []).map(function (q) { return { photo: e.photo, x: q.x, y: q.y }; }) : [];
     }
     if (r.n) o.remarque = r.n;
+    if (e.genre === 'question' && ttNA(e)) { o.impossible = true; o.raison = 'Sans objet pour ce totem'; }
     out.reponses[e.id] = o;
   });
   DATA.zones.forEach(function (z) { var t = (R.zones[z.id] || {}).r; if (t) out.zones[z.id] = { ref: z.code, remarque: t }; });
