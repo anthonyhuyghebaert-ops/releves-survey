@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Aperçu iPhone du relevé</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:12px;background:#F1F1F0;color:#0F0D0C;font-family:Arial,Helvetica,sans-serif;display:flex;flex-wrap:wrap;gap:24px;justify-content:center;align-items:flex-start}
+.slot{flex:none;position:relative}
+.tel{position:absolute;left:0;top:0;width:414px;height:868px;background:#0F0D0C;padding:12px;border-radius:48px;transform-origin:0 0}
+.tel iframe{display:block;width:390px;height:844px;border:0;border-radius:38px;background:#fff}
+.side{max-width:340px;padding-top:12px;font-size:15px;line-height:1.45}
+.side h1{font-size:30px;line-height:1;margin:0 0 10px;letter-spacing:-.02em}
+.side h1 b{color:#E85E10}
+.side p{margin:0 0 10px}
+.side a,.side button{font:inherit;font-weight:700;display:inline-block;margin:4px 6px 4px 0;padding:10px 14px;border:1px solid #0F0D0C;background:#fff;color:#0F0D0C;text-decoration:none;cursor:pointer}
+.side a:focus-visible,.side button:focus-visible{outline:3px solid #E85E10;outline-offset:2px}
+.err{color:#D4121E;font-weight:700}
+</style>
+</head>
+<body>
+<div class="slot" id="slot"><div class="tel" id="tel"><iframe id="f" title="Formulaire du poseur, aperçu au format iPhone 390 × 844"></iframe></div></div>
+<div class="side">
+<h1>Aperçu<br><b>iPhone.</b></h1>
+<p id="info">Le formulaire du poseur, à la taille d'un iPhone (390 × 844 points), en mode essai.</p>
+<p>En mode essai, rien n'est obligatoire. Si tu appuies sur « Envoyer le relevé », un relevé marqué ESSAI part vraiment dans Google Drive.</p>
+<p><button type="button" id="re">Recharger l'aperçu</button><a id="ouvrir" target="_blank" rel="noopener">Ouvrir seul, en mode essai</a></p>
+</div>
+<script>
+(function(){
+  var m=/[?&]l=([a-z2-7]{16})(?:&|$)/.exec(location.search),f=document.getElementById('f');
+  function fit(){var s=Math.min(1,(window.innerWidth-24)/414,(window.innerHeight-24)/868);if(s<0.35)s=0.35;var t=document.getElementById('tel'),o=document.getElementById('slot');t.style.transform='scale('+s+')';o.style.width=Math.round(414*s)+'px';o.style.height=Math.round(868*s)+'px';}
+  window.addEventListener('resize',fit);fit();
+  if(!m){document.getElementById('info').className='err';document.getElementById('info').textContent='Lien incomplet : ouvre cet aperçu depuis la carte de la fiche, dans le générateur.';document.getElementById('ouvrir').hidden=true;return;}
+  var url='r/'+m[1]+'/?essai=1';
+  f.src=url;document.getElementById('ouvrir').href=url;
+  document.getElementById('re').onclick=function(){f.src=url;};
+})();
+</script>
+</body>
+</html>
