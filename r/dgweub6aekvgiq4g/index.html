@@ -122,6 +122,19 @@ input:focus,textarea:focus,button:focus-visible{outline:3px solid var(--or);outl
 .ttv{font:inherit;font-size:15px;font-weight:600;line-height:1.2;text-align:center;border:2px solid #DADADA;background:#fff;color:#0F0D0C;padding:6px 6px 10px;cursor:pointer;min-height:48px}
 .ttv svg{display:block;width:100%;height:100px;margin-bottom:4px}
 .tth{margin:0 0 2px}
+.back{background:#fff;border:3px solid #E85E10;padding:14px;margin:0 0 18px}
+.back b{display:block;font-size:20px;line-height:1.15}
+.back span{display:block;margin:6px 0 2px;color:#6E655C}
+.back .notok{margin-top:10px}
+.stop{background:#0F0D0C;color:#fff;font-size:22px;font-weight:800;letter-spacing:-.01em;padding:14px 16px;margin:6px 0 14px;border-left:10px solid #E85E10}
+.h1x{font-size:46px;line-height:.95}
+.lead2{font-size:22px;font-weight:600;margin:10px 0 6px}
+.chk3{list-style:none;margin:0 0 14px;padding:0}
+.chk3 li{font-size:24px;font-weight:800;padding:10px 0 10px 34px;border-bottom:1px solid #DADADA;position:relative}
+.chk3 li:before{content:"";position:absolute;left:4px;top:19px;width:16px;height:16px;background:#E85E10}
+.ttx{border-style:dashed}
+.ttx svg{height:100px}
+.fx{font-size:16px;color:#0F0D0C}
 .notok{background:#E85E10;border-color:#E85E10;color:#fff;min-height:58px;font-size:19px;margin-top:16px}
 .ft.ftq{font-size:27px;font-weight:800;line-height:1.08;letter-spacing:-.02em}
 .ft.ftq .code{margin-top:3px}
@@ -221,6 +234,7 @@ function status(e) {
   if (e.genre === 'cote') return r.nm || ttNA(e) ? 'skip' : (r.v != null && r.v !== '' && num(r.v) != null) ? 'done' : '';
   if (e.genre === 'photo') return r.imp ? 'skip' : SHOTS[e.id] ? 'done' : (r.prise ? 'lost' : '');
   if (e.genre === 'question') {
+    if (e.totem && r.np && r.rs === '\u00c7a ne correspond pas' && !String(r.p || '').trim()) return '';
     if (r.np || ttNA(e)) return 'skip';
     if (e.attendu === 'schema') return SHOTS[e.id] ? 'done' : (r.prise ? 'lost' : '');
     if (e.attendu === 'texte') return String(r.p || '').trim() ? 'done' : '';
@@ -622,6 +636,7 @@ function ttState(z, over) {
 /* cote du totem sans objet d'apr\u00e8s les r\u00e9ponses : montant et retrait n'existent que sur un cadre */
 function ttNA(e) {
   if (!e || !e.zone) return false;
+  if (e.totem === 'trav') { var np1 = ''; e.zone.elements.forEach(function (x) { if (x.totem === 'npan') { var r1 = R.rep[x.id] || {}, i1 = (x.choix || []).indexOf(r1.r); if (i1 >= 0) np1 = x.valeurs[i1]; } }); return np1 === '1'; }
   if (e.totemSchema) { var nf = 0; e.zone.elements.forEach(function (x) { if (x.totem === 'faces') { var rr = R.rep[x.id] || {}, ii = (x.choix || []).indexOf(rr.r); if (ii >= 0) nf = Number(x.valeurs[ii]); } }); return nf < 3; }
   if (e.genre === 'cote' && !e.totemCote) return !!e.zone.totem && !!e.photo && ttMode(e.zone) !== 'photo';
   if (!e.totemCote) return false; if (ttMode(e.zone) === 'photo') return true; var s = ttState(e.zone);
@@ -678,7 +693,7 @@ function field(e) {
     if (e.consigne) h += '<p class="cons">' + esc(e.consigne) + '</p>';
     if (SHOTS[e.id]) h += '<img class="shot" alt="Photo ' + e.numero + ' prise" src="' + SHOTS[e.id] + '">';
     else if (r.prise && !r.imp) h += '<p class="note err">La photo prise n\u2019a pas \u00e9t\u00e9 conserv\u00e9e (page ferm\u00e9e). Reprends-la.</p>';
-    h += '<div class="row"><label class="btn btn-ink' + (r.imp ? '' : '') + '" style="flex:1 1 220px">' + (SHOTS[e.id] ? 'Reprendre la photo' : 'Prendre la photo') + '<input type="file" accept="image/*" capture="environment" data-shot="' + id + '" hidden' + (r.imp ? ' disabled' : '') + '></label>';
+    h += '<div class="row"><label class="btn btn-ink' + (r.imp ? '' : '') + '" style="flex:1 1 220px">' + (SHOTS[e.id] ? 'Reprendre la photo' : 'Prendre la photo') + '<input type="file" accept="image/*" capture="environment" data-shot="' + id + '" hidden' + (r.imp ? ' disabled' : '') + '></label><label class="btn" style="flex:1 1 220px">Choisir dans mes photos<input type="file" accept="image/*" data-shot="' + id + '" hidden' + (r.imp ? ' disabled' : '') + '></label>';
     h += '<button type="button" class="btn" data-t="' + id + ':imp" aria-pressed="' + (r.imp ? 'true' : 'false') + '">Photo impossible</button></div>';
     if (!OBLIGATOIRE) h += '<div class="row"><button type="button" class="btn sm tsk" data-ts="' + id + '">Passer cette photo (essai)</button></div>';
     if (r.imp) h += reason(e, r);
@@ -688,7 +703,7 @@ function field(e) {
       h += '<p class="cons">Fais le sch\u00e9ma sur papier, cote-le, puis prends-le en photo.</p>';
       if (SHOTS[e.id]) h += '<img class="shot" alt="Photo du sch\u00e9ma" src="' + SHOTS[e.id] + '">';
       else if (r.prise && !r.np) h += '<p class="note err">La photo du sch\u00e9ma n\u2019a pas \u00e9t\u00e9 conserv\u00e9e (page ferm\u00e9e). Reprends-la.</p>';
-      h += '<div class="row"><label class="btn btn-ink" style="flex:1 1 220px">' + (SHOTS[e.id] ? 'Reprendre la photo du sch\u00e9ma' : 'Photographier le sch\u00e9ma') + '<input type="file" accept="image/*" capture="environment" data-shot="' + id + '" hidden' + (r.np ? ' disabled' : '') + '></label></div>';
+      h += '<div class="row"><label class="btn btn-ink" style="flex:1 1 220px">' + (SHOTS[e.id] ? 'Reprendre la photo du sch\u00e9ma' : 'Photographier le sch\u00e9ma') + '<input type="file" accept="image/*" capture="environment" data-shot="' + id + '" hidden' + (r.np ? ' disabled' : '') + '></label><label class="btn" style="flex:1 1 220px">Choisir dans mes photos<input type="file" accept="image/*" data-shot="' + id + '" hidden' + (r.np ? ' disabled' : '') + '></label></div>';
       h += '<label class="f" for="p-' + id + '">Pr\u00e9cisions (facultatif)</label><textarea id="p-' + id + '" data-f="' + id + ':p">' + esc(r.p || '') + '</textarea>';
     } else if (e.totemOk) {
       h += '<div class="ttd ttok">' + ttPhoto(e.zone) + '<div class="ttm"><svg data-tt="zone|' + esc(e.zone.id) + '" role="img" aria-label="Dessin du totem d\u2019apr\u00e8s tes r\u00e9ponses"></svg><span>D\u2019apr\u00e8s tes r\u00e9ponses</span></div></div>';
@@ -696,7 +711,11 @@ function field(e) {
     } else if (e.attendu === 'choix' && e.totem) {
       h += '<p class="hint tth">Touche le dessin qui ressemble. La pi\u00e8ce concern\u00e9e est en orange.</p><div class="ttc">';
       (e.choix || []).forEach(function (cl, ci) { h += '<button type="button" class="ttv" data-ch="' + id + ':' + ci + '" aria-pressed="' + (r.r === cl && !r.np ? 'true' : 'false') + '"><svg data-tt="opt|' + id + '|' + ci + '" aria-hidden="true"></svg>' + esc(cl) + '</button>'; });
-      h += '</div><div class="row">';
+      var nc = r.np && r.rs === '\u00c7a ne correspond pas';
+      h += '<button type="button" class="ttv ttx" data-tx="' + id + '" aria-pressed="' + (nc ? 'true' : 'false') + '"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="30" fill="none" stroke="#D4121E" stroke-width="7"/><line x1="29" y1="71" x2="71" y2="29" stroke="#D4121E" stroke-width="7"/></svg>\u00c7a ne correspond pas</button>';
+      h += '</div>';
+      if (nc) h += '<label class="f fx" for="p-' + id + '">Explique-moi comment c\u2019est fait</label><textarea id="p-' + id + '" data-f="' + id + ':p" placeholder="En quelques mots">' + esc(r.p || '') + '</textarea>';
+      h += '<div class="row">';
       ['Je ne sais pas', 'Je ne comprends pas la question'].forEach(function (x) { h += '<button type="button" class="btn sm" data-tn="' + id + ':' + esc(x) + '" aria-pressed="' + (r.np && r.rs === x ? 'true' : 'false') + '">' + esc(x) + '</button>'; });
       h += '</div>';
     } else if (e.attendu === 'choix') {
@@ -768,6 +787,15 @@ document.getElementById('nav').addEventListener('click', function (ev) { var b =
 function zoneCount(z) { var d = 0; z.elements.forEach(function (e) { if (isDone(e)) d++; }); return d; }
 function render(keepScroll) {
   var s = STEPS[cur], h = '', y = window.scrollY;
+  if (backOn) {
+    var nb0 = nbFaits();
+    app.innerHTML = '<p class="eyebrow">Relev\u00e9 de cotes \u00b7 ' + esc(F.pr) + '</p><h1>Tu as d\u00e9j\u00e0<br><em>commenc\u00e9.</em></h1>' +
+      '<p class="lead2">' + (R.poseur && R.poseur.nom ? esc(R.poseur.nom) + ', ' : '') + nb0 + ' point' + (nb0 > 1 ? 's' : '') + ' sur ' + ALL.length + ' d\u00e9j\u00e0 renseign\u00e9' + (nb0 > 1 ? 's' : '') + '.</p>' +
+      '<div class="note">Tout ce que tu as saisi est gard\u00e9 sur ce t\u00e9l\u00e9phone. Tu reprends o\u00f9 tu veux, m\u00eame avec tes notes papier, puis tu envoies.</div>' +
+      '<button type="button" class="btn btn-block notok" data-back="1">OK, je compl\u00e8te mon relev\u00e9</button>';
+    var nx0 = document.getElementById('b-next'); nx0.hidden = false; nx0.textContent = 'Je compl\u00e8te mon relev\u00e9 \u2192';
+    window.scrollTo(0, 0); return;
+  }
   if (s.t === 'intro' && noteOn) {
     app.innerHTML = '<p class="eyebrow">Avant de commencer</p><h1>Papier ou<br><em>t\u00e9l\u00e9phone.</em></h1>' +
       '<p>Si cette application ne te convient pas sur place, tu peux prendre tes notes sur la <b>fiche papier</b> : elle est toujours fournie.</p>' +
@@ -776,6 +804,8 @@ function render(keepScroll) {
     navLabel(); window.scrollTo(0, 0); return;
   }
   if (s.t === 'intro') {
+    var nbd = started() ? nbFaits() : 0;
+    if (nbd && !R.envoye) h += '<div class="back"><b>Tu as d\u00e9j\u00e0 commenc\u00e9 ce relev\u00e9' + (R.poseur && R.poseur.nom ? ', ' + esc(R.poseur.nom) : '') + '.</b><span>' + nbd + ' point' + (nbd > 1 ? 's' : '') + ' sur ' + ALL.length + ' d\u00e9j\u00e0 renseign\u00e9' + (nbd > 1 ? 's' : '') + ', gard\u00e9s sur ce t\u00e9l\u00e9phone.</span><button type="button" class="btn btn-block notok" data-back="1">OK, je compl\u00e8te mon relev\u00e9</button></div>';
     h += '<p class="eyebrow">Relev\u00e9 de cotes \u00b7 ' + esc(F.pr) + ' \u00b7 fiche v' + F.version + '</p><h1>' + esc(F.enseigne || F.dossier) + '<br><em>' + esc(F.site || 'site \u00e0 confirmer') + '.</em></h1>';
     h += '<p>' + esc(F.adresse || 'Adresse \u00e0 confirmer') + (F.date ? '<br>Relev\u00e9 pr\u00e9vu : ' + esc(F.date) : '') + '</p>';
     h += '<div class="note">Le relev\u00e9 se fait <b>zone par zone</b> : ' + DATA.zones.length + ' zone' + (DATA.zones.length > 1 ? 's' : '') + ', ' + ALL.length + ' points \u00e0 renseigner. Toutes les cotes sont en <b>' + esc(U) + '</b>. Aucune dimension n\u2019est mesur\u00e9e sur photo : tout se rel\u00e8ve sur place. <b>Seul le relev\u00e9 saisi ici est valid\u00e9</b> (les informations compl\u00e9mentaires s\u2019envoient en photos) : un relev\u00e9 incomplet n\u2019est pas valid\u00e9.' + (F.envoiPhotos ? ' Photos suppl\u00e9mentaires : par ' + esc(F.envoiPhotos) + '.' : '') + '</div>';
@@ -823,10 +853,12 @@ function render(keepScroll) {
       h += '</ul>';
     }
   } else if (s.t === 'el' && ttGate(s.e)) {
-    app.innerHTML = '<p class="eyebrow">Zone Totem</p><h1>Regarde d\u2019abord<br><em>le totem.</em></h1>' +
-      '<p>Mets-toi devant le totem et regarde comment il est fabriqu\u00e9 : faces, poteaux, fixation au sol.</p>' +
-      '<div class="note"><b>Pas besoin de l\u2019\u00e9chelle ni de la nacelle pour l\u2019instant.</b> Je te guide : d\u2019abord quelques questions en images, les mesures viennent ensuite.</div>' +
-      '<button type="button" class="btn btn-block notok" data-okt="1">C\u2019est bon, j\u2019ai compris</button>';
+    app.innerHTML = '<p class="eyebrow">Zone Totem \u00b7 avant de commencer</p>' +
+      '<div class="stop">Ne mesure rien pour l\u2019instant.</div>' +
+      '<h1 class="h1x">Mets-toi devant<br><em>le totem.</em></h1>' +
+      '<p class="lead2">Regarde bien comment il est fabriqu\u00e9 :</p>' +
+      '<ul class="chk3"><li>ses faces</li><li>ses poteaux</li><li>sa fixation au sol</li></ul>' +
+      '<div class="note"><b>Laisse l\u2019\u00e9chelle et la nacelle.</b> Je te guide avec des images, un appui par r\u00e9ponse. Les mesures viennent apr\u00e8s.</div>';
     navLabel(); window.scrollTo(0, 0); return;
   } else if (s.t === 'el') {
     var e = s.e;
@@ -877,6 +909,10 @@ var TT_VU = 'releve-survey:totem-compris';
 function ttSeen() { try { return localStorage.getItem(TT_VU) === '1'; } catch (e) { return !!R.okt; } }
 function ttAck() { R.okt = true; try { localStorage.setItem(TT_VU, '1'); } catch (e) { /* gard\u00e9 dans le relev\u00e9 */ } save(); }
 function ttGate(e) { return NOTE && !!e && e.totem === 'faces' && !isDone(e) && !ttSeen() && !R.okt; }
+/* retour sur un relev\u00e9 d\u00e9j\u00e0 commenc\u00e9 (m\u00eame t\u00e9l\u00e9phone) : on propose d'abord de le compl\u00e9ter */
+var backOn = false;
+function started() { return Object.keys(R.rep || {}).some(function (k) { var r = R.rep[k]; return !!r && !!(r.v || r.r || r.np || r.nm || r.imp || r.p || (r.pts && r.pts.length)); }); }
+function nbFaits() { return ALL.filter(function (e) { return isDone(e) && !ttNA(e); }).length; }
 /* page interm\u00e9diaire, une fois : la fiche papier reste possible pour les notes, mais le relev\u00e9 se transmet par ces \u00e9crans */
 var noteOn = false, NOTE = !navigator.webdriver;
 function noteGate() { if (!NOTE || R.okp) return true; if (noteOn) { R.okp = true; noteOn = false; save(); return true; } noteOn = true; render(); return false; }
@@ -983,6 +1019,7 @@ function tunnelNext() {
 /* reprise des points mis de c\u00f4t\u00e9 d'une zone */
 function resume(z) { laterIn(z).forEach(function (e) { delete R.later[e.id]; R.second[e.id] = 1; }); save(); var td = todo(z); if (td.length) go(findStep('el', td[0].id)); else go(findStep('rem', z.id)); }
 function goNext() {
+  if (backOn) { backOn = false; R.okp = true; save(); selId = null; go(findStep('start')); return; }
   if (!WIDE && STEPS[cur].t === 'el' && ttGate(STEPS[cur].e)) { ttAck(); render(); return; }
   if (!WIDE) { tunnelNext(); return; }
   var s = STEPS[cur], z = stepZone(s), from = s.t === 'el' ? s.e : (WIDE && selId ? ELS[selId] : null);
@@ -1004,11 +1041,11 @@ function navLabel() {
   if (!WIDE) {
     if (s.t === 'intro') lab = 'Commencer \u2192';
     else if (s.t === 'start') { td = DATA.zones.filter(function (x) { return todo(x).length; }); lab = td.length ? (ALL.some(isDone) ? 'Continuer par ' : 'Commencer par ') + td[0].code + ' \u2192' : target(null).lab; }
-    else if (s.t === 'el' && ttGate(s.e)) lab = 'J\u2019ai compris \u2192';
+    else if (s.t === 'el' && ttGate(s.e)) lab = 'C\u2019est bon, j\u2019ai compris \u2192';
     else if (s.t === 'el') lab = isDone(s.e) ? 'OK \u00b7 suivant \u2192' : R.second[s.e.id] ? '\u00c0 renseigner' : 'Plus tard \u2192';
     else if (s.t === 'zone') { td = todo(z); lab = td.length ? (zoneCount(z) ? 'Continuer la zone \u2192' : 'Commencer la zone \u2192') : laterIn(z).length ? 'Reprendre les points mis de c\u00f4t\u00e9 \u2192' : 'Suivant \u2192'; }
     else if (s.t === 'rem') lab = target(z).lab;
-    nx.hidden = s.t === 'fin'; nx.textContent = lab; nx.classList.toggle('blink', /^Commencer/.test(lab) && (s.t !== 'intro' || !needCam() || R.cam === 'ok' || R.cam === 'skip'));
+    nx.hidden = s.t === 'fin'; nx.textContent = lab; nx.classList.toggle('blink', /^Commencer|compris/.test(lab) && (s.t !== 'intro' || !needCam() || R.cam === 'ok' || R.cam === 'skip'));
     document.getElementById('b-prev').disabled = cur === 0;
     return;
   }
@@ -1035,7 +1072,7 @@ app.addEventListener('input', function (ev) {
   var card = t.closest('[data-card]'); if (card) card.classList.toggle('ok', isDone(ELS[card.dataset.card]));
 });
 app.addEventListener('click', function (ev) {
-  var b = ev.target.closest('[data-go],[data-t],[data-yn],[data-rs],[data-zone],[data-intro],[data-ok],[data-resume],[data-fin],[data-cm],[data-clr],[data-cant],[data-camko],[data-camskip],[data-ch],[data-tn],[data-ts],[data-okp],[data-okt],#b-send,#b-dl');
+  var b = ev.target.closest('[data-go],[data-t],[data-yn],[data-rs],[data-zone],[data-intro],[data-ok],[data-resume],[data-fin],[data-cm],[data-clr],[data-cant],[data-camko],[data-camskip],[data-ch],[data-tn],[data-ts],[data-okp],[data-okt],[data-tx],[data-back],#b-send,#b-dl');
   if (!b) {
     /* c\u00e2blage : un appui sur la photo pose un rep\u00e8re \u00e0 l'endroit de l'arriv\u00e9e \u00e9lectrique */
     var sv = ev.target.closest && ev.target.closest('svg.view'), ce = WIDE ? (selId ? ELS[selId] : null) : (STEPS[cur].t === 'el' ? STEPS[cur].e : null);
@@ -1053,7 +1090,9 @@ app.addEventListener('click', function (ev) {
     if (ELS[id] && ELS[id].totemOk && !cq.r) cq.r = cv2;
     if (ELS[id] && (ELS[id].totem || ELS[id].totemOk)) { cq.np = false; cq.rs = ''; save(); render(true); if (cq.r && !WIDE && STEPS[cur].t === 'el' && STEPS[cur].e.id === id) setTimeout(function () { if (STEPS[cur].t === 'el' && STEPS[cur].e.id === id && isDone(ELS[id])) goNext(); }, 380); return; }
     save(); render(true); return; }
+  if (d.back) { backOn = false; R.okp = true; save(); selId = null; go(findStep('start')); return; }
   if (d.okt) { ttAck(); render(); return; }
+  if (d.tx) { var qx = rep(d.tx); if (qx.np && qx.rs === '\u00c7a ne correspond pas') { qx.np = false; qx.rs = ''; } else { qx.np = true; qx.rs = '\u00c7a ne correspond pas'; qx.r = ''; } save(); render(true); var tx2 = document.getElementById('p-' + d.tx); if (tx2) { tx2.focus(); if (tx2.scrollIntoView) tx2.scrollIntoView({ block: 'center' }); } return; }
   if (d.okp) { R.okp = true; noteOn = false; save(); selId = null; go(findStep('start')); return; }
   if (d.ts) { var e0 = ELS[d.ts], q0 = rep(d.ts); if (!e0) return; if (e0.genre === 'photo') q0.imp = true; else if (e0.genre === 'cote') q0.nm = true; else q0.np = true; q0.rs = 'Essai'; save(); if (!WIDE && STEPS[cur].t === 'el' && STEPS[cur].e.id === d.ts) { goNext(); return; } render(true); return; }
   if (d.tn) { i = d.tn.indexOf(':'); id = d.tn.slice(0, i); var tq = rep(id), tv = d.tn.slice(i + 1); if (tq.np && tq.rs === tv) { tq.np = false; tq.rs = ''; } else { tq.np = true; tq.rs = tv; tq.r = ''; } save(); if (tq.np && !WIDE && STEPS[cur].t === 'el' && STEPS[cur].e.id === id) { goNext(); return; } render(true); return; }
@@ -1285,6 +1324,7 @@ var onMQ = function () {
 if (wideMQ.addEventListener) wideMQ.addEventListener('change', onMQ); else if (wideMQ.addListener) wideMQ.addListener(onMQ);
 window.addEventListener('beforeunload', function (ev) { if (!idbOk && Object.keys(SHOTS).length) { ev.preventDefault(); ev.returnValue = ''; } });
 start();
+if (NOTE && !R.envoye && started()) { backOn = true; render(); }
 idbOpen(function () { idbLoad(function () { if (idbOk) render(true); }); });
 })();
 </script>
