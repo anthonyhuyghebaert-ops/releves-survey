@@ -122,6 +122,7 @@ input:focus,textarea:focus,button:focus-visible{outline:3px solid var(--or);outl
 .ttv{font:inherit;font-size:15px;font-weight:600;line-height:1.2;text-align:center;border:2px solid #DADADA;background:#fff;color:#0F0D0C;padding:6px 6px 10px;cursor:pointer;min-height:48px}
 .ttv svg{display:block;width:100%;height:100px;margin-bottom:4px}
 .tth{margin:0 0 2px}
+.notok{background:#E85E10;border-color:#E85E10;color:#fff;min-height:58px;font-size:19px;margin-top:16px}
 .ft.ftq{font-size:27px;font-weight:800;line-height:1.08;letter-spacing:-.02em}
 .ft.ftq .code{margin-top:3px}
 .cq{display:grid;gap:8px}
@@ -768,6 +769,13 @@ document.getElementById('nav').addEventListener('click', function (ev) { var b =
 function zoneCount(z) { var d = 0; z.elements.forEach(function (e) { if (isDone(e)) d++; }); return d; }
 function render(keepScroll) {
   var s = STEPS[cur], h = '', y = window.scrollY;
+  if (s.t === 'intro' && noteOn) {
+    app.innerHTML = '<p class="eyebrow">Avant de commencer</p><h1>Papier ou<br><em>t\u00e9l\u00e9phone.</em></h1>' +
+      '<p>Si cette application ne te convient pas sur place, tu peux prendre tes notes sur la <b>fiche papier</b> : elle est toujours fournie.</p>' +
+      '<div class="note"><b>Mais pour me transmettre le relev\u00e9, tu devras quand m\u00eame remplir les \u00e9crans qui suivent.</b> Seul le relev\u00e9 envoy\u00e9 d\u2019ici est valid\u00e9.</div>' +
+      '<button type="button" class="btn btn-block notok" data-okp="1">OK, j\u2019ai compris</button>';
+    navLabel(); window.scrollTo(0, 0); return;
+  }
   if (s.t === 'intro') {
     h += '<p class="eyebrow">Relev\u00e9 de cotes \u00b7 ' + esc(F.pr) + ' \u00b7 fiche v' + F.version + '</p><h1>' + esc(F.enseigne || F.dossier) + '<br><em>' + esc(F.site || 'site \u00e0 confirmer') + '.</em></h1>';
     h += '<p>' + esc(F.adresse || 'Adresse \u00e0 confirmer') + (F.date ? '<br>Relev\u00e9 pr\u00e9vu : ' + esc(F.date) : '') + '</p>';
@@ -859,6 +867,9 @@ function camHelp() {
   else h += '<li>Ouvre cette page sur un t\u00e9l\u00e9phone (iPhone avec Safari, ou Android avec Chrome). Sur ordinateur, le bouton ouvre un choix de fichier.</li><li>Autorise l\u2019appareil photo pour le navigateur dans les r\u00e9glages du t\u00e9l\u00e9phone, puis refais l\u2019essai.</li>';
   return h + '<li>Toujours bloqu\u00e9 ? Appelle ton charg\u00e9 de projet avant de commencer.</li></ol></div>';
 }
+/* page interm\u00e9diaire, une fois : la fiche papier reste possible pour les notes, mais le relev\u00e9 se transmet par ces \u00e9crans */
+var noteOn = false, NOTE = !navigator.webdriver;
+function noteGate() { if (!NOTE || R.okp) return true; if (noteOn) { R.okp = true; noteOn = false; save(); return true; } noteOn = true; render(); return false; }
 function camGate() { if (!needCam() || R.cam === 'ok' || R.cam === 'skip') return true; toast('Fais d\u2019abord l\u2019essai de l\u2019appareil photo, en bas de cette page.'); var b = document.querySelector('[data-camtest]'); if (b && b.closest('label').scrollIntoView) b.closest('label').scrollIntoView({ block: 'center' }); return false; }
 function corrections() {
   var out = [];
@@ -940,7 +951,7 @@ function target(from) {
 function goTarget(t) { selId = null; if (t.again) { delete R.later[t.e.id]; R.second[t.e.id] = 1; save(); } if (t.t === 'zone') go(findStep('zone', t.z.id)); else if (t.t === 'el') go(findStep('el', t.e.id)); else go(STEPS.length - 1); }
 function tunnelNext() {
   var s = STEPS[cur], z = stepZone(s), td;
-  if (s.t === 'intro') { if (camGate()) go(findStep('start')); return; }
+  if (s.t === 'intro') { if (camGate() && noteGate()) go(findStep('start')); return; }
   if (s.t === 'start') { td = DATA.zones.filter(function (x) { return todo(x).length; }); if (td.length) go(findStep('zone', td[0].id)); else goTarget(target(null)); return; }
   if (s.t === 'el') {
     if (!isDone(s.e) && R.second[s.e.id]) { toast('Ce point a d\u00e9j\u00e0 \u00e9t\u00e9 mis de c\u00f4t\u00e9 : renseigne-le, ou touche \u00ab Je ne peux pas \u00bb.'); return; }
@@ -1012,7 +1023,7 @@ app.addEventListener('input', function (ev) {
   var card = t.closest('[data-card]'); if (card) card.classList.toggle('ok', isDone(ELS[card.dataset.card]));
 });
 app.addEventListener('click', function (ev) {
-  var b = ev.target.closest('[data-go],[data-t],[data-yn],[data-rs],[data-zone],[data-intro],[data-ok],[data-resume],[data-fin],[data-cm],[data-clr],[data-cant],[data-camko],[data-camskip],[data-ch],[data-tn],[data-ts],#b-send,#b-dl');
+  var b = ev.target.closest('[data-go],[data-t],[data-yn],[data-rs],[data-zone],[data-intro],[data-ok],[data-resume],[data-fin],[data-cm],[data-clr],[data-cant],[data-camko],[data-camskip],[data-ch],[data-tn],[data-ts],[data-okp],#b-send,#b-dl');
   if (!b) {
     /* c\u00e2blage : un appui sur la photo pose un rep\u00e8re \u00e0 l'endroit de l'arriv\u00e9e \u00e9lectrique */
     var sv = ev.target.closest && ev.target.closest('svg.view'), ce = WIDE ? (selId ? ELS[selId] : null) : (STEPS[cur].t === 'el' ? STEPS[cur].e : null);
@@ -1030,6 +1041,7 @@ app.addEventListener('click', function (ev) {
     if (ELS[id] && ELS[id].totemOk && !cq.r) cq.r = cv2;
     if (ELS[id] && (ELS[id].totem || ELS[id].totemOk)) { cq.np = false; cq.rs = ''; save(); render(true); if (cq.r && !WIDE && STEPS[cur].t === 'el' && STEPS[cur].e.id === id) setTimeout(function () { if (STEPS[cur].t === 'el' && STEPS[cur].e.id === id && isDone(ELS[id])) goNext(); }, 380); return; }
     save(); render(true); return; }
+  if (d.okp) { R.okp = true; noteOn = false; save(); selId = null; go(findStep('start')); return; }
   if (d.ts) { var e0 = ELS[d.ts], q0 = rep(d.ts); if (!e0) return; if (e0.genre === 'photo') q0.imp = true; else if (e0.genre === 'cote') q0.nm = true; else q0.np = true; q0.rs = 'Essai'; save(); if (!WIDE && STEPS[cur].t === 'el' && STEPS[cur].e.id === d.ts) { goNext(); return; } render(true); return; }
   if (d.tn) { i = d.tn.indexOf(':'); id = d.tn.slice(0, i); var tq = rep(id), tv = d.tn.slice(i + 1); if (tq.np && tq.rs === tv) { tq.np = false; tq.rs = ''; } else { tq.np = true; tq.rs = tv; tq.r = ''; } save(); if (tq.np && !WIDE && STEPS[cur].t === 'el' && STEPS[cur].e.id === id) { goNext(); return; } render(true); return; }
   if (d.camko) { R.cam = 'ko'; save(); render(true); return; }
@@ -1122,7 +1134,7 @@ app.addEventListener('click', function (ev) {
 /* ---------- plan ---------- */
 var sheet = document.getElementById('sheet'), sheetIn = document.getElementById('sheet-in');
 document.getElementById('b-plan').addEventListener('click', function () {
-  if (!WIDE) { if (STEPS[cur].t === 'intro' && !camGate()) return; selId = null; go(findStep('start')); return; }
+  if (!WIDE) { if (STEPS[cur].t === 'intro' && (!camGate() || !noteGate())) return; selId = null; go(findStep('start')); return; }
   var h = '<h2>Plan du relev\u00e9</h2><ul class="lst"><li><button type="button" data-plan="intro"><span class="lb">Dossier et poseur</span></button></li>';
   DATA.zones.forEach(function (z) { var d = zoneCount(z), ok = d === z.elements.length; h += '<li><button type="button" data-plan="z:' + esc(z.id) + '"><span class="code' + (ok ? ' done' : '') + '" style="border-radius:0;background:' + (ok ? '' : '#0F0D0C') + '">' + esc(z.code) + '</span><span class="lb">' + esc(z.titre) + '</span><span class="st' + (ok ? ' ok' : '') + '">' + d + ' / ' + z.elements.length + '</span></button></li>'; });
   if (DATA.cablageGeneral) h += '<li><button type="button" data-plan="e:' + esc(DATA.cablageGeneral.id) + '">' + pill(DATA.cablageGeneral) + '<span class="lb">C\u00e2blage et arriv\u00e9es \u00e9lectriques</span><span class="st">' + esc(stText(DATA.cablageGeneral)) + '</span></button></li>';
