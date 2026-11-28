@@ -142,6 +142,7 @@ input:focus,textarea:focus,button:focus-visible{outline:3px solid var(--or);outl
 .ft.ftq .code{margin-top:3px}
 .cq{display:grid;gap:8px}
 .cq .btn{width:100%;min-height:52px;font-size:17px;text-align:left}
+.tb2{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
 .tbar{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#FFF3EC;border:1px dashed #E85E10;padding:6px 8px;margin:0 0 10px;font-size:13px}
 .tsk{border-style:dashed}
 .ttk{display:grid;gap:8px;margin:10px 0 6px}
@@ -894,7 +895,7 @@ function render(keepScroll) {
     if (!ENVOI) h += '<div class="note">Le relev\u00e9 produit deux fichiers : les <b>donn\u00e9es</b> (.json) et un <b>r\u00e9capitulatif</b> (.pdf) avec les photos. Envoie les deux \u00e0 ton charg\u00e9 de projet.</div>';
     h += '<button type="button" class="btn btn-or btn-block" id="b-send"' + (OBLIGATOIRE && fix.length ? ' disabled' : '') + '>' + (sent ? 'Renvoyer le relev\u00e9' : 'Envoyer le relev\u00e9') + '</button><div class="row"><button type="button" class="btn btn-block" id="b-dl">' + (ENVOI ? 'T\u00e9l\u00e9charger une copie' : 'T\u00e9l\u00e9charger les fichiers') + '</button></div><p class="hint" id="send-msg" role="status" style="margin-top:12px"></p>';
   }
-  if (!OBLIGATOIRE && STEPS[cur].t !== 'fin' && STEPS[cur].t !== 'intro') h = '<div class="tbar"><span>Mode essai</span><button type="button" class="btn sm" data-fin="1">C\u2019est bon, je termine mon essai</button></div>' + h;
+  if (!OBLIGATOIRE && STEPS[cur].t !== 'fin' && STEPS[cur].t !== 'intro') h = '<div class="tbar"><span>Mode essai</span><span class="tb2"><button type="button" class="btn sm" data-fill="1">Tout remplir (valeurs bidon)</button><button type="button" class="btn sm" data-fin="1">Je termine mon essai</button></span></div>' + h;
   app.innerHTML = h;
   ttPaint();
   navLabel();
@@ -1087,7 +1088,7 @@ app.addEventListener('input', function (ev) {
   var card = t.closest('[data-card]'); if (card) card.classList.toggle('ok', isDone(ELS[card.dataset.card]));
 });
 app.addEventListener('click', function (ev) {
-  var b = ev.target.closest('[data-go],[data-t],[data-yn],[data-rs],[data-zone],[data-intro],[data-ok],[data-resume],[data-fin],[data-cm],[data-clr],[data-cant],[data-camko],[data-camskip],[data-ch],[data-tn],[data-ts],[data-okp],[data-okt],[data-tx],[data-back],#b-send,#b-dl');
+  var b = ev.target.closest('[data-go],[data-t],[data-yn],[data-rs],[data-zone],[data-intro],[data-ok],[data-resume],[data-fin],[data-cm],[data-clr],[data-cant],[data-camko],[data-camskip],[data-ch],[data-tn],[data-ts],[data-okp],[data-okt],[data-tx],[data-back],[data-fill],#b-send,#b-dl');
   if (!b) {
     /* c\u00e2blage : un appui sur la photo pose un rep\u00e8re \u00e0 l'endroit de l'arriv\u00e9e \u00e9lectrique */
     var sv = ev.target.closest && ev.target.closest('svg.view'), ce = WIDE ? (selId ? ELS[selId] : null) : (STEPS[cur].t === 'el' ? STEPS[cur].e : null);
@@ -1105,6 +1106,17 @@ app.addEventListener('click', function (ev) {
     if (ELS[id] && ELS[id].totemOk && !cq.r) cq.r = cv2;
     if (ELS[id] && (ELS[id].totem || ELS[id].totemOk)) { cq.np = false; cq.rs = ''; save(); render(true); if (cq.r && !WIDE && STEPS[cur].t === 'el' && STEPS[cur].e.id === id) setTimeout(function () { if (STEPS[cur].t === 'el' && STEPS[cur].e.id === id && isDone(ELS[id])) goNext(); }, 380); return; }
     save(); render(true); return; }
+  if (d.fill) {
+    if (!String(R.poseur.nom || '').trim()) R.poseur.nom = 'Essai';
+    [true, false].forEach(function (first) { ALL.forEach(function (e, k) {
+      if ((e.genre === 'question') !== first || isDone(e)) return; var q = rep(e.id);
+      if (e.genre === 'cote') q.v = String(1000 + 10 * k);
+      else if (e.genre === 'photo') { q.imp = true; q.rs = 'Essai'; }
+      else if (e.genre === 'question') { if (e.attendu === 'schema') { q.np = true; q.rs = 'Essai'; } else if (e.attendu === 'texte') q.p = 'Essai'; else if (e.attendu === 'choix') q.r = (e.choix || [])[0] || 'Essai'; else q.r = 'oui'; }
+      else q.cm = 'inconnue';
+    }); });
+    save(); toast('Valeurs bidon saisies partout. Tu peux envoyer.'); selId = null; go(STEPS.length - 1); return;
+  }
   if (d.back) { backOn = false; R.okp = true; save(); selId = null; go(findStep('start')); return; }
   if (d.okt) { ttAck(); render(); return; }
   if (d.tx) { var qx = rep(d.tx); if (qx.np && qx.rs === '\u00c7a ne correspond pas') { qx.np = false; qx.rs = ''; } else { qx.np = true; qx.rs = '\u00c7a ne correspond pas'; qx.r = ''; } save(); render(true); var tx2 = document.getElementById('p-' + d.tx); if (tx2) { tx2.focus(); if (tx2.scrollIntoView) tx2.scrollIntoView({ block: 'center' }); } return; }
