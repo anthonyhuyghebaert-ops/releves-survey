@@ -1,0 +1,325 @@
+{
+ "format": "fiche-survey",
+ "schema": 1,
+ "moteur": 11,
+ "exporteLe": "2026-11-28T17:30:41.066Z",
+ "fiche": {
+  "id": "mwoykrb099sucw",
+  "version": 4,
+  "empreinte": "ed26ff81",
+  "pr": "PR-003108",
+  "dossier": "SOCOO'C - AMIENS - FACADE",
+  "enseigne": "Socoo'C",
+  "enseigneExistante": "",
+  "site": "Amiens",
+  "adresse": "",
+  "date": "",
+  "poseur": "",
+  "priorite": "",
+  "envoiPhotos": "",
+  "photosWeb": false,
+  "lien": "wv52qdefig2mqxxw",
+  "url": "https://anthonyhuyghebaert-ops.github.io/releves-survey/r/wv52qdefig2mqxxw/"
+ },
+ "unite": "mm",
+ "repere": "pixels de la photo d’origine, origine en haut à gauche",
+ "photos": [
+  {
+   "id": "mwoyligddhbom3",
+   "rang": 1,
+   "libelle": "vue 1",
+   "w": 1800,
+   "h": 720
+  }
+ ],
+ "zones": [
+  {
+   "id": "mx0nq4pp38fpzq",
+   "numero": 1,
+   "code": "Z1",
+   "nom": "Façade",
+   "titre": "Façade",
+   "proposee": false,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwoyligddhbom3",
+     "x": 325,
+     "y": 0,
+     "w": 789,
+     "h": 464
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwoylr755krg7p",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z1 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x1": 513,
+      "y1": 215,
+      "x2": 628,
+      "y2": 193
+     }
+    },
+    {
+     "id": "mwoylwit4c7kzt",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z1 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x1": 745,
+      "y1": 172,
+      "x2": 984,
+      "y2": 123
+     }
+    },
+    {
+     "id": "mwozypsyl6k7u0",
+     "genre": "cote",
+     "rang": 3,
+     "code": "L3",
+     "ref": "Z1 · L3",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x1": 904,
+      "y1": 39,
+      "x2": 1053,
+      "y2": 19
+     }
+    },
+    {
+     "id": "mx0npf44lgqcgr",
+     "genre": "cote",
+     "rang": 4,
+     "code": "L4",
+     "ref": "Z1 · L4",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x1": 512,
+      "y1": 294,
+      "x2": 589,
+      "y2": 295
+     }
+    },
+    {
+     "id": "mx0npmyy2yx390",
+     "genre": "cote",
+     "rang": 5,
+     "code": "L5",
+     "ref": "Z1 · L5",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x1": 664,
+      "y1": 140,
+      "x2": 903,
+      "y2": 99
+     }
+    },
+    {
+     "id": "mx0npxli60ed0p",
+     "genre": "cote",
+     "rang": 6,
+     "code": "L6",
+     "ref": "Z1 · L6",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x1": 1078,
+      "y1": 328,
+      "x2": 587,
+      "y2": 317
+     }
+    },
+    {
+     "id": "mwoylp4bghr18l",
+     "genre": "cote",
+     "rang": 7,
+     "code": "H1",
+     "ref": "Z1 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x1": 509,
+      "y1": 124,
+      "x2": 441,
+      "y2": 356
+     }
+    },
+    {
+     "id": "mwoylu2g05wibz",
+     "genre": "cote",
+     "rang": 8,
+     "code": "H2",
+     "ref": "Z1 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x1": 740,
+      "y1": 184,
+      "x2": 736,
+      "y2": 252
+     }
+    },
+    {
+     "id": "mx0npji0vkll8b",
+     "genre": "cote",
+     "rang": 9,
+     "code": "H3",
+     "ref": "Z1 · H3",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x1": 589,
+      "y1": 226,
+      "x2": 557,
+      "y2": 371
+     }
+    },
+    {
+     "id": "mx0nppbvv7azgo",
+     "genre": "cote",
+     "rang": 10,
+     "code": "H4",
+     "ref": "Z1 · H4",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x1": 695,
+      "y1": 175,
+      "x2": 701,
+      "y2": 47
+     }
+    },
+    {
+     "id": "mx0nq1qnspf7j7",
+     "genre": "cote",
+     "rang": 11,
+     "code": "H5",
+     "ref": "Z1 · H5",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x1": 868,
+      "y1": 243,
+      "x2": 861,
+      "y2": 428
+     }
+    },
+    {
+     "id": "mwoylz4jl8r6nx",
+     "genre": "photo",
+     "rang": 12,
+     "code": "Photo 1",
+     "ref": "Z1 · Photo 1",
+     "numero": 1,
+     "libelle": "",
+     "consigne": "Photographier la tranche de l'enseigne pour relever profondeur et matière.",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x": 1023,
+      "y": 166
+     }
+    },
+    {
+     "id": "mwoym0c5qjrco3",
+     "genre": "photo",
+     "rang": 13,
+     "code": "Photo 2",
+     "ref": "Z1 · Photo 2",
+     "numero": 2,
+     "libelle": "",
+     "consigne": "Photographier les huisseries et le schéma pour relever les cotes.",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x": 375,
+      "y": 326
+     }
+    },
+    {
+     "id": "mwoym1fk5bz6r0",
+     "genre": "photo",
+     "rang": 14,
+     "code": "Photo 3",
+     "ref": "Z1 · Photo 3",
+     "numero": 3,
+     "libelle": "",
+     "consigne": "Photographier l'acrotère si possible.",
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x": 442,
+      "y": 146
+     }
+    },
+    {
+     "id": "mwoym4vq1klovq",
+     "genre": "cablage",
+     "rang": 15,
+     "code": "Câblage",
+     "ref": "Z1 · Câblage",
+     "libelle": "Câblage et arrivées électriques",
+     "pointage": true,
+     "champs": [
+      {
+       "id": "a_retenir",
+       "libelle": "À retenir (coffret, passage des câbles…)",
+       "unite": ""
+      }
+     ],
+     "photo": "mwoyligddhbom3",
+     "position": {
+      "x": 702,
+      "y": 178,
+      "w": 337,
+      "h": 84
+     }
+    }
+   ]
+  }
+ ],
+ "cablageGeneral": null
+}

@@ -1,0 +1,1517 @@
+{
+ "format": "fiche-survey",
+ "schema": 1,
+ "moteur": 11,
+ "exporteLe": "2026-11-28T17:30:24.773Z",
+ "fiche": {
+  "id": "mwvv13jryctrg0",
+  "version": 5,
+  "empreinte": "e337aa6a",
+  "pr": "PR-003664",
+  "dossier": "CROMOLOGY - ZOLPAN CHAMBOURCY - SURVEY 2027",
+  "enseigne": "Cromology",
+  "enseigneExistante": "",
+  "site": "Zolpan Chambourcy",
+  "adresse": "43 route de Mantes, 78240 CHAMBOURCY",
+  "date": "",
+  "poseur": "",
+  "priorite": "",
+  "envoiPhotos": "",
+  "photosWeb": false,
+  "lien": "dach2ucxwnwth73q",
+  "url": "https://anthonyhuyghebaert-ops.github.io/releves-survey/r/dach2ucxwnwth73q/"
+ },
+ "unite": "mm",
+ "repere": "pixels de la photo d’origine, origine en haut à gauche",
+ "photos": [
+  {
+   "id": "mwvv1vzpt9dskt",
+   "rang": 1,
+   "libelle": "vue 1",
+   "w": 1076,
+   "h": 839
+  },
+  {
+   "id": "mwvv1w1x195xlx",
+   "rang": 2,
+   "libelle": "vue 2",
+   "w": 1656,
+   "h": 739
+  },
+  {
+   "id": "mwvv1w3ub7kmq1",
+   "rang": 3,
+   "libelle": "vue 3",
+   "w": 1800,
+   "h": 660
+  },
+  {
+   "id": "mwvv1w5l71p1j7",
+   "rang": 4,
+   "libelle": "vue 4",
+   "w": 1329,
+   "h": 689
+  }
+ ],
+ "zones": [
+  {
+   "id": "mx0nr8p9u215we",
+   "numero": 1,
+   "code": "Z1",
+   "nom": "",
+   "titre": "vue 1",
+   "proposee": false,
+   "ensemble": false,
+   "totem": true,
+   "vues": [
+    {
+     "photo": "mwvv1vzpt9dskt",
+     "x": 511,
+     "y": 203,
+     "w": 214,
+     "h": 493
+    }
+   ],
+   "elements": [
+    {
+     "id": "tt-mx0nr8p9u215we-faces",
+     "genre": "question",
+     "rang": 1,
+     "code": "T1",
+     "ref": "Z1 · T1",
+     "numero": 1,
+     "libelle": "Totem : combien de faces ?",
+     "attendu": "choix",
+     "choix": [
+      "1 face",
+      "2 faces",
+      "3 faces",
+      "4 faces ou plus"
+     ],
+     "valeurs": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "totem": "faces"
+    },
+    {
+     "id": "tt-mx0nr8p9u215we-structure",
+     "genre": "question",
+     "rang": 2,
+     "code": "T2",
+     "ref": "Z1 · T2",
+     "numero": 2,
+     "libelle": "Totem : comment est-il construit ?",
+     "attendu": "choix",
+     "choix": [
+      "Cadre + panneau",
+      "Caisson plein",
+      "Mât central"
+     ],
+     "valeurs": [
+      "cadre",
+      "caisson",
+      "mat"
+     ],
+     "totem": "structure"
+    },
+    {
+     "id": "tt-mx0nr8p9u215we-npan",
+     "genre": "question",
+     "rang": 3,
+     "code": "T3",
+     "ref": "Z1 · T3",
+     "numero": 3,
+     "libelle": "Totem : combien de panneaux par face ?",
+     "attendu": "choix",
+     "choix": [
+      "1 panneau",
+      "2 panneaux",
+      "3 panneaux",
+      "4 panneaux ou plus"
+     ],
+     "valeurs": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "totem": "npan"
+    },
+    {
+     "id": "tt-mx0nr8p9u215we-tenue",
+     "genre": "question",
+     "rang": 4,
+     "code": "T4",
+     "ref": "Z1 · T4",
+     "numero": 4,
+     "libelle": "Totem : comment tiennent les panneaux ?",
+     "attendu": "choix",
+     "choix": [
+      "Dans le cadre",
+      "Vissés devant",
+      "Glissés en rail",
+      "Toile tendue",
+      "Face plexi"
+     ],
+     "valeurs": [
+      "feuil",
+      "vis",
+      "rail",
+      "toile",
+      "plexi"
+     ],
+     "totem": "tenue"
+    },
+    {
+     "id": "tt-mx0nr8p9u215we-trav",
+     "genre": "question",
+     "rang": 5,
+     "code": "T5",
+     "ref": "Z1 · T5",
+     "numero": 5,
+     "libelle": "Totem : des traverses entre les panneaux ?",
+     "attendu": "choix",
+     "choix": [
+      "Aucune",
+      "Visibles",
+      "Cachées"
+     ],
+     "valeurs": [
+      "non",
+      "vis",
+      "cach"
+     ],
+     "totem": "trav"
+    },
+    {
+     "id": "tt-mx0nr8p9u215we-npot",
+     "genre": "question",
+     "rang": 6,
+     "code": "T6",
+     "ref": "Z1 · T6",
+     "numero": 6,
+     "libelle": "Totem : combien de poteaux ?",
+     "attendu": "choix",
+     "choix": [
+      "1 poteau",
+      "2 poteaux",
+      "3 poteaux ou plus"
+     ],
+     "valeurs": [
+      "1",
+      "2",
+      "3"
+     ],
+     "totem": "npot"
+    },
+    {
+     "id": "tt-mx0nr8p9u215we-section",
+     "genre": "question",
+     "rang": 7,
+     "code": "T7",
+     "ref": "Z1 · T7",
+     "numero": 7,
+     "libelle": "Totem : forme des poteaux ?",
+     "attendu": "choix",
+     "choix": [
+      "Ronde",
+      "Carrée ou rectangulaire"
+     ],
+     "valeurs": [
+      "ronde",
+      "rect"
+     ],
+     "totem": "section"
+    },
+    {
+     "id": "tt-mx0nr8p9u215we-fix",
+     "genre": "question",
+     "rang": 8,
+     "code": "T8",
+     "ref": "Z1 · T8",
+     "numero": 8,
+     "libelle": "Totem : comment est-il fixé au sol ?",
+     "attendu": "choix",
+     "choix": [
+      "Platines boulonnées",
+      "Massif béton",
+      "Scellé dans le sol",
+      "Fixation non visible"
+     ],
+     "valeurs": [
+      "platine",
+      "massif",
+      "scelle",
+      "inconnu"
+     ],
+     "totem": "fix"
+    },
+    {
+     "id": "tt-mx0nr8p9u215we-ecl",
+     "genre": "question",
+     "rang": 9,
+     "code": "T9",
+     "ref": "Z1 · T9",
+     "numero": 9,
+     "libelle": "Totem : est-il éclairé ?",
+     "attendu": "choix",
+     "choix": [
+      "Pas éclairé",
+      "De l’intérieur",
+      "Par des spots"
+     ],
+     "valeurs": [
+      "non",
+      "int",
+      "spots"
+     ],
+     "totem": "ecl"
+    },
+    {
+     "id": "tt-mx0nr8p9u215we-tete",
+     "genre": "question",
+     "rang": 10,
+     "code": "T10",
+     "ref": "Z1 · T10",
+     "numero": 10,
+     "libelle": "Totem : le haut du totem ?",
+     "attendu": "choix",
+     "choix": [
+      "Capot",
+      "Cadre apparent",
+      "Rien"
+     ],
+     "valeurs": [
+      "capot",
+      "cadre",
+      "rien"
+     ],
+     "totem": "tete"
+    },
+    {
+     "id": "ts-mx0nr8p9u215we",
+     "genre": "question",
+     "rang": 11,
+     "code": "TS",
+     "ref": "Z1 · TS",
+     "numero": 11,
+     "libelle": "Totem à 3 faces ou plus : schéma vu de dessus, coté, à photographier",
+     "attendu": "schema",
+     "choix": [],
+     "totemSchema": true
+    },
+    {
+     "id": "tv-mx0nr8p9u215we",
+     "genre": "question",
+     "rang": 12,
+     "code": "TV",
+     "ref": "Z1 · TV",
+     "numero": 12,
+     "libelle": "Totem : ce dessin ressemble-t-il au totem ?",
+     "attendu": "choix",
+     "choix": [
+      "Oui, c’est bien ça",
+      "Oui, mais je mesure sur la photo",
+      "Non, ce n’est pas ça : je mesure sur la photo"
+     ],
+     "totemOk": true
+    },
+    {
+     "id": "tc-mx0nr8p9u215we-A",
+     "genre": "cote",
+     "rang": 13,
+     "code": "TA",
+     "ref": "Z1 · TA",
+     "type": "Totem",
+     "libelle": "Hauteur du cadre",
+     "consigne": "Du bas du cadre jusqu’en haut, à l’extérieur.",
+     "unite": "mm",
+     "totemCote": "A"
+    },
+    {
+     "id": "tc-mx0nr8p9u215we-B",
+     "genre": "cote",
+     "rang": 14,
+     "code": "TB",
+     "ref": "Z1 · TB",
+     "type": "Totem",
+     "libelle": "Largeur du cadre",
+     "consigne": "D’un bord extérieur à l’autre.",
+     "unite": "mm",
+     "totemCote": "B"
+    },
+    {
+     "id": "tc-mx0nr8p9u215we-C",
+     "genre": "cote",
+     "rang": 15,
+     "code": "TC",
+     "ref": "Z1 · TC",
+     "type": "Totem",
+     "libelle": "Épaisseur du cadre",
+     "consigne": "Le cadre vu de côté, de l’avant à l’arrière.",
+     "unite": "mm",
+     "totemCote": "C"
+    },
+    {
+     "id": "tc-mx0nr8p9u215we-D",
+     "genre": "cote",
+     "rang": 16,
+     "code": "TD",
+     "ref": "Z1 · TD",
+     "type": "Totem",
+     "libelle": "Hauteur sous cadre",
+     "consigne": "Du sol jusqu’au bas du cadre.",
+     "unite": "mm",
+     "totemCote": "D"
+    },
+    {
+     "id": "tc-mx0nr8p9u215we-E",
+     "genre": "cote",
+     "rang": 17,
+     "code": "TE",
+     "ref": "Z1 · TE",
+     "type": "Totem",
+     "libelle": "Largeur du panneau",
+     "consigne": "Le panneau seul, sans le cadre.",
+     "unite": "mm",
+     "totemCote": "E"
+    },
+    {
+     "id": "tc-mx0nr8p9u215we-F",
+     "genre": "cote",
+     "rang": 18,
+     "code": "TF",
+     "ref": "Z1 · TF",
+     "type": "Totem",
+     "libelle": "Hauteur du panneau",
+     "consigne": "Tous les panneaux d’une face, sans le cadre.",
+     "unite": "mm",
+     "totemCote": "F"
+    },
+    {
+     "id": "tc-mx0nr8p9u215we-G",
+     "genre": "cote",
+     "rang": 19,
+     "code": "TG",
+     "ref": "Z1 · TG",
+     "type": "Totem",
+     "libelle": "Largeur du montant",
+     "consigne": "Le montant du cadre vu de face.",
+     "unite": "mm",
+     "totemCote": "G"
+    },
+    {
+     "id": "tc-mx0nr8p9u215we-H",
+     "genre": "cote",
+     "rang": 20,
+     "code": "TH",
+     "ref": "Z1 · TH",
+     "type": "Totem",
+     "libelle": "Retrait du panneau",
+     "consigne": "Du bord avant du cadre jusqu’à la face du panneau.",
+     "unite": "mm",
+     "totemCote": "H"
+    },
+    {
+     "id": "tc-mx0nr8p9u215we-I",
+     "genre": "cote",
+     "rang": 21,
+     "code": "TI",
+     "ref": "Z1 · TI",
+     "type": "Totem",
+     "libelle": "Largeur du poteau",
+     "consigne": "Le poteau vu de face. Si le poteau est rond : son diamètre.",
+     "unite": "mm",
+     "totemCote": "I"
+    },
+    {
+     "id": "tc-mx0nr8p9u215we-J",
+     "genre": "cote",
+     "rang": 22,
+     "code": "TJ",
+     "ref": "Z1 · TJ",
+     "type": "Totem",
+     "libelle": "Profondeur du poteau",
+     "consigne": "Le poteau vu de côté, de l’avant à l’arrière.",
+     "unite": "mm",
+     "totemCote": "J"
+    },
+    {
+     "id": "mwvv27beojd7sc",
+     "genre": "cote",
+     "rang": 23,
+     "code": "L",
+     "ref": "Z1 · L",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1vzpt9dskt",
+     "position": {
+      "x1": 571,
+      "y1": 312,
+      "x2": 663,
+      "y2": 320
+     }
+    },
+    {
+     "id": "mwvv29pxze3ke0",
+     "genre": "cote",
+     "rang": 24,
+     "code": "H",
+     "ref": "Z1 · H",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1vzpt9dskt",
+     "position": {
+      "x1": 657,
+      "y1": 258,
+      "x2": 654,
+      "y2": 656
+     }
+    },
+    {
+     "id": "mwvv2fdjn0da26",
+     "genre": "cote",
+     "rang": 25,
+     "code": "P",
+     "ref": "Z1 · P",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1vzpt9dskt",
+     "position": {
+      "x1": 561,
+      "y1": 493,
+      "x2": 578,
+      "y2": 498
+     }
+    },
+    {
+     "id": "mwvv2mhlobdd0z",
+     "genre": "photo",
+     "rang": 26,
+     "code": "Photo 1",
+     "ref": "Z1 · Photo 1",
+     "numero": 1,
+     "libelle": "",
+     "consigne": "Photographier la fabrication au sol pour savoir comment elle est construite.",
+     "photo": "mwvv1vzpt9dskt",
+     "position": {
+      "x": 571,
+      "y": 658
+     }
+    },
+    {
+     "id": "mwvv2nli856u7l",
+     "genre": "photo",
+     "rang": 27,
+     "code": "Photo 2",
+     "ref": "Z1 · Photo 2",
+     "numero": 2,
+     "libelle": "",
+     "consigne": "Photographier l'éclairage pour avoir plus de précisions.",
+     "photo": "mwvv1vzpt9dskt",
+     "position": {
+      "x": 633,
+      "y": 261
+     }
+    },
+    {
+     "id": "mwvv2s2cf8a7mp",
+     "genre": "question",
+     "rang": 28,
+     "code": "Q1",
+     "ref": "Z1 · Q1",
+     "numero": 1,
+     "libelle": "Bien regarder la fixation au sol et faire un schéma",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwvv1vzpt9dskt",
+     "position": {
+      "x": 632,
+      "y": 653
+     }
+    },
+    {
+     "id": "mwvv3p6fhrhp05",
+     "genre": "cablage",
+     "rang": 29,
+     "code": "Câblage",
+     "ref": "Z1 · Câblage",
+     "libelle": "Câblage et arrivées électriques",
+     "pointage": true,
+     "champs": [
+      {
+       "id": "a_retenir",
+       "libelle": "À retenir (coffret, passage des câbles…)",
+       "unite": ""
+      }
+     ],
+     "photo": "mwvv1vzpt9dskt",
+     "position": {
+      "x": 535,
+      "y": 227,
+      "w": 166,
+      "h": 67
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mwvv1w1x195xlx-0",
+   "numero": 2,
+   "code": "Z2",
+   "nom": "",
+   "titre": "vue 2",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwvv1w1x195xlx",
+     "x": 494,
+     "y": 155,
+     "w": 774,
+     "h": 318
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwvv41ez51v43q",
+     "genre": "cote",
+     "rang": 1,
+     "code": "P1",
+     "ref": "Z2 · P1",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x1": 1185,
+      "y1": 283,
+      "x2": 1186,
+      "y2": 422
+     }
+    },
+    {
+     "id": "mwvv43g2wpshf7",
+     "genre": "cote",
+     "rang": 2,
+     "code": "P2",
+     "ref": "Z2 · P2",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x1": 1066,
+      "y1": 323,
+      "x2": 1187,
+      "y2": 323
+     }
+    },
+    {
+     "id": "mwvv45to48olsq",
+     "genre": "cote",
+     "rang": 3,
+     "code": "P3",
+     "ref": "Z2 · P3",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x1": 1058,
+      "y1": 374,
+      "x2": 946,
+      "y2": 373
+     }
+    },
+    {
+     "id": "mwvv49khf8co9d",
+     "genre": "cote",
+     "rang": 4,
+     "code": "P4",
+     "ref": "Z2 · P4",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x1": 1191,
+      "y1": 282,
+      "x2": 1191,
+      "y2": 227
+     }
+    },
+    {
+     "id": "mwvv4dedvxhxfm",
+     "genre": "cote",
+     "rang": 5,
+     "code": "P5",
+     "ref": "Z2 · P5",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x1": 527,
+      "y1": 267,
+      "x2": 1171,
+      "y2": 249
+     }
+    },
+    {
+     "id": "mwvv4kzem8dgs2",
+     "genre": "cote",
+     "rang": 6,
+     "code": "P6",
+     "ref": "Z2 · P6",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x1": 843,
+      "y1": 352,
+      "x2": 737,
+      "y2": 350
+     }
+    },
+    {
+     "id": "mwvv4n7nmleq85",
+     "genre": "cote",
+     "rang": 7,
+     "code": "P7",
+     "ref": "Z2 · P7",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x1": 730,
+      "y1": 317,
+      "x2": 633,
+      "y2": 318
+     }
+    },
+    {
+     "id": "mwvv4pg39f2jf5",
+     "genre": "cote",
+     "rang": 8,
+     "code": "P8",
+     "ref": "Z2 · P8",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x1": 627,
+      "y1": 360,
+      "x2": 537,
+      "y2": 354
+     }
+    },
+    {
+     "id": "mwvv4sogwtrozd",
+     "genre": "cote",
+     "rang": 9,
+     "code": "P9",
+     "ref": "Z2 · P9",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x1": 729,
+      "y1": 295,
+      "x2": 729,
+      "y2": 416
+     }
+    },
+    {
+     "id": "mwvv7s7e1pnn8y",
+     "genre": "photo",
+     "rang": 10,
+     "code": "Photo 3",
+     "ref": "Z2 · Photo 3",
+     "numero": 3,
+     "libelle": "",
+     "consigne": "Relever les cotes des vitres et épiceries, profondeur du retour, faire schéma.",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x": 912,
+      "y": 393
+     }
+    },
+    {
+     "id": "mwvv7u9sefiae8",
+     "genre": "photo",
+     "rang": 11,
+     "code": "Photo 4",
+     "ref": "Z2 · Photo 4",
+     "numero": 4,
+     "libelle": "",
+     "consigne": "Faire un schéma pour la prise de cotes : vitres et huis.",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x": 1221,
+      "y": 277
+     }
+    },
+    {
+     "id": "mwvv7v4ezzokhc",
+     "genre": "photo",
+     "rang": 12,
+     "code": "Photo 5",
+     "ref": "Z2 · Photo 5",
+     "numero": 5,
+     "libelle": "",
+     "consigne": "Photographier la structure sous plusieurs angles pour comprendre comment elle est montée.",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x": 1111,
+      "y": 202
+     }
+    },
+    {
+     "id": "mwvv7zcvir5kyt",
+     "genre": "photo",
+     "rang": 13,
+     "code": "Photo 6",
+     "ref": "Z2 · Photo 6",
+     "numero": 6,
+     "libelle": "",
+     "consigne": "Photographier la zone pour vérifier si la nacelle ciseaux peut accéder.",
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x": 667,
+      "y": 426
+     }
+    },
+    {
+     "id": "mwvv4y1ihggvqy",
+     "genre": "question",
+     "rang": 14,
+     "code": "Q2",
+     "ref": "Z2 · Q2",
+     "numero": 2,
+     "libelle": "Je ne vois pas ce que c'est de loin, faire un schéma et prendre les cotes (profondeurs, hauteurs, etc.)",
+     "attendu": "schema",
+     "choix": [],
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x": 1026,
+      "y": 287
+     }
+    },
+    {
+     "id": "mwvv6jnnuiqe8w",
+     "genre": "question",
+     "rang": 15,
+     "code": "Q3",
+     "ref": "Z2 · Q3",
+     "numero": 3,
+     "libelle": "Je ne vois pas ce que c'est de loin, faire un schéma et prendre les cotes (profondeurs, hauteurs, etc.)",
+     "attendu": "schema",
+     "choix": [],
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x": 700,
+      "y": 217
+     }
+    },
+    {
+     "id": "mwvv6vm0vfkplq",
+     "genre": "question",
+     "rang": 16,
+     "code": "Q4",
+     "ref": "Z2 · Q4",
+     "numero": 4,
+     "libelle": "Faire un schéma et le coter, ne pas oublier les retraits et les vitres.",
+     "attendu": "schema",
+     "choix": [],
+     "photo": "mwvv1w1x195xlx",
+     "position": {
+      "x": 890,
+      "y": 349
+     }
+    }
+   ]
+  },
+  {
+   "id": "gen-mwvv1w3ub7kmq1",
+   "numero": 3,
+   "code": "Z3",
+   "nom": "",
+   "titre": "vue 3, ensemble",
+   "proposee": false,
+   "ensemble": true,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwvv1w3ub7kmq1",
+     "x": 0,
+     "y": 0,
+     "w": 1800,
+     "h": 660
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwvvbmowzrilbz",
+     "genre": "photo",
+     "rang": 1,
+     "code": "Photo 7",
+     "ref": "Z3 · Photo 7",
+     "numero": 7,
+     "libelle": "",
+     "consigne": "Photographier la partie haute du bâtiment pour voir sa structure.",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x": 1044,
+      "y": 253
+     }
+    },
+    {
+     "id": "mwvvbooliu7l6z",
+     "genre": "photo",
+     "rang": 2,
+     "code": "Photo 8",
+     "ref": "Z3 · Photo 8",
+     "numero": 8,
+     "libelle": "",
+     "consigne": "Photographier l'acrotère en haut du bâtiment, si possible.",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x": 1200,
+      "y": 173
+     }
+    },
+    {
+     "id": "mwvvdlwkik8t0c",
+     "genre": "cablage",
+     "rang": 3,
+     "code": "Câblage",
+     "ref": "Z3 · Câblage",
+     "libelle": "Câblage et arrivées électriques",
+     "pointage": true,
+     "champs": [
+      {
+       "id": "a_retenir",
+       "libelle": "À retenir (coffret, passage des câbles…)",
+       "unite": ""
+      }
+     ],
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x": 624,
+      "y": 274,
+      "w": 773,
+      "h": 126
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mwvv1w3ub7kmq1-0",
+   "numero": 4,
+   "code": "Z4",
+   "nom": "",
+   "titre": "vue 3",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwvv1w3ub7kmq1",
+     "x": 216,
+     "y": 175,
+     "w": 512,
+     "h": 365
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwvv896qr181ts",
+     "genre": "cote",
+     "rang": 1,
+     "code": "P1",
+     "ref": "Z4 · P1",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 252,
+      "y1": 427,
+      "x2": 358,
+      "y2": 431
+     }
+    },
+    {
+     "id": "mwvv8aiicxuti5",
+     "genre": "cote",
+     "rang": 2,
+     "code": "P2",
+     "ref": "Z4 · P2",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 364,
+      "y1": 389,
+      "x2": 431,
+      "y2": 390
+     }
+    },
+    {
+     "id": "mwvv8bzjevluev",
+     "genre": "cote",
+     "rang": 3,
+     "code": "P3",
+     "ref": "Z4 · P3",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 443,
+      "y1": 377,
+      "x2": 441,
+      "y2": 504
+     }
+    },
+    {
+     "id": "mwvv8fgbagr9kb",
+     "genre": "cote",
+     "rang": 4,
+     "code": "P4",
+     "ref": "Z4 · P4",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 444,
+      "y1": 323,
+      "x2": 443,
+      "y2": 373
+     }
+    },
+    {
+     "id": "mwvv8hxsd9d5mo",
+     "genre": "cote",
+     "rang": 5,
+     "code": "P5",
+     "ref": "Z4 · P5",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 463,
+      "y1": 376,
+      "x2": 610,
+      "y2": 374
+     }
+    },
+    {
+     "id": "mwvv8jgwbx3drv",
+     "genre": "cote",
+     "rang": 6,
+     "code": "P6",
+     "ref": "Z4 · P6",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 577,
+      "y1": 361,
+      "x2": 577,
+      "y2": 390
+     }
+    },
+    {
+     "id": "mwvv8l867w9qza",
+     "genre": "cote",
+     "rang": 7,
+     "code": "P7",
+     "ref": "Z4 · P7",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 443,
+      "y1": 286,
+      "x2": 692,
+      "y2": 282
+     }
+    },
+    {
+     "id": "mwvv8nbko0g832",
+     "genre": "cote",
+     "rang": 8,
+     "code": "P8",
+     "ref": "Z4 · P8",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 628,
+      "y1": 211,
+      "x2": 627,
+      "y2": 356
+     }
+    },
+    {
+     "id": "mwvv8qdipvzuo3",
+     "genre": "cote",
+     "rang": 9,
+     "code": "P9",
+     "ref": "Z4 · P9",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 615,
+      "y1": 455,
+      "x2": 644,
+      "y2": 484
+     }
+    },
+    {
+     "id": "mwvvbj7tu9kh9g",
+     "genre": "photo",
+     "rang": 10,
+     "code": "Photo 9",
+     "ref": "Z4 · Photo 9",
+     "numero": 9,
+     "libelle": "",
+     "consigne": "Photographier le bardage pour voir comment il est fait.",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x": 350,
+      "y": 420
+     }
+    },
+    {
+     "id": "mwvvblhdumbwml",
+     "genre": "photo",
+     "rang": 11,
+     "code": "Photo 10",
+     "ref": "Z4 · Photo 10",
+     "numero": 10,
+     "libelle": "",
+     "consigne": "Photographier le bardage et l'enseigne Peinture marquée au-dessus.",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x": 508,
+      "y": 322
+     }
+    },
+    {
+     "id": "mwvvbv27o8pgnf",
+     "genre": "question",
+     "rang": 12,
+     "code": "Q5",
+     "ref": "Z4 · Q5",
+     "numero": 5,
+     "libelle": "Je ne peux pas voir le retour ici, faire un schéma et le coter.",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x": 641,
+      "y": 226
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mwvv1w3ub7kmq1-1",
+   "numero": 5,
+   "code": "Z5",
+   "nom": "",
+   "titre": "vue 3",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwvv1w3ub7kmq1",
+     "x": 737,
+     "y": 146,
+     "w": 256,
+     "h": 169
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwvv90wdiwn7rg",
+     "genre": "cote",
+     "rang": 1,
+     "code": "P1",
+     "ref": "Z5 · P1",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 822,
+      "y1": 182,
+      "x2": 823,
+      "y2": 227
+     }
+    },
+    {
+     "id": "mwvv94yo5sxsb8",
+     "genre": "cote",
+     "rang": 2,
+     "code": "P2",
+     "ref": "Z5 · P2",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 773,
+      "y1": 263,
+      "x2": 823,
+      "y2": 262
+     }
+    },
+    {
+     "id": "mwvv96tsh44jb4",
+     "genre": "cote",
+     "rang": 3,
+     "code": "P3",
+     "ref": "Z5 · P3",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 863,
+      "y1": 233,
+      "x2": 863,
+      "y2": 279
+     }
+    },
+    {
+     "id": "mwvv98z4te8ki6",
+     "genre": "question",
+     "rang": 4,
+     "code": "Q6",
+     "ref": "Z5 · Q6",
+     "numero": 6,
+     "libelle": "Fait au mieux pour prendre les largeurs et hauteurs des vitres et, si possible, la bande verte au-dessus.",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x": 943,
+      "y": 260
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mwvv1w3ub7kmq1-2",
+   "numero": 6,
+   "code": "Z6",
+   "nom": "",
+   "titre": "vue 3",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwvv1w3ub7kmq1",
+     "x": 1304,
+     "y": 209,
+     "w": 385,
+     "h": 335
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwvvd32evra6md",
+     "genre": "cote",
+     "rang": 1,
+     "code": "P1",
+     "ref": "Z6 · P1",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 1340,
+      "y1": 265,
+      "x2": 1545,
+      "y2": 264
+     }
+    },
+    {
+     "id": "mwvvd4z1nvseml",
+     "genre": "cote",
+     "rang": 2,
+     "code": "P2",
+     "ref": "Z6 · P2",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 1485,
+      "y1": 245,
+      "x2": 1487,
+      "y2": 305
+     }
+    },
+    {
+     "id": "mwvvd868j9i6a2",
+     "genre": "cote",
+     "rang": 3,
+     "code": "P3",
+     "ref": "Z6 · P3",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 1458,
+      "y1": 306,
+      "x2": 1461,
+      "y2": 508
+     }
+    },
+    {
+     "id": "mwvvd9nkmfz275",
+     "genre": "cote",
+     "rang": 4,
+     "code": "P4",
+     "ref": "Z6 · P4",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 1519,
+      "y1": 381,
+      "x2": 1550,
+      "y2": 381
+     }
+    },
+    {
+     "id": "mwvvdbjd0jjdjp",
+     "genre": "cote",
+     "rang": 5,
+     "code": "P5",
+     "ref": "Z6 · P5",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 1555,
+      "y1": 449,
+      "x2": 1653,
+      "y2": 450
+     }
+    },
+    {
+     "id": "mwvvde7dl7l1n4",
+     "genre": "cote",
+     "rang": 6,
+     "code": "P6",
+     "ref": "Z6 · P6",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x1": 1606,
+      "y1": 406,
+      "x2": 1607,
+      "y2": 507
+     }
+    },
+    {
+     "id": "mwvvctzii5o3j6",
+     "genre": "question",
+     "rang": 7,
+     "code": "Q7",
+     "ref": "Z6 · Q7",
+     "numero": 7,
+     "libelle": "Je ne peux pas voir le retour ici, faire un schéma et le coter.",
+     "attendu": "schema",
+     "choix": [],
+     "photo": "mwvv1w3ub7kmq1",
+     "position": {
+      "x": 1350,
+      "y": 352
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mwvv1w5l71p1j7-0",
+   "numero": 7,
+   "code": "Z7",
+   "nom": "",
+   "titre": "vue 4",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwvv1w5l71p1j7",
+     "x": 859,
+     "y": 235,
+     "w": 217,
+     "h": 214
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwvve697idqvr8",
+     "genre": "cote",
+     "rang": 1,
+     "code": "P1",
+     "ref": "Z7 · P1",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w5l71p1j7",
+     "position": {
+      "x1": 909,
+      "y1": 346,
+      "x2": 1015,
+      "y2": 365
+     }
+    },
+    {
+     "id": "mwvvezw6cud9v7",
+     "genre": "cote",
+     "rang": 2,
+     "code": "P2",
+     "ref": "Z7 · P2",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwvv1w5l71p1j7",
+     "position": {
+      "x1": 1050,
+      "y1": 330,
+      "x2": 1006,
+      "y2": 330
+     }
+    },
+    {
+     "id": "mwvveroo7lsllo",
+     "genre": "photo",
+     "rang": 3,
+     "code": "Photo 11",
+     "ref": "Z7 · Photo 11",
+     "numero": 11,
+     "libelle": "",
+     "consigne": "Photographier les vitres et huisseries avec leurs codes visibles.",
+     "photo": "mwvv1w5l71p1j7",
+     "position": {
+      "x": 995,
+      "y": 399
+     }
+    },
+    {
+     "id": "mwvveu08xcjssb",
+     "genre": "photo",
+     "rang": 4,
+     "code": "Photo 12",
+     "ref": "Z7 · Photo 12",
+     "numero": 12,
+     "libelle": "",
+     "consigne": "Photographier l'angle pour vérifier l'épaisseur des enseignes en place.",
+     "photo": "mwvv1w5l71p1j7",
+     "position": {
+      "x": 900,
+      "y": 340
+     }
+    },
+    {
+     "id": "mwvveut8luorfi",
+     "genre": "photo",
+     "rang": 5,
+     "code": "Photo 13",
+     "ref": "Z7 · Photo 13",
+     "numero": 13,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwvv1w5l71p1j7",
+     "position": {
+      "x": 981,
+      "y": 276
+     }
+    },
+    {
+     "id": "mwvve9dnwpt7bd",
+     "genre": "question",
+     "rang": 6,
+     "code": "Q8",
+     "ref": "Z7 · Q8",
+     "numero": 8,
+     "libelle": "Faire un schéma et coter les vitres.",
+     "attendu": "schema",
+     "choix": [],
+     "photo": "mwvv1w5l71p1j7",
+     "position": {
+      "x": 944,
+      "y": 409
+     }
+    }
+   ]
+  }
+ ],
+ "cablageGeneral": null
+}

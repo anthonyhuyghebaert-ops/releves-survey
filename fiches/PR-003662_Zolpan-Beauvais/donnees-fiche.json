@@ -2,11 +2,11 @@
  "format": "fiche-survey",
  "schema": 1,
  "moteur": 11,
- "exporteLe": "2026-11-26T19:03:10.071Z",
+ "exporteLe": "2026-11-28T17:31:07.481Z",
  "fiche": {
   "id": "mwvtp7ftc3o4sp",
-  "version": 14,
-  "empreinte": "80bc4f2f",
+  "version": 16,
+  "empreinte": "aa0a40f9",
   "pr": "PR-003662",
   "dossier": "CROMOLOGY - ZOLPAN BEAUVAIS - SURVEY 2027",
   "enseigne": "Cromology",
@@ -48,6 +48,7 @@
    "titre": "vue 1",
    "proposee": false,
    "ensemble": false,
+   "totem": false,
    "vues": [
     {
      "photo": "mwvtrqg21egspu",
@@ -174,7 +175,7 @@
      "ref": "Z1 · Photo 1",
      "numero": 1,
      "libelle": "Là, je ne peux pas voir avec ce plan-là. Comment est faite cette zone ? J'aurais",
-     "consigne": "",
+     "consigne": "Photographier la zone avec cotes des vitres et huisseries, puis le croquis.",
      "photo": "mwvtrqg21egspu",
      "position": {
       "x": 198,
@@ -204,7 +205,7 @@
      "ref": "Z1 · Photo 3",
      "numero": 3,
      "libelle": "Sur cette zone, j'ai besoin de voir comment sont réalisés les spots électriques,",
-     "consigne": "",
+     "consigne": "Photographier les spots et leur raccordement : goulotte ou sortie directe du bardage.",
      "photo": "mwvtrqg21egspu",
      "position": {
       "x": 274,
@@ -238,7 +239,7 @@
      "choix": [],
      "photo": "mwvtrqg21egspu",
      "position": {
-      "x": 223,
+      "x": 224,
       "y": 290
      }
     },
@@ -275,6 +276,7 @@
    "titre": "vue 1",
    "proposee": false,
    "ensemble": false,
+   "totem": false,
    "vues": [
     {
      "photo": "mwvtrqg21egspu",
@@ -329,7 +331,7 @@
      "ref": "Z2 · Photo 5",
      "numero": 5,
      "libelle": "",
-     "consigne": "",
+     "consigne": "Photographier l'ensemble ici pour voir comment c'est monté.",
      "photo": "mwvtrqg21egspu",
      "position": {
       "x": 445,
@@ -344,7 +346,7 @@
      "ref": "Z2 · Photo 6",
      "numero": 6,
      "libelle": "",
-     "consigne": "",
+     "consigne": "Photographier le haut du bâtiment, finition visible, pour savoir si enseigne accrochable.",
      "photo": "mwvtrqg21egspu",
      "position": {
       "x": 804,
@@ -384,13 +386,14 @@
    "titre": "vue 1",
    "proposee": false,
    "ensemble": false,
+   "totem": false,
    "vues": [
     {
      "photo": "mwvtrqg21egspu",
      "x": 366,
      "y": 201,
      "w": 460,
-     "h": 159
+     "h": 158
     }
    ],
    "elements": [
@@ -528,7 +531,7 @@
      "ref": "Z3 · Photo 7",
      "numero": 7,
      "libelle": "",
-     "consigne": "",
+     "consigne": "Photographier l'accès et la bordure pour valider le passage d'une nacelle ciseaux.",
      "photo": "mwvtrqg21egspu",
      "position": {
       "x": 525,
@@ -543,7 +546,7 @@
      "ref": "Z3 · Photo 8",
      "numero": 8,
      "libelle": "",
-     "consigne": "",
+     "consigne": "Photographier l'ensemble, puis le schéma coté des vitres et huisseries.",
      "photo": "mwvtrqg21egspu",
      "position": {
       "x": 636,
@@ -557,13 +560,13 @@
      "code": "Q2",
      "ref": "Z3 · Q2",
      "numero": 2,
-     "libelle": "Regarder la planéité.",
+     "libelle": "Pour la planéité, une nacelle ciseaux suffit-elle ou faut-il une automotrice ?",
      "attendu": "oui_non",
      "choix": [],
      "photo": "mwvtrqg21egspu",
      "position": {
       "x": 590,
-      "y": 346
+      "y": 345
      }
     },
     {
@@ -579,7 +582,7 @@
      "photo": "mwvtrqg21egspu",
      "position": {
       "x": 646,
-      "y": 259
+      "y": 258
      }
     }
    ]
@@ -592,6 +595,7 @@
    "titre": "vue 1, ensemble",
    "proposee": false,
    "ensemble": true,
+   "totem": false,
    "vues": [
     {
      "photo": "mwvtrqg21egspu",
@@ -603,32 +607,17 @@
    ],
    "elements": [
     {
-     "id": "mwvtuma8za9j02",
+     "id": "mwvtuufpqqrhjz",
      "genre": "photo",
      "rang": 1,
      "code": "Photo 9",
      "ref": "Z4 · Photo 9",
      "numero": 9,
      "libelle": "",
-     "consigne": "",
+     "consigne": "Photographier la partie cachée.",
      "photo": "mwvtrqg21egspu",
      "position": {
-      "x": 349,
-      "y": 159
-     }
-    },
-    {
-     "id": "mwvtuufpqqrhjz",
-     "genre": "photo",
-     "rang": 2,
-     "code": "Photo 10",
-     "ref": "Z4 · Photo 10",
-     "numero": 10,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwvtrqg21egspu",
-     "position": {
-      "x": 860,
+      "x": 858,
       "y": 224
      }
     }
@@ -642,6 +631,7 @@
    "titre": "vue 2",
    "proposee": true,
    "ensemble": false,
+   "totem": false,
    "vues": [
     {
      "photo": "mwvtrqhjqypfgk",
@@ -660,7 +650,7 @@
      "ref": "Z5 · L1",
      "type": "Largeur",
      "libelle": "Largeur",
-     "consigne": "",
+     "consigne": "Mesurer la cote extérieure.",
      "unite": "mm",
      "photo": "mwvtrqhjqypfgk",
      "position": {
@@ -678,7 +668,7 @@
      "ref": "Z5 · L2",
      "type": "Largeur",
      "libelle": "Largeur",
-     "consigne": "",
+     "consigne": "Mesurer la cote intérieure.",
      "unite": "mm",
      "photo": "mwvtrqhjqypfgk",
      "position": {
@@ -696,7 +686,7 @@
      "ref": "Z5 · H1",
      "type": "Hauteur",
      "libelle": "Hauteur",
-     "consigne": "",
+     "consigne": "Mesurer la hauteur totale du totem.",
      "unite": "mm",
      "photo": "mwvtrqhjqypfgk",
      "position": {
@@ -714,7 +704,7 @@
      "ref": "Z5 · H2",
      "type": "Hauteur",
      "libelle": "Hauteur",
-     "consigne": "",
+     "consigne": "Mesurer la distance entre la fin du totem intérieur et le sol.",
      "unite": "mm",
      "photo": "mwvtrqhjqypfgk",
      "position": {
@@ -764,11 +754,11 @@
      "id": "mwvtz85115pj71",
      "genre": "photo",
      "rang": 7,
-     "code": "Photo 11",
-     "ref": "Z5 · Photo 11",
-     "numero": 11,
+     "code": "Photo 10",
+     "ref": "Z5 · Photo 10",
+     "numero": 10,
      "libelle": "",
-     "consigne": "",
+     "consigne": "Photographier le scellement du totem au sol pour voir la fixation.",
      "photo": "mwvtrqhjqypfgk",
      "position": {
       "x": 503,
@@ -779,11 +769,11 @@
      "id": "mwvtza6fduszbz",
      "genre": "photo",
      "rang": 8,
-     "code": "Photo 12",
-     "ref": "Z5 · Photo 12",
-     "numero": 12,
+     "code": "Photo 11",
+     "ref": "Z5 · Photo 11",
+     "numero": 11,
      "libelle": "",
-     "consigne": "",
+     "consigne": "Photographier le totem de profil, épaisseur totale à relever.",
      "photo": "mwvtrqhjqypfgk",
      "position": {
       "x": 630,
@@ -794,11 +784,11 @@
      "id": "mwvtzcobgjrdd2",
      "genre": "photo",
      "rang": 9,
-     "code": "Photo 13",
-     "ref": "Z5 · Photo 13",
-     "numero": 13,
+     "code": "Photo 12",
+     "ref": "Z5 · Photo 12",
+     "numero": 12,
      "libelle": "",
-     "consigne": "",
+     "consigne": "Photographier le totem d'ensemble sur plusieurs axes.",
      "photo": "mwvtrqhjqypfgk",
      "position": {
       "x": 549,
@@ -833,7 +823,7 @@
      "choix": [],
      "photo": "mwvtrqhjqypfgk",
      "position": {
-      "x": 613,
+      "x": 612,
       "y": 538
      }
     }
