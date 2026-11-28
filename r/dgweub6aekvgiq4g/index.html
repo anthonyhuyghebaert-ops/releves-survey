@@ -670,7 +670,7 @@ function field(e) {
   var r = rep(e.id), id = esc(e.id), h = '';
   if (e.genre === 'cote') {
     if (e.consigne) h += '<p class="cons">' + esc(e.consigne) + '</p>';
-    h += '<div class="big"><input id="v-' + id + '" aria-label="' + esc(e.libelle) + ', en ' + esc(e.unite || U) + '" type="text" inputmode="decimal" autocomplete="off" placeholder="\u2014" data-f="' + id + ':v" value="' + esc(r.v == null ? '' : r.v) + '"' + (r.nm ? ' disabled' : '') + ' enterkeyhint="done"><span>' + esc(e.unite || U) + '</span>' + (WIDE ? '' : '<button type="button" class="okb" data-ok="1">OK</button>') + '</div>';
+    h += '<div class="big"><input id="v-' + id + '" aria-label="' + esc(e.libelle) + ', en ' + esc(e.unite || U) + '" type="text" inputmode="decimal" autocomplete="off" placeholder="\u2014" data-f="' + id + ':v" value="' + esc(r.v == null ? '' : r.v) + '"' + (r.nm ? ' disabled' : '') + ' enterkeyhint="done"><span>' + esc(e.unite || U) + '</span></div>';
     h += '<div class="row"><button type="button" class="btn sm" data-t="' + id + ':nm" aria-pressed="' + (r.nm ? 'true' : 'false') + '">Cote non mesurable</button></div>';
     if (r.nm) h += reason(e, r);
     if (!WIDE) h += '<label class="f" for="n-' + id + '">Remarque (facultatif)</label><input id="n-' + id + '" type="text" data-f="' + id + ':n" value="' + esc(r.n || '') + '">';
@@ -694,7 +694,6 @@ function field(e) {
       h += '<div class="ttd ttok">' + ttPhoto(e.zone) + '<div class="ttm"><svg data-tt="zone|' + esc(e.zone.id) + '" role="img" aria-label="Dessin du totem d\u2019apr\u00e8s tes r\u00e9ponses"></svg><span>D\u2019apr\u00e8s tes r\u00e9ponses</span></div></div>';
       h += '<div class="ttk">' + (e.choix || []).map(function (cl, ci) { return '<button type="button" class="btn" data-ch="' + id + ':' + ci + '" aria-pressed="' + (r.r === cl ? 'true' : 'false') + '">' + esc(cl) + '</button>'; }).join('') + '</div>';
     } else if (e.attendu === 'choix' && e.totem) {
-      if (e.totem === 'faces') h += '<p class="cons">Mets-toi devant le totem et regarde-le bien. Les cotes arrivent ensuite.</p>';
       h += '<p class="hint tth">Touche le dessin qui ressemble. La pi\u00e8ce concern\u00e9e est en orange.</p><div class="ttc">';
       (e.choix || []).forEach(function (cl, ci) { h += '<button type="button" class="ttv" data-ch="' + id + ':' + ci + '" aria-pressed="' + (r.r === cl && !r.np ? 'true' : 'false') + '"><svg data-tt="opt|' + id + '|' + ci + '" aria-hidden="true"></svg>' + esc(cl) + '</button>'; });
       h += '</div><div class="row">';
@@ -823,6 +822,12 @@ function render(keepScroll) {
       });
       h += '</ul>';
     }
+  } else if (s.t === 'el' && ttGate(s.e)) {
+    app.innerHTML = '<p class="eyebrow">Zone Totem</p><h1>Regarde d\u2019abord<br><em>le totem.</em></h1>' +
+      '<p>Mets-toi devant le totem et regarde comment il est fabriqu\u00e9 : faces, poteaux, fixation au sol.</p>' +
+      '<div class="note"><b>Pas besoin de l\u2019\u00e9chelle ni de la nacelle pour l\u2019instant.</b> Je te guide : d\u2019abord quelques questions en images, les mesures viennent ensuite.</div>' +
+      '<button type="button" class="btn btn-block notok" data-okt="1">C\u2019est bon, j\u2019ai compris</button>';
+    navLabel(); window.scrollTo(0, 0); return;
   } else if (s.t === 'el') {
     var e = s.e;
     h += '<p class="eyebrow">' + (e.zone ? esc(e.zone.code + ' \u00b7 ' + e.zone.titre) + ' \u00b7 ' + e.rang + ' / ' + e.zone.elements.length : 'Toute la fiche') + '</p>';
@@ -867,6 +872,11 @@ function camHelp() {
   else h += '<li>Ouvre cette page sur un t\u00e9l\u00e9phone (iPhone avec Safari, ou Android avec Chrome). Sur ordinateur, le bouton ouvre un choix de fichier.</li><li>Autorise l\u2019appareil photo pour le navigateur dans les r\u00e9glages du t\u00e9l\u00e9phone, puis refais l\u2019essai.</li>';
   return h + '<li>Toujours bloqu\u00e9 ? Appelle ton charg\u00e9 de projet avant de commencer.</li></ol></div>';
 }
+/* avertissement \u00e0 la premi\u00e8re zone Totem : vu une fois pour toutes sur ce t\u00e9l\u00e9phone, tous relev\u00e9s confondus */
+var TT_VU = 'releve-survey:totem-compris';
+function ttSeen() { try { return localStorage.getItem(TT_VU) === '1'; } catch (e) { return !!R.okt; } }
+function ttAck() { R.okt = true; try { localStorage.setItem(TT_VU, '1'); } catch (e) { /* gard\u00e9 dans le relev\u00e9 */ } save(); }
+function ttGate(e) { return NOTE && !!e && e.totem === 'faces' && !isDone(e) && !ttSeen() && !R.okt; }
 /* page interm\u00e9diaire, une fois : la fiche papier reste possible pour les notes, mais le relev\u00e9 se transmet par ces \u00e9crans */
 var noteOn = false, NOTE = !navigator.webdriver;
 function noteGate() { if (!NOTE || R.okp) return true; if (noteOn) { R.okp = true; noteOn = false; save(); return true; } noteOn = true; render(); return false; }
@@ -973,6 +983,7 @@ function tunnelNext() {
 /* reprise des points mis de c\u00f4t\u00e9 d'une zone */
 function resume(z) { laterIn(z).forEach(function (e) { delete R.later[e.id]; R.second[e.id] = 1; }); save(); var td = todo(z); if (td.length) go(findStep('el', td[0].id)); else go(findStep('rem', z.id)); }
 function goNext() {
+  if (!WIDE && STEPS[cur].t === 'el' && ttGate(STEPS[cur].e)) { ttAck(); render(); return; }
   if (!WIDE) { tunnelNext(); return; }
   var s = STEPS[cur], z = stepZone(s), from = s.t === 'el' ? s.e : (WIDE && selId ? ELS[selId] : null);
   if (z && s.t !== 'rem') {
@@ -993,6 +1004,7 @@ function navLabel() {
   if (!WIDE) {
     if (s.t === 'intro') lab = 'Commencer \u2192';
     else if (s.t === 'start') { td = DATA.zones.filter(function (x) { return todo(x).length; }); lab = td.length ? (ALL.some(isDone) ? 'Continuer par ' : 'Commencer par ') + td[0].code + ' \u2192' : target(null).lab; }
+    else if (s.t === 'el' && ttGate(s.e)) lab = 'J\u2019ai compris \u2192';
     else if (s.t === 'el') lab = isDone(s.e) ? 'OK \u00b7 suivant \u2192' : R.second[s.e.id] ? '\u00c0 renseigner' : 'Plus tard \u2192';
     else if (s.t === 'zone') { td = todo(z); lab = td.length ? (zoneCount(z) ? 'Continuer la zone \u2192' : 'Commencer la zone \u2192') : laterIn(z).length ? 'Reprendre les points mis de c\u00f4t\u00e9 \u2192' : 'Suivant \u2192'; }
     else if (s.t === 'rem') lab = target(z).lab;
@@ -1023,7 +1035,7 @@ app.addEventListener('input', function (ev) {
   var card = t.closest('[data-card]'); if (card) card.classList.toggle('ok', isDone(ELS[card.dataset.card]));
 });
 app.addEventListener('click', function (ev) {
-  var b = ev.target.closest('[data-go],[data-t],[data-yn],[data-rs],[data-zone],[data-intro],[data-ok],[data-resume],[data-fin],[data-cm],[data-clr],[data-cant],[data-camko],[data-camskip],[data-ch],[data-tn],[data-ts],[data-okp],#b-send,#b-dl');
+  var b = ev.target.closest('[data-go],[data-t],[data-yn],[data-rs],[data-zone],[data-intro],[data-ok],[data-resume],[data-fin],[data-cm],[data-clr],[data-cant],[data-camko],[data-camskip],[data-ch],[data-tn],[data-ts],[data-okp],[data-okt],#b-send,#b-dl');
   if (!b) {
     /* c\u00e2blage : un appui sur la photo pose un rep\u00e8re \u00e0 l'endroit de l'arriv\u00e9e \u00e9lectrique */
     var sv = ev.target.closest && ev.target.closest('svg.view'), ce = WIDE ? (selId ? ELS[selId] : null) : (STEPS[cur].t === 'el' ? STEPS[cur].e : null);
@@ -1041,6 +1053,7 @@ app.addEventListener('click', function (ev) {
     if (ELS[id] && ELS[id].totemOk && !cq.r) cq.r = cv2;
     if (ELS[id] && (ELS[id].totem || ELS[id].totemOk)) { cq.np = false; cq.rs = ''; save(); render(true); if (cq.r && !WIDE && STEPS[cur].t === 'el' && STEPS[cur].e.id === id) setTimeout(function () { if (STEPS[cur].t === 'el' && STEPS[cur].e.id === id && isDone(ELS[id])) goNext(); }, 380); return; }
     save(); render(true); return; }
+  if (d.okt) { ttAck(); render(); return; }
   if (d.okp) { R.okp = true; noteOn = false; save(); selId = null; go(findStep('start')); return; }
   if (d.ts) { var e0 = ELS[d.ts], q0 = rep(d.ts); if (!e0) return; if (e0.genre === 'photo') q0.imp = true; else if (e0.genre === 'cote') q0.nm = true; else q0.np = true; q0.rs = 'Essai'; save(); if (!WIDE && STEPS[cur].t === 'el' && STEPS[cur].e.id === d.ts) { goNext(); return; } render(true); return; }
   if (d.tn) { i = d.tn.indexOf(':'); id = d.tn.slice(0, i); var tq = rep(id), tv = d.tn.slice(i + 1); if (tq.np && tq.rs === tv) { tq.np = false; tq.rs = ''; } else { tq.np = true; tq.rs = tv; tq.r = ''; } save(); if (tq.np && !WIDE && STEPS[cur].t === 'el' && STEPS[cur].e.id === id) { goNext(); return; } render(true); return; }
