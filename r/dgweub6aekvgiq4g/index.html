@@ -83,7 +83,7 @@ input:focus,textarea:focus,button:focus-visible{outline:3px solid var(--or);outl
 @keyframes blink{0%,100%{background:var(--or);border-color:var(--or)}50%{background:var(--ink);border-color:var(--ink)}}
 @media (prefers-reduced-motion:reduce){.blink{animation:none}}
 .note.ok{border-left:6px solid var(--ok);font-weight:700}
-.cons{margin:0 0 12px;padding:12px 14px;background:var(--ink);color:#fff;font-size:17px;font-weight:600;line-height:1.35}
+.cons{margin:0 0 14px;padding:12px 14px 12px 16px;background:#FFF3EC;color:var(--ink);border-left:10px solid #E85E10;font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-.01em}
 .cm{display:grid;grid-template-columns:1fr;gap:8px;margin:0 0 10px}
 .cm .btn{min-height:56px;text-align:left;justify-content:flex-start}
 .cm .btn[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
@@ -122,6 +122,8 @@ input:focus,textarea:focus,button:focus-visible{outline:3px solid var(--or);outl
 .ttv{font:inherit;font-size:15px;font-weight:600;line-height:1.2;text-align:center;border:2px solid #DADADA;background:#fff;color:#0F0D0C;padding:6px 6px 10px;cursor:pointer;min-height:48px}
 .ttv svg{display:block;width:100%;height:100px;margin-bottom:4px}
 .tth{margin:0 0 2px}
+.shot{background:#E85E10!important;border-color:#E85E10!important;color:#fff!important;min-height:56px;font-size:19px}
+.go2{border-left-color:#39FF14}
 .back{background:#fff;border:3px solid #E85E10;padding:14px;margin:0 0 18px}
 .back b{display:block;font-size:20px;line-height:1.15}
 .back span{display:block;margin:6px 0 2px;color:#6E655C}
@@ -693,7 +695,7 @@ function field(e) {
     if (e.consigne) h += '<p class="cons">' + esc(e.consigne) + '</p>';
     if (SHOTS[e.id]) h += '<img class="shot" alt="Photo ' + e.numero + ' prise" src="' + SHOTS[e.id] + '">';
     else if (r.prise && !r.imp) h += '<p class="note err">La photo prise n\u2019a pas \u00e9t\u00e9 conserv\u00e9e (page ferm\u00e9e). Reprends-la.</p>';
-    h += '<div class="row"><label class="btn btn-ink' + (r.imp ? '' : '') + '" style="flex:1 1 220px">' + (SHOTS[e.id] ? 'Reprendre la photo' : 'Prendre la photo') + '<input type="file" accept="image/*" capture="environment" data-shot="' + id + '" hidden' + (r.imp ? ' disabled' : '') + '></label><label class="btn" style="flex:1 1 220px">Choisir dans mes photos<input type="file" accept="image/*" data-shot="' + id + '" hidden' + (r.imp ? ' disabled' : '') + '></label>';
+    h += '<div class="row"><label class="btn btn-ink shot" style="flex:1 1 220px">' + (SHOTS[e.id] ? 'Reprendre la photo' : 'Prendre la photo') + '<input type="file" accept="image/*" capture="environment" data-shot="' + id + '" hidden' + (r.imp ? ' disabled' : '') + '></label><label class="btn" style="flex:1 1 220px">Choisir dans mes photos<input type="file" accept="image/*" data-shot="' + id + '" hidden' + (r.imp ? ' disabled' : '') + '></label>';
     h += '<button type="button" class="btn" data-t="' + id + ':imp" aria-pressed="' + (r.imp ? 'true' : 'false') + '">Photo impossible</button></div>';
     if (!OBLIGATOIRE) h += '<div class="row"><button type="button" class="btn sm tsk" data-ts="' + id + '">Passer cette photo (essai)</button></div>';
     if (r.imp) h += reason(e, r);
@@ -852,6 +854,13 @@ function render(keepScroll) {
       });
       h += '</ul>';
     }
+  } else if (s.t === 'el' && mesGate(s.e)) {
+    var nm0 = s.e.zone.elements.filter(function (x) { return x.genre === 'cote' && !ttNA(x); }).length;
+    app.innerHTML = '<p class="eyebrow">Zone Totem \u00b7 les mesures</p>' +
+      '<div class="stop go2">C\u2019est bon : tu peux mesurer.</div>' +
+      '<h1 class="h1x">Prends ton \u00e9chelle<br><em>ou la nacelle.</em></h1>' +
+      '<p class="lead2">' + nm0 + ' mesure' + (nm0 > 1 ? 's' : '') + ' \u00e0 prendre, ' + (ttMode(s.e.zone) === 'photo' ? 'montr\u00e9es sur la photo.' : 'une fl\u00e8che rouge \u00e0 la fois sur le dessin.') + '</p>';
+    navLabel(); window.scrollTo(0, 0); return;
   } else if (s.t === 'el' && ttGate(s.e)) {
     app.innerHTML = '<p class="eyebrow">Zone Totem \u00b7 avant de commencer</p>' +
       '<div class="stop">Ne mesure rien pour l\u2019instant.</div>' +
@@ -895,7 +904,9 @@ function render(keepScroll) {
 }
 /* validation finale : ce qui manque ou reste \u00e0 justifier */
 /* photos : le relev\u00e9 en demande-t-il, et comment d\u00e9bloquer l'appareil photo selon le t\u00e9l\u00e9phone */
-function needCam() { return ALL.some(function (e) { return e.genre === 'photo' || (e.genre === 'question' && e.attendu === 'schema'); }); }
+var CAM_VU = 'releve-survey:photo-ok';
+function camSeen() { try { return localStorage.getItem(CAM_VU) === '1'; } catch (e) { return false; } }
+function needCam() { if (R.cam !== 'ok' && R.cam !== 'skip' && R.cam !== 'ko' && camSeen()) R.cam = 'ok'; return ALL.some(function (e) { return e.genre === 'photo' || (e.genre === 'question' && e.attendu === 'schema'); }); }
 function camHelp() {
   var ua = navigator.userAgent || '', ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), and = /Android/.test(ua), inapp = /FBAN|FBAV|Instagram|Line\/|MicroMessenger|Snapchat|LinkedInApp|GSA\//.test(ua), h = '<div class="note"><b>Pour d\u00e9bloquer l\u2019appareil photo</b><ol style="margin:8px 0 0;padding-left:20px">';
   if (inapp) h += '<li>Cette page est ouverte dans une application (pas dans le navigateur). Ouvre le lien dans ' + (ios ? 'Safari' : 'Chrome') + ' : menu \u00ab \u2026 \u00bb puis \u00ab Ouvrir dans le navigateur \u00bb.</li>';
@@ -908,6 +919,8 @@ function camHelp() {
 var TT_VU = 'releve-survey:totem-compris';
 function ttSeen() { try { return localStorage.getItem(TT_VU) === '1'; } catch (e) { return !!R.okt; } }
 function ttAck() { R.okt = true; try { localStorage.setItem(TT_VU, '1'); } catch (e) { /* gard\u00e9 dans le relev\u00e9 */ } save(); }
+function mesGate(e) { return NOTE && !!e && e.genre === 'cote' && !!e.zone && !!e.zone.totem && !ttNA(e) && !isDone(e) && !(R.okn && R.okn[e.zone.id]); }
+function mesAck(e) { R.okn = R.okn || {}; R.okn[e.zone.id] = 1; save(); }
 function ttGate(e) { return NOTE && !!e && e.totem === 'faces' && !isDone(e) && !ttSeen() && !R.okt; }
 /* retour sur un relev\u00e9 d\u00e9j\u00e0 commenc\u00e9 (m\u00eame t\u00e9l\u00e9phone) : on propose d'abord de le compl\u00e9ter */
 var backOn = false;
@@ -1020,6 +1033,7 @@ function tunnelNext() {
 function resume(z) { laterIn(z).forEach(function (e) { delete R.later[e.id]; R.second[e.id] = 1; }); save(); var td = todo(z); if (td.length) go(findStep('el', td[0].id)); else go(findStep('rem', z.id)); }
 function goNext() {
   if (backOn) { backOn = false; R.okp = true; save(); selId = null; go(findStep('start')); return; }
+  if (!WIDE && STEPS[cur].t === 'el' && mesGate(STEPS[cur].e)) { mesAck(STEPS[cur].e); render(); return; }
   if (!WIDE && STEPS[cur].t === 'el' && ttGate(STEPS[cur].e)) { ttAck(); render(); return; }
   if (!WIDE) { tunnelNext(); return; }
   var s = STEPS[cur], z = stepZone(s), from = s.t === 'el' ? s.e : (WIDE && selId ? ELS[selId] : null);
@@ -1041,11 +1055,12 @@ function navLabel() {
   if (!WIDE) {
     if (s.t === 'intro') lab = 'Commencer \u2192';
     else if (s.t === 'start') { td = DATA.zones.filter(function (x) { return todo(x).length; }); lab = td.length ? (ALL.some(isDone) ? 'Continuer par ' : 'Commencer par ') + td[0].code + ' \u2192' : target(null).lab; }
+    else if (s.t === 'el' && mesGate(s.e)) lab = 'OK, je mesure \u2192';
     else if (s.t === 'el' && ttGate(s.e)) lab = 'C\u2019est bon, j\u2019ai compris \u2192';
     else if (s.t === 'el') lab = isDone(s.e) ? 'OK \u00b7 suivant \u2192' : R.second[s.e.id] ? '\u00c0 renseigner' : 'Plus tard \u2192';
     else if (s.t === 'zone') { td = todo(z); lab = td.length ? (zoneCount(z) ? 'Continuer la zone \u2192' : 'Commencer la zone \u2192') : laterIn(z).length ? 'Reprendre les points mis de c\u00f4t\u00e9 \u2192' : 'Suivant \u2192'; }
     else if (s.t === 'rem') lab = target(z).lab;
-    nx.hidden = s.t === 'fin'; nx.textContent = lab; nx.classList.toggle('blink', /^Commencer|compris/.test(lab) && (s.t !== 'intro' || !needCam() || R.cam === 'ok' || R.cam === 'skip'));
+    nx.hidden = s.t === 'fin'; nx.textContent = lab; nx.classList.toggle('blink', /^Commencer|compris|je mesure/.test(lab) && (s.t !== 'intro' || !needCam() || R.cam === 'ok' || R.cam === 'skip'));
     document.getElementById('b-prev').disabled = cur === 0;
     return;
   }
@@ -1114,7 +1129,7 @@ app.addEventListener('click', function (ev) {
 });
 app.addEventListener('change', function (ev) {
   var t = ev.target;
-  if (t.dataset.camtest && t.files && t.files[0]) { R.cam = 'ok'; save(); render(true); toast('Appareil photo : \u00e7a marche. Tu peux commencer.'); return; }
+  if (t.dataset.camtest && t.files && t.files[0]) { R.cam = 'ok'; try { localStorage.setItem(CAM_VU, '1'); } catch (e) { /* redemand\u00e9 la prochaine fois */ } save(); render(true); toast('Appareil photo : \u00e7a marche. Tu peux commencer.'); return; }
   if (!t.dataset.shot || !t.files || !t.files[0]) return;
   var id = t.dataset.shot, url = URL.createObjectURL(t.files[0]), img = new Image();
   img.onload = function () {
