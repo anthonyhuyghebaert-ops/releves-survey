@@ -122,6 +122,20 @@ input:focus,textarea:focus,button:focus-visible{outline:3px solid var(--or);outl
 .ttv{font:inherit;font-size:15px;font-weight:600;line-height:1.2;text-align:center;border:2px solid #DADADA;background:#fff;color:#0F0D0C;padding:6px 6px 10px;cursor:pointer;min-height:48px}
 .ttv svg{display:block;width:100%;height:100px;margin-bottom:4px}
 .tth{margin:0 0 2px}
+.sov{position:fixed;inset:0;z-index:999;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:#fff}
+.sov.run{background:#0F0D0C}
+.sov.ok{background:#16803A}
+.sov1{font-size:34px;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0 0 16px}
+.sov3{font-size:26px;font-weight:800;margin:0 0 14px}
+.sov2{font-size:17px;margin:0;opacity:.92}
+.sovb{height:10px;width:min(280px,70vw);background:#3D3833;margin:0 auto 18px;overflow:hidden}
+.sovb i{display:block;height:10px;width:40%;background:#E85E10}
+@media (prefers-reduced-motion:no-preference){.sovb i{animation:sovm 1.1s ease-in-out infinite alternate}}
+@keyframes sovm{from{transform:translateX(-20%)}to{transform:translateX(170%)}}
+.sovc{width:120px;height:120px;border:8px solid #fff;border-radius:50%;margin:0 auto 22px;display:flex;align-items:center;justify-content:center}
+.sovc svg{width:78px;height:78px}
+.sovx{font:inherit;font-weight:700;font-size:17px;margin-top:26px;padding:12px 26px;background:transparent;color:#fff;border:2px solid #fff;cursor:pointer}
+.sovx:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .shot{background:#E85E10!important;border-color:#E85E10!important;color:#fff!important;min-height:56px;font-size:19px}
 .go2{border-left-color:#39FF14}
 .back{background:#fff;border:3px solid #E85E10;padding:14px;margin:0 0 18px}
@@ -1312,10 +1326,21 @@ function send(share) {
 /* ---------- d\u00e9marrage ---------- */
 /* envoi direct au p\u00f4le projets : un appui, pas de choix d'application */
 function b64(blob, cb) { try { var rd = new FileReader(); rd.onload = function () { cb(String(rd.result).split(',')[1] || ''); }; rd.onerror = function () { cb(''); }; rd.readAsDataURL(blob); } catch (e) { cb(''); } }
+/* \u00e9cran plein pendant l'envoi, puis \u00e9cran vert de confirmation */
+function sov(state) {
+  var o = document.getElementById('sov'); if (o) o.remove(); if (!state) return;
+  o = document.createElement('div'); o.id = 'sov'; o.className = 'sov ' + state; o.setAttribute('role', 'status'); o.setAttribute('aria-live', 'assertive');
+  o.innerHTML = state === 'run'
+    ? '<div><p class="sov1">Envoi du relev\u00e9\u2026</p><div class="sovb"><i></i></div><p class="sov2">Garde cette page ouverte.</p></div>'
+    : '<div><div class="sovc" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M22 52 L43 72 L80 30" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p class="sov1">Le relev\u00e9 est complet.</p><p class="sov3">Merci pour ce relev\u00e9.</p><p class="sov2">Il est bien arriv\u00e9. Tu n\u2019as rien d\u2019autre \u00e0 transmettre.</p><button type="button" class="sovx">Fermer</button></div>';
+  document.body.appendChild(o);
+  var x = o.querySelector('.sovx'); if (x) { x.onclick = function () { o.remove(); }; x.focus(); }
+}
 function direct(a, pdf, say, download) {
   var btn = document.getElementById('b-send'), id = Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
   var end = function (ok, why) {
-    if (ok) { R.envoye = { at: new Date().toISOString(), id: id }; save(); render(true); var m = document.getElementById('send-msg'); if (m) { m.textContent = 'Relev\u00e9 envoy\u00e9. Tu n\u2019as rien d\u2019autre \u00e0 transmettre.'; m.className = 'hint ok'; } return; }
+    if (ok) { R.envoye = { at: new Date().toISOString(), id: id }; save(); render(true); sov('ok'); var m = document.getElementById('send-msg'); if (m) { m.textContent = 'Relev\u00e9 envoy\u00e9. Tu n\u2019as rien d\u2019autre \u00e0 transmettre.'; m.className = 'hint ok'; } return; }
+    sov(null);
     if (btn) { btn.disabled = false; btn.textContent = 'R\u00e9essayer l\u2019envoi'; }
     say(why || 'L\u2019envoi n\u2019a pas abouti (pas de r\u00e9seau ?). Rien n\u2019est perdu : tout est gard\u00e9 sur ce t\u00e9l\u00e9phone. R\u00e9essaie quand tu as du r\u00e9seau.', true);
   };
@@ -1327,6 +1352,7 @@ function direct(a, pdf, say, download) {
     setTimeout(function () { fin(false); }, 20000);
   };
   if (btn) { btn.disabled = true; btn.textContent = 'Envoi en cours\u2026'; }
+  sov('run');
   say('Envoi en cours, garde la page ouverte\u2026');
   var go2 = function (pdf64) {
     var body = JSON.stringify(Object.assign({}, a, { lien: F.lien || '', envoiId: id, pdf: pdf64 || '' }));
