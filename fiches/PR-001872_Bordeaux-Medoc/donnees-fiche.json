@@ -2,11 +2,11 @@
  "format": "fiche-survey",
  "schema": 1,
  "moteur": 11,
- "exporteLe": "2026-12-01T15:15:23.433Z",
+ "exporteLe": "2026-12-01T15:33:08.131Z",
  "fiche": {
   "id": "mwtesc586wwair",
-  "version": 3,
-  "empreinte": "2c980b41",
+  "version": 4,
+  "empreinte": "8686dfd3",
   "pr": "PR-001872",
   "dossier": "ZOLPAN - BORDEAUX MEDOC - ENSEIGNE",
   "enseigne": "Zolpan",
@@ -83,9 +83,1816 @@
  ],
  "zones": [
   {
-   "id": "gen-mwtesxfga92j64",
+   "id": "mx4uljofdgj58p",
    "numero": 1,
    "code": "Z1",
+   "nom": "",
+   "titre": "vue 3",
+   "proposee": false,
+   "ensemble": false,
+   "totem": true,
+   "vues": [
+    {
+     "photo": "mwtesxtgrd6ijb",
+     "x": 351,
+     "y": 116,
+     "w": 486,
+     "h": 1316
+    }
+   ],
+   "elements": [
+    {
+     "id": "tt-mx4uljofdgj58p-faces",
+     "genre": "question",
+     "rang": 1,
+     "code": "T1",
+     "ref": "Z1 · T1",
+     "numero": 1,
+     "libelle": "Totem : combien de faces ?",
+     "attendu": "choix",
+     "choix": [
+      "1 face",
+      "2 faces",
+      "3 faces",
+      "4 faces ou plus"
+     ],
+     "valeurs": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "totem": "faces"
+    },
+    {
+     "id": "tt-mx4uljofdgj58p-structure",
+     "genre": "question",
+     "rang": 2,
+     "code": "T2",
+     "ref": "Z1 · T2",
+     "numero": 2,
+     "libelle": "Totem : comment est-il construit ?",
+     "attendu": "choix",
+     "choix": [
+      "Cadre + panneau",
+      "Caisson plein",
+      "Mât central"
+     ],
+     "valeurs": [
+      "cadre",
+      "caisson",
+      "mat"
+     ],
+     "totem": "structure"
+    },
+    {
+     "id": "tt-mx4uljofdgj58p-npan",
+     "genre": "question",
+     "rang": 3,
+     "code": "T3",
+     "ref": "Z1 · T3",
+     "numero": 3,
+     "libelle": "Totem : combien de panneaux par face ?",
+     "attendu": "choix",
+     "choix": [
+      "1 panneau",
+      "2 panneaux",
+      "3 panneaux",
+      "4 panneaux ou plus"
+     ],
+     "valeurs": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "totem": "npan"
+    },
+    {
+     "id": "tt-mx4uljofdgj58p-tenue",
+     "genre": "question",
+     "rang": 4,
+     "code": "T4",
+     "ref": "Z1 · T4",
+     "numero": 4,
+     "libelle": "Totem : comment tiennent les panneaux ?",
+     "attendu": "choix",
+     "choix": [
+      "Dans le cadre",
+      "Vissés devant",
+      "Glissés en rail",
+      "Toile tendue",
+      "Face plexi"
+     ],
+     "valeurs": [
+      "feuil",
+      "vis",
+      "rail",
+      "toile",
+      "plexi"
+     ],
+     "totem": "tenue"
+    },
+    {
+     "id": "tt-mx4uljofdgj58p-trav",
+     "genre": "question",
+     "rang": 5,
+     "code": "T5",
+     "ref": "Z1 · T5",
+     "numero": 5,
+     "libelle": "Totem : des traverses entre les panneaux ?",
+     "attendu": "choix",
+     "choix": [
+      "Aucune",
+      "Visibles",
+      "Cachées"
+     ],
+     "valeurs": [
+      "non",
+      "vis",
+      "cach"
+     ],
+     "totem": "trav"
+    },
+    {
+     "id": "tt-mx4uljofdgj58p-npot",
+     "genre": "question",
+     "rang": 6,
+     "code": "T6",
+     "ref": "Z1 · T6",
+     "numero": 6,
+     "libelle": "Totem : combien de poteaux ?",
+     "attendu": "choix",
+     "choix": [
+      "1 poteau",
+      "2 poteaux",
+      "3 poteaux ou plus"
+     ],
+     "valeurs": [
+      "1",
+      "2",
+      "3"
+     ],
+     "totem": "npot"
+    },
+    {
+     "id": "tt-mx4uljofdgj58p-section",
+     "genre": "question",
+     "rang": 7,
+     "code": "T7",
+     "ref": "Z1 · T7",
+     "numero": 7,
+     "libelle": "Totem : forme des poteaux ?",
+     "attendu": "choix",
+     "choix": [
+      "Ronde",
+      "Carrée ou rectangulaire"
+     ],
+     "valeurs": [
+      "ronde",
+      "rect"
+     ],
+     "totem": "section"
+    },
+    {
+     "id": "tt-mx4uljofdgj58p-fix",
+     "genre": "question",
+     "rang": 8,
+     "code": "T8",
+     "ref": "Z1 · T8",
+     "numero": 8,
+     "libelle": "Totem : comment est-il fixé au sol ?",
+     "attendu": "choix",
+     "choix": [
+      "Platines boulonnées",
+      "Massif béton",
+      "Scellé dans le sol",
+      "Fixation non visible"
+     ],
+     "valeurs": [
+      "platine",
+      "massif",
+      "scelle",
+      "inconnu"
+     ],
+     "totem": "fix"
+    },
+    {
+     "id": "tt-mx4uljofdgj58p-ecl",
+     "genre": "question",
+     "rang": 9,
+     "code": "T9",
+     "ref": "Z1 · T9",
+     "numero": 9,
+     "libelle": "Totem : est-il éclairé ?",
+     "attendu": "choix",
+     "choix": [
+      "Pas éclairé",
+      "De l’intérieur",
+      "Par des spots"
+     ],
+     "valeurs": [
+      "non",
+      "int",
+      "spots"
+     ],
+     "totem": "ecl"
+    },
+    {
+     "id": "tt-mx4uljofdgj58p-tete",
+     "genre": "question",
+     "rang": 10,
+     "code": "T10",
+     "ref": "Z1 · T10",
+     "numero": 10,
+     "libelle": "Totem : le haut du totem ?",
+     "attendu": "choix",
+     "choix": [
+      "Capot",
+      "Cadre apparent",
+      "Rien"
+     ],
+     "valeurs": [
+      "capot",
+      "cadre",
+      "rien"
+     ],
+     "totem": "tete"
+    },
+    {
+     "id": "ts-mx4uljofdgj58p",
+     "genre": "question",
+     "rang": 11,
+     "code": "TS",
+     "ref": "Z1 · TS",
+     "numero": 11,
+     "libelle": "Totem à 3 faces ou plus : schéma vu de dessus, coté, à photographier",
+     "attendu": "schema",
+     "choix": [],
+     "totemSchema": true
+    },
+    {
+     "id": "tv-mx4uljofdgj58p",
+     "genre": "question",
+     "rang": 12,
+     "code": "TV",
+     "ref": "Z1 · TV",
+     "numero": 12,
+     "libelle": "Totem : ce dessin ressemble-t-il au totem ?",
+     "attendu": "choix",
+     "choix": [
+      "Oui, c’est bien ça",
+      "Oui, mais je mesure sur la photo",
+      "Non, ce n’est pas ça : je mesure sur la photo"
+     ],
+     "totemOk": true
+    },
+    {
+     "id": "tc-mx4uljofdgj58p-A",
+     "genre": "cote",
+     "rang": 13,
+     "code": "TA",
+     "ref": "Z1 · TA",
+     "type": "Totem",
+     "libelle": "Hauteur du cadre",
+     "consigne": "Du bas du cadre jusqu’en haut, à l’extérieur.",
+     "unite": "mm",
+     "totemCote": "A"
+    },
+    {
+     "id": "tc-mx4uljofdgj58p-B",
+     "genre": "cote",
+     "rang": 14,
+     "code": "TB",
+     "ref": "Z1 · TB",
+     "type": "Totem",
+     "libelle": "Largeur du cadre",
+     "consigne": "D’un bord extérieur à l’autre.",
+     "unite": "mm",
+     "totemCote": "B"
+    },
+    {
+     "id": "tc-mx4uljofdgj58p-C",
+     "genre": "cote",
+     "rang": 15,
+     "code": "TC",
+     "ref": "Z1 · TC",
+     "type": "Totem",
+     "libelle": "Épaisseur du cadre",
+     "consigne": "Le cadre vu de côté, de l’avant à l’arrière.",
+     "unite": "mm",
+     "totemCote": "C"
+    },
+    {
+     "id": "tc-mx4uljofdgj58p-D",
+     "genre": "cote",
+     "rang": 16,
+     "code": "TD",
+     "ref": "Z1 · TD",
+     "type": "Totem",
+     "libelle": "Hauteur sous cadre",
+     "consigne": "Du sol jusqu’au bas du cadre.",
+     "unite": "mm",
+     "totemCote": "D"
+    },
+    {
+     "id": "tc-mx4uljofdgj58p-E",
+     "genre": "cote",
+     "rang": 17,
+     "code": "TE",
+     "ref": "Z1 · TE",
+     "type": "Totem",
+     "libelle": "Largeur du panneau",
+     "consigne": "Le panneau seul, sans le cadre.",
+     "unite": "mm",
+     "totemCote": "E"
+    },
+    {
+     "id": "tc-mx4uljofdgj58p-F",
+     "genre": "cote",
+     "rang": 18,
+     "code": "TF",
+     "ref": "Z1 · TF",
+     "type": "Totem",
+     "libelle": "Hauteur du panneau",
+     "consigne": "Tous les panneaux d’une face, sans le cadre.",
+     "unite": "mm",
+     "totemCote": "F"
+    },
+    {
+     "id": "tc-mx4uljofdgj58p-G",
+     "genre": "cote",
+     "rang": 19,
+     "code": "TG",
+     "ref": "Z1 · TG",
+     "type": "Totem",
+     "libelle": "Largeur du montant",
+     "consigne": "Le montant du cadre vu de face.",
+     "unite": "mm",
+     "totemCote": "G"
+    },
+    {
+     "id": "tc-mx4uljofdgj58p-H",
+     "genre": "cote",
+     "rang": 20,
+     "code": "TH",
+     "ref": "Z1 · TH",
+     "type": "Totem",
+     "libelle": "Retrait du panneau",
+     "consigne": "Du bord avant du cadre jusqu’à la face du panneau.",
+     "unite": "mm",
+     "totemCote": "H"
+    },
+    {
+     "id": "tc-mx4uljofdgj58p-I",
+     "genre": "cote",
+     "rang": 21,
+     "code": "TI",
+     "ref": "Z1 · TI",
+     "type": "Totem",
+     "libelle": "Largeur du poteau",
+     "consigne": "Le poteau vu de face. Si le poteau est rond : son diamètre.",
+     "unite": "mm",
+     "totemCote": "I"
+    },
+    {
+     "id": "tc-mx4uljofdgj58p-J",
+     "genre": "cote",
+     "rang": 22,
+     "code": "TJ",
+     "ref": "Z1 · TJ",
+     "type": "Totem",
+     "libelle": "Profondeur du poteau",
+     "consigne": "Le poteau vu de côté, de l’avant à l’arrière.",
+     "unite": "mm",
+     "totemCote": "J"
+    },
+    {
+     "id": "mwtf0sdxv135j8",
+     "genre": "cote",
+     "rang": 23,
+     "code": "L1",
+     "ref": "Z1 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x1": 495,
+      "y1": 729,
+      "x2": 736,
+      "y2": 668
+     }
+    },
+    {
+     "id": "mwtf0uco5q8o26",
+     "genre": "cote",
+     "rang": 24,
+     "code": "L2",
+     "ref": "Z1 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x1": 732,
+      "y1": 591,
+      "x2": 775,
+      "y2": 597
+     }
+    },
+    {
+     "id": "mwtf0xrwkksuas",
+     "genre": "cote",
+     "rang": 25,
+     "code": "H1",
+     "ref": "Z1 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x1": 540,
+      "y1": 250,
+      "x2": 544,
+      "y2": 1368
+     }
+    },
+    {
+     "id": "mwtf11abe1b08m",
+     "genre": "cote",
+     "rang": 26,
+     "code": "H2",
+     "ref": "Z1 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x1": 399,
+      "y1": 960,
+      "x2": 394,
+      "y2": 1363
+     }
+    },
+    {
+     "id": "mx4ujesriqnawo",
+     "genre": "photo",
+     "rang": 27,
+     "code": "Photo 1",
+     "ref": "Z1 · Photo 1",
+     "numero": 1,
+     "libelle": "",
+     "consigne": "Photographier le totem pour comprendre son installation avant la dépose.",
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x": 727,
+      "y": 1351
+     }
+    },
+    {
+     "id": "mx4ujfta8eyey3",
+     "genre": "photo",
+     "rang": 28,
+     "code": "Photo 2",
+     "ref": "Z1 · Photo 2",
+     "numero": 2,
+     "libelle": "",
+     "consigne": "Photographier le totem pour comprendre son installation avant la dépose.",
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x": 490,
+      "y": 1321
+     }
+    },
+    {
+     "id": "mx4ujgxkfg3w5x",
+     "genre": "photo",
+     "rang": 29,
+     "code": "Photo 3",
+     "ref": "Z1 · Photo 3",
+     "numero": 3,
+     "libelle": "",
+     "consigne": "Photographier le totem pour comprendre son installation avant la dépose.",
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x": 365,
+      "y": 1257
+     }
+    },
+    {
+     "id": "mwtf17shkj7jps",
+     "genre": "question",
+     "rang": 30,
+     "code": "Q1",
+     "ref": "Z1 · Q1",
+     "numero": 1,
+     "libelle": "Quelles sont les possibilités d'accès ? Ouvrable ? Démontable ?",
+     "attendu": "choix",
+     "choix": [
+      "Ouvrable",
+      "Démontable",
+      "Les deux",
+      "Ni l'un ni l'autre"
+     ],
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x": 459,
+      "y": 1064
+     }
+    },
+    {
+     "id": "mwtf1anj2vq9iu",
+     "genre": "question",
+     "rang": 31,
+     "code": "Q2",
+     "ref": "Z1 · Q2",
+     "numero": 2,
+     "libelle": "La nature du sol ? Possibilité de se fixer dessus pour la nouvelle enseigne ? Massif béton à prévoir ?",
+     "attendu": "choix",
+     "choix": [
+      "Fixation directe possible",
+      "Massif béton nécessaire",
+      "Étude de sol requise"
+     ],
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x": 763,
+      "y": 1381
+     }
+    },
+    {
+     "id": "mwtf3mxqjbjhea",
+     "genre": "question",
+     "rang": 32,
+     "code": "Q3",
+     "ref": "Z1 · Q3",
+     "numero": 3,
+     "libelle": "Comment pensez-vous démonter et évacuer l'ancien totem ?",
+     "attendu": "choix",
+     "choix": [
+      "Dévisser puis évacuer en camion",
+      "Découper en tronçons pour évacuer",
+      "Nacelle ou grue nécessaire",
+      "Démontage délicat, à prévoir"
+     ],
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x": 606,
+      "y": 393
+     }
+    }
+   ]
+  },
+  {
+   "id": "mx4um2rqt47q78",
+   "numero": 2,
+   "code": "Z2",
+   "nom": "",
+   "titre": "vue 4",
+   "proposee": false,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesxzopiol3k",
+     "x": 339,
+     "y": 648,
+     "w": 653,
+     "h": 1152
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtf4manz5mpos",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L",
+     "ref": "Z2 · L",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x1": 448,
+      "y1": 1582,
+      "x2": 912,
+      "y2": 1549
+     }
+    },
+    {
+     "id": "mwtf4qq6zsrn4n",
+     "genre": "cote",
+     "rang": 2,
+     "code": "H1",
+     "ref": "Z2 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x1": 796,
+      "y1": 1165,
+      "x2": 854,
+      "y2": 1792
+     }
+    },
+    {
+     "id": "mwtf4v5joaxvbx",
+     "genre": "cote",
+     "rang": 3,
+     "code": "H2",
+     "ref": "Z2 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x1": 403,
+      "y1": 648,
+      "x2": 395,
+      "y2": 1800
+     }
+    },
+    {
+     "id": "mwtf6mimmf9wzt",
+     "genre": "photo",
+     "rang": 4,
+     "code": "Photo 4",
+     "ref": "Z2 · Photo 4",
+     "numero": 4,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x": 772,
+      "y": 1168
+     }
+    },
+    {
+     "id": "mwtf547e78oa0k",
+     "genre": "question",
+     "rang": 5,
+     "code": "Q4",
+     "ref": "Z2 · Q4",
+     "numero": 4,
+     "libelle": "Nouveau panneau à poser, possible de le fixer sur la grille ou faut-il un mode sandwich ?",
+     "attendu": "choix",
+     "choix": [
+      "Fixation directe sur la grille",
+      "Mode sandwich nécessaire",
+      "Fixation par entretoises",
+      "Grille à renforcer d'abord"
+     ],
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x": 710,
+      "y": 1219
+     }
+    }
+   ]
+  },
+  {
+   "id": "mx4uq3dtrmyq67",
+   "numero": 3,
+   "code": "Z3",
+   "nom": "",
+   "titre": "vue 6",
+   "proposee": false,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesyc0srypzn",
+     "x": 330,
+     "y": 179,
+     "w": 1135,
+     "h": 593
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtfc3xf9utq1x",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L",
+     "ref": "Z3 · L",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesyc0srypzn",
+     "position": {
+      "x1": 414,
+      "y1": 453,
+      "x2": 1355,
+      "y2": 477
+     }
+    },
+    {
+     "id": "mwtfc6pfqbn3ij",
+     "genre": "cote",
+     "rang": 2,
+     "code": "H",
+     "ref": "Z3 · H",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesyc0srypzn",
+     "position": {
+      "x1": 1056,
+      "y1": 341,
+      "x2": 1088,
+      "y2": 658
+     }
+    },
+    {
+     "id": "mwtfbtqb3q4vdo",
+     "genre": "photo",
+     "rang": 3,
+     "code": "Photo 5",
+     "ref": "Z3 · Photo 5",
+     "numero": 5,
+     "libelle": "",
+     "consigne": "Photographier la structure très nettement pour voir comment elle est faite.",
+     "photo": "mwtesyc0srypzn",
+     "position": {
+      "x": 479,
+      "y": 662
+     }
+    },
+    {
+     "id": "mx4upvodzjlkij",
+     "genre": "photo",
+     "rang": 4,
+     "code": "Photo 6",
+     "ref": "Z3 · Photo 6",
+     "numero": 6,
+     "libelle": "",
+     "consigne": "Photographier la structure très nettement pour voir comment elle est faite.",
+     "photo": "mwtesyc0srypzn",
+     "position": {
+      "x": 1131,
+      "y": 423
+     }
+    },
+    {
+     "id": "mwtfc8t9fgembd",
+     "genre": "question",
+     "rang": 5,
+     "code": "Q5",
+     "ref": "Z3 · Q5",
+     "numero": 5,
+     "libelle": "Comment est le cadre existant ? Peint ?",
+     "attendu": "choix",
+     "choix": [
+      "Peint",
+      "Acier brut",
+      "Galvanisé",
+      "Aluminium"
+     ],
+     "photo": "mwtesyc0srypzn",
+     "position": {
+      "x": 773,
+      "y": 652
+     }
+    },
+    {
+     "id": "mwtfd268f92w4g",
+     "genre": "question",
+     "rang": 6,
+     "code": "Q6",
+     "ref": "Z3 · Q6",
+     "numero": 6,
+     "libelle": "Épaisseur ?",
+     "attendu": "choix",
+     "choix": [
+      "10 mm",
+      "Pas encore mesurée",
+      "Variable selon zone",
+      "Sans objet"
+     ],
+     "photo": "mwtesyc0srypzn",
+     "position": {
+      "x": 1357,
+      "y": 662
+     }
+    }
+   ]
+  },
+  {
+   "id": "mx4usl89mma98i",
+   "numero": 4,
+   "code": "Z4",
+   "nom": "",
+   "titre": "vue 5",
+   "proposee": false,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesy5y69vecw",
+     "x": 398,
+     "y": 148,
+     "w": 889,
+     "h": 1430
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtf7mxt17m9qh",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z4 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 557,
+      "y1": 319,
+      "x2": 1224,
+      "y2": 554
+     }
+    },
+    {
+     "id": "mwtf7z2vn4r9is",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z4 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 522,
+      "y1": 605,
+      "x2": 1193,
+      "y2": 744
+     }
+    },
+    {
+     "id": "mwtf87wi1zd503",
+     "genre": "cote",
+     "rang": 3,
+     "code": "L3",
+     "ref": "Z4 · L3",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 520,
+      "y1": 486,
+      "x2": 546,
+      "y2": 493
+     }
+    },
+    {
+     "id": "mwtf9c6uvjz6et",
+     "genre": "cote",
+     "rang": 4,
+     "code": "L4",
+     "ref": "Z4 · L4",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 1064,
+      "y1": 1165,
+      "x2": 1228,
+      "y2": 1162
+     }
+    },
+    {
+     "id": "mwtf7bnnio9s0m",
+     "genre": "cote",
+     "rang": 5,
+     "code": "H1",
+     "ref": "Z4 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 632,
+      "y1": 258,
+      "x2": 566,
+      "y2": 581
+     }
+    },
+    {
+     "id": "mwtf7v7ft8s54n",
+     "genre": "cote",
+     "rang": 6,
+     "code": "H2",
+     "ref": "Z4 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 625,
+      "y1": 586,
+      "x2": 641,
+      "y2": 676
+     }
+    },
+    {
+     "id": "mwtf9g040qayqn",
+     "genre": "cote",
+     "rang": 7,
+     "code": "H3",
+     "ref": "Z4 · H3",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 1176,
+      "y1": 948,
+      "x2": 1212,
+      "y2": 1373
+     }
+    },
+    {
+     "id": "mwtfaqkd3ywa81",
+     "genre": "cote",
+     "rang": 8,
+     "code": "H4",
+     "ref": "Z4 · H4",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 969,
+      "y1": 743,
+      "x2": 992,
+      "y2": 1158
+     }
+    },
+    {
+     "id": "mwtfbcaiignn8s",
+     "genre": "cote",
+     "rang": 9,
+     "code": "H5",
+     "ref": "Z4 · H5",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 761,
+      "y1": 713,
+      "x2": 797,
+      "y2": 1494
+     }
+    },
+    {
+     "id": "mwtfbjzgoxtala",
+     "genre": "photo",
+     "rang": 10,
+     "code": "Photo 7",
+     "ref": "Z4 · Photo 7",
+     "numero": 7,
+     "libelle": "",
+     "consigne": "Photographier l'élément concerné pour voir comment il est fait.",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x": 1050,
+      "y": 969
+     }
+    },
+    {
+     "id": "mwtfbkv9q2h9ss",
+     "genre": "photo",
+     "rang": 11,
+     "code": "Photo 8",
+     "ref": "Z4 · Photo 8",
+     "numero": 8,
+     "libelle": "",
+     "consigne": "Photographier l'élément concerné pour voir comment il est fait.",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x": 1210,
+      "y": 942
+     }
+    },
+    {
+     "id": "mwtfbn1m73vwa2",
+     "genre": "photo",
+     "rang": 12,
+     "code": "Photo 9",
+     "ref": "Z4 · Photo 9",
+     "numero": 9,
+     "libelle": "",
+     "consigne": "Photographier l'élément concerné pour voir comment il est fait.",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x": 520,
+      "y": 689
+     }
+    },
+    {
+     "id": "mwtfbo7eir1q2n",
+     "genre": "photo",
+     "rang": 13,
+     "code": "Photo 10",
+     "ref": "Z4 · Photo 10",
+     "numero": 10,
+     "libelle": "",
+     "consigne": "Photographier l'élément concerné pour voir comment il est fait.",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x": 484,
+      "y": 542
+     }
+    },
+    {
+     "id": "mwtf8g1lmmnfn1",
+     "genre": "question",
+     "rang": 14,
+     "code": "Q7",
+     "ref": "Z4 · Q7",
+     "numero": 7,
+     "libelle": "Matière et profondeur intérieure",
+     "attendu": "choix",
+     "choix": [
+      "Caisson aluminium, 10 cm",
+      "Caisson PVC, 15 cm",
+      "Plexi sur fond, 8 cm",
+      "Caisson acier, 12 cm"
+     ],
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x": 764,
+      "y": 355
+     }
+    },
+    {
+     "id": "mwtf9itfizr5g5",
+     "genre": "question",
+     "rang": 15,
+     "code": "Q8",
+     "ref": "Z4 · Q8",
+     "numero": 8,
+     "libelle": "Matière derrière ? Largeur et hauteur",
+     "attendu": "choix",
+     "choix": [
+      "Mur béton plein",
+      "Mur en brique creuse",
+      "Bardage bois ou métal",
+      "Vitrage ou verrière"
+     ],
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x": 1118,
+      "y": 1047
+     }
+    }
+   ]
+  },
+  {
+   "id": "mx4utomjg2uy2z",
+   "numero": 5,
+   "code": "Z5",
+   "nom": "",
+   "titre": "vue 4",
+   "proposee": false,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesxzopiol3k",
+     "x": 331,
+     "y": 320,
+     "w": 618,
+     "h": 590
+    }
+   ],
+   "elements": [
+    {
+     "id": "mx4uswbdd3btjr",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L",
+     "ref": "Z5 · L",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x1": 386,
+      "y1": 531,
+      "x2": 821,
+      "y2": 700
+     }
+    },
+    {
+     "id": "mx4usycyrr9yzh",
+     "genre": "cote",
+     "rang": 2,
+     "code": "H",
+     "ref": "Z5 · H",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x1": 585,
+      "y1": 712,
+      "x2": 587,
+      "y2": 483
+     }
+    },
+    {
+     "id": "mx4ut0mvduoyia",
+     "genre": "photo",
+     "rang": 3,
+     "code": "Photo 11",
+     "ref": "Z5 · Photo 11",
+     "numero": 11,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x": 686,
+      "y": 676
+     }
+    },
+    {
+     "id": "mx4ut37l25f59c",
+     "genre": "photo",
+     "rang": 4,
+     "code": "Photo 12",
+     "ref": "Z5 · Photo 12",
+     "numero": 12,
+     "libelle": "",
+     "consigne": "Photographier les spots.",
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x": 636,
+      "y": 491
+     }
+    }
+   ]
+  },
+  {
+   "id": "mx4uu06555ojnb",
+   "numero": 6,
+   "code": "Z6",
+   "nom": "",
+   "titre": "vue 1",
+   "proposee": false,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesxfga92j64",
+     "x": 2,
+     "y": 338,
+     "w": 557,
+     "h": 635
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtez82opx5mid",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z6 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 277,
+      "y1": 733,
+      "x2": 426,
+      "y2": 749
+     }
+    },
+    {
+     "id": "mx4uu8nshtw9d8",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z6 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 58,
+      "y1": 635,
+      "x2": 119,
+      "y2": 635
+     }
+    },
+    {
+     "id": "mx4uuctpaa06n8",
+     "genre": "cote",
+     "rang": 3,
+     "code": "L3",
+     "ref": "Z6 · L3",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 423,
+      "y1": 721,
+      "x2": 467,
+      "y2": 681
+     }
+    },
+    {
+     "id": "mx4uvthbtu3d13",
+     "genre": "cote",
+     "rang": 4,
+     "code": "L4",
+     "ref": "Z6 · L4",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 138,
+      "y1": 571,
+      "x2": 281,
+      "y2": 563
+     }
+    },
+    {
+     "id": "mwteuj14tp2fdh",
+     "genre": "cote",
+     "rang": 5,
+     "code": "H1",
+     "ref": "Z6 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 457,
+      "y1": 510,
+      "x2": 484,
+      "y2": 562
+     }
+    },
+    {
+     "id": "mwtez5cn33qqd0",
+     "genre": "cote",
+     "rang": 6,
+     "code": "H2",
+     "ref": "Z6 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 333,
+      "y1": 519,
+      "x2": 333,
+      "y2": 805
+     }
+    },
+    {
+     "id": "mx4uua3ocfsosw",
+     "genre": "cote",
+     "rang": 7,
+     "code": "H3",
+     "ref": "Z6 · H3",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 92,
+      "y1": 542,
+      "x2": 89,
+      "y2": 756
+     }
+    },
+    {
+     "id": "mx4uvuxca9so6b",
+     "genre": "cote",
+     "rang": 8,
+     "code": "H4",
+     "ref": "Z6 · H4",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 163,
+      "y1": 533,
+      "x2": 171,
+      "y2": 581
+     }
+    },
+    {
+     "id": "mwtf03vrvskqp1",
+     "genre": "photo",
+     "rang": 9,
+     "code": "Photo 13",
+     "ref": "Z6 · Photo 13",
+     "numero": 13,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 61,
+      "y": 495
+     }
+    },
+    {
+     "id": "mwteylrobfz4sl",
+     "genre": "question",
+     "rang": 10,
+     "code": "Q9",
+     "ref": "Z6 · Q9",
+     "numero": 9,
+     "libelle": "État global ? Possibilité de se fixer dessus ? Dibond préconisé ?",
+     "attendu": "choix",
+     "choix": [
+      "Sain, fixation directe",
+      "Fixable avec Dibond",
+      "Dégradé, non fixable"
+     ],
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 339,
+      "y": 642
+     }
+    }
+   ]
+  },
+  {
+   "id": "mx4uu3j4uhxz70",
+   "numero": 7,
+   "code": "Z7",
+   "nom": "",
+   "titre": "vue 1",
+   "proposee": false,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesxfga92j64",
+     "x": 142,
+     "y": 279,
+     "w": 1025,
+     "h": 684
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwteunb7p9dmi6",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z7 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 768,
+      "y1": 509,
+      "x2": 450,
+      "y2": 535
+     }
+    },
+    {
+     "id": "mwteux3ubk26fq",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z7 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 935,
+      "y1": 597,
+      "x2": 766,
+      "y2": 594
+     }
+    },
+    {
+     "id": "mwtevclwg6ulu4",
+     "genre": "cote",
+     "rang": 3,
+     "code": "L3",
+     "ref": "Z7 · L3",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 938,
+      "y1": 757,
+      "x2": 973,
+      "y2": 754
+     }
+    },
+    {
+     "id": "mx4uuuga1y8jxc",
+     "genre": "cote",
+     "rang": 4,
+     "code": "L4",
+     "ref": "Z7 · L4",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 142,
+      "y1": 466,
+      "x2": 1167,
+      "y2": 324
+     }
+    },
+    {
+     "id": "mwtev0t3xh3djg",
+     "genre": "cote",
+     "rang": 5,
+     "code": "H",
+     "ref": "Z7 · H",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 807,
+      "y1": 476,
+      "x2": 808,
+      "y2": 873
+     }
+    },
+    {
+     "id": "mwteztx1g8meqr",
+     "genre": "photo",
+     "rang": 6,
+     "code": "Photo 14",
+     "ref": "Z7 · Photo 14",
+     "numero": 14,
+     "libelle": "",
+     "consigne": "Photographier cette structure en détail, la coter si nécessaire.",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 577,
+      "y": 552
+     }
+    },
+    {
+     "id": "mwtezv6qaco46c",
+     "genre": "photo",
+     "rang": 7,
+     "code": "Photo 15",
+     "ref": "Z7 · Photo 15",
+     "numero": 15,
+     "libelle": "",
+     "consigne": "Photographier cette structure en détail, la coter si nécessaire.",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1056,
+      "y": 511
+     }
+    },
+    {
+     "id": "mx4uuzk16dwex7",
+     "genre": "photo",
+     "rang": 8,
+     "code": "Photo 16",
+     "ref": "Z7 · Photo 16",
+     "numero": 16,
+     "libelle": "",
+     "consigne": "Photographier la fixation des spots pour voir comment ils sont montés.",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 742,
+      "y": 327
+     }
+    },
+    {
+     "id": "mwteub7vgdy46f",
+     "genre": "question",
+     "rang": 9,
+     "code": "Q10",
+     "ref": "Z7 · Q10",
+     "numero": 10,
+     "libelle": "Possibilité de mettre du vinyle ou plutôt plaque de Dibond préconisée ?",
+     "attendu": "choix",
+     "choix": [
+      "Vinyle adhésif possible",
+      "Plaque Dibond préconisée",
+      "Les deux conviennent"
+     ],
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 635,
+      "y": 533
+     }
+    }
+   ]
+  },
+  {
+   "id": "mx4uu591zc3uly",
+   "numero": 8,
+   "code": "Z8",
+   "nom": "",
+   "titre": "vue 1",
+   "proposee": false,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesxfga92j64",
+     "x": 893,
+     "y": 146,
+     "w": 866,
+     "h": 965
+    }
+   ],
+   "elements": [
+    {
+     "id": "mx4uuhbp9vzs3r",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z8 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 1463,
+      "y1": 558,
+      "x2": 1646,
+      "y2": 557
+     }
+    },
+    {
+     "id": "mx4uvk4g5w1xkn",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z8 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 957,
+      "y1": 504,
+      "x2": 1468,
+      "y2": 465
+     }
+    },
+    {
+     "id": "mwtetnk3ym0n2l",
+     "genre": "cote",
+     "rang": 3,
+     "code": "H1",
+     "ref": "Z8 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 1188,
+      "y1": 300,
+      "x2": 1190,
+      "y2": 439
+     }
+    },
+    {
+     "id": "mwtetr2gw4zpvk",
+     "genre": "cote",
+     "rang": 4,
+     "code": "H2",
+     "ref": "Z8 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 1382,
+      "y1": 215,
+      "x2": 1380,
+      "y2": 425
+     }
+    },
+    {
+     "id": "mx4uuj810g3252",
+     "genre": "cote",
+     "rang": 5,
+     "code": "H3",
+     "ref": "Z8 · H3",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 1568,
+      "y1": 417,
+      "x2": 1558,
+      "y2": 992
+     }
+    },
+    {
+     "id": "mx4uvm6n330owv",
+     "genre": "cote",
+     "rang": 6,
+     "code": "H4",
+     "ref": "Z8 · H4",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 1276,
+      "y1": 443,
+      "x2": 1306,
+      "y2": 530
+     }
+    },
+    {
+     "id": "mwtezx6yraeldq",
+     "genre": "photo",
+     "rang": 7,
+     "code": "Photo 17",
+     "ref": "Z8 · Photo 17",
+     "numero": 17,
+     "libelle": "",
+     "consigne": "Photographier le haut du bandeau pour voir comment il se termine.",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1311,
+      "y": 258
+     }
+    },
+    {
+     "id": "mwtezybprn8dgb",
+     "genre": "photo",
+     "rang": 8,
+     "code": "Photo 18",
+     "ref": "Z8 · Photo 18",
+     "numero": 18,
+     "libelle": "",
+     "consigne": "Photographier la tranche de côté et le dessous.",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1667,
+      "y": 283
+     }
+    },
+    {
+     "id": "mwtezz8y4efdyk",
+     "genre": "photo",
+     "rang": 9,
+     "code": "Photo 19",
+     "ref": "Z8 · Photo 19",
+     "numero": 19,
+     "libelle": "",
+     "consigne": "Photographier la tranche de côté et le dessous.",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1642,
+      "y": 420
+     }
+    },
+    {
+     "id": "mwtetv69jpsn94",
+     "genre": "question",
+     "rang": 10,
+     "code": "Q11",
+     "ref": "Z8 · Q11",
+     "numero": 11,
+     "libelle": "Épaisseur du retour",
+     "attendu": "choix",
+     "choix": [
+      "3 mm",
+      "5 mm",
+      "10 mm",
+      "Plus de 10 mm"
+     ],
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1461,
+      "y": 203
+     }
+    },
+    {
+     "id": "mwtetzi38x3qow",
+     "genre": "question",
+     "rang": 11,
+     "code": "Q12",
+     "ref": "Z8 · Q12",
+     "numero": 12,
+     "libelle": "Matière (qualité et matière)",
+     "attendu": "choix",
+     "choix": [
+      "Aluminium",
+      "Acier galvanisé",
+      "Inox",
+      "PVC expansé"
+     ],
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1617,
+      "y": 221
+     }
+    },
+    {
+     "id": "mwtev4z2grtg3b",
+     "genre": "question",
+     "rang": 12,
+     "code": "Q13",
+     "ref": "Z8 · Q13",
+     "numero": 13,
+     "libelle": "Profondeur du retour ?",
+     "attendu": "choix",
+     "choix": [
+      "5 cm",
+      "10 cm",
+      "15 cm",
+      "20 cm"
+     ],
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1517,
+      "y": 421
+     }
+    },
+    {
+     "id": "mwtevgixm0q50x",
+     "genre": "question",
+     "rang": 13,
+     "code": "Q14",
+     "ref": "Z8 · Q14",
+     "numero": 14,
+     "libelle": "État global ? Possibilité de se fixer dessus ?",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1567,
+      "y": 711
+     }
+    }
+   ]
+  },
+  {
+   "id": "gen-mwtesxfga92j64",
+   "numero": 9,
+   "code": "Z9",
    "nom": "",
    "titre": "vue 1, ensemble",
    "proposee": false,
@@ -106,7 +1913,7 @@
      "genre": "cote",
      "rang": 1,
      "code": "L",
-     "ref": "Z1 · L",
+     "ref": "Z9 · L",
      "type": "Largeur",
      "libelle": "Largeur",
      "consigne": "",
@@ -118,1092 +1925,13 @@
       "x2": 1651,
       "y2": 332
      }
-    },
-    {
-     "id": "mwtetnk3ym0n2l",
-     "genre": "cote",
-     "rang": 2,
-     "code": "H",
-     "ref": "Z1 · H",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x1": 1188,
-      "y1": 300,
-      "x2": 1190,
-      "y2": 439
-     }
-    },
-    {
-     "id": "mwtezv6qaco46c",
-     "genre": "photo",
-     "rang": 3,
-     "code": "Photo 1",
-     "ref": "Z1 · Photo 1",
-     "numero": 1,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x": 1056,
-      "y": 511
-     }
-    },
-    {
-     "id": "mwtezz8y4efdyk",
-     "genre": "photo",
-     "rang": 4,
-     "code": "Photo 2",
-     "ref": "Z1 · Photo 2",
-     "numero": 2,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x": 1641,
-      "y": 421
-     }
-    },
-    {
-     "id": "mwtf03vrvskqp1",
-     "genre": "photo",
-     "rang": 5,
-     "code": "Photo 3",
-     "ref": "Z1 · Photo 3",
-     "numero": 3,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x": 61,
-      "y": 495
-     }
-    },
-    {
-     "id": "mwtev4z2grtg3b",
-     "genre": "question",
-     "rang": 6,
-     "code": "Q1",
-     "ref": "Z1 · Q1",
-     "numero": 1,
-     "libelle": "Profondeur du retour ?",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x": 1517,
-      "y": 421
-     }
-    },
-    {
-     "id": "mwtevgixm0q50x",
-     "genre": "question",
-     "rang": 7,
-     "code": "Q2",
-     "ref": "Z1 · Q2",
-     "numero": 2,
-     "libelle": "État global ? Possibilité de se fixer dessus ?",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x": 1567,
-      "y": 711
-     }
-    }
-   ]
-  },
-  {
-   "id": "auto-mwtesxfga92j64-0",
-   "numero": 2,
-   "code": "Z2",
-   "nom": "",
-   "titre": "vue 1",
-   "proposee": true,
-   "ensemble": false,
-   "totem": false,
-   "vues": [
-    {
-     "photo": "mwtesxfga92j64",
-     "x": 241,
-     "y": 440,
-     "w": 732,
-     "h": 469
-    }
-   ],
-   "elements": [
-    {
-     "id": "mwteunb7p9dmi6",
-     "genre": "cote",
-     "rang": 1,
-     "code": "L1",
-     "ref": "Z2 · L1",
-     "type": "Largeur",
-     "libelle": "Largeur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x1": 768,
-      "y1": 509,
-      "x2": 450,
-      "y2": 535
-     }
-    },
-    {
-     "id": "mwteux3ubk26fq",
-     "genre": "cote",
-     "rang": 2,
-     "code": "L2",
-     "ref": "Z2 · L2",
-     "type": "Largeur",
-     "libelle": "Largeur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x1": 935,
-      "y1": 597,
-      "x2": 766,
-      "y2": 594
-     }
-    },
-    {
-     "id": "mwtevclwg6ulu4",
-     "genre": "cote",
-     "rang": 3,
-     "code": "L3",
-     "ref": "Z2 · L3",
-     "type": "Largeur",
-     "libelle": "Largeur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x1": 938,
-      "y1": 757,
-      "x2": 973,
-      "y2": 754
-     }
-    },
-    {
-     "id": "mwtez82opx5mid",
-     "genre": "cote",
-     "rang": 4,
-     "code": "L4",
-     "ref": "Z2 · L4",
-     "type": "Largeur",
-     "libelle": "Largeur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x1": 277,
-      "y1": 733,
-      "x2": 426,
-      "y2": 749
-     }
-    },
-    {
-     "id": "mwteuj14tp2fdh",
-     "genre": "cote",
-     "rang": 5,
-     "code": "H1",
-     "ref": "Z2 · H1",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x1": 457,
-      "y1": 510,
-      "x2": 484,
-      "y2": 562
-     }
-    },
-    {
-     "id": "mwtev0t3xh3djg",
-     "genre": "cote",
-     "rang": 6,
-     "code": "H2",
-     "ref": "Z2 · H2",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x1": 807,
-      "y1": 476,
-      "x2": 808,
-      "y2": 873
-     }
-    },
-    {
-     "id": "mwtez5cn33qqd0",
-     "genre": "cote",
-     "rang": 7,
-     "code": "H3",
-     "ref": "Z2 · H3",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x1": 333,
-      "y1": 519,
-      "x2": 333,
-      "y2": 805
-     }
-    },
-    {
-     "id": "mwteztx1g8meqr",
-     "genre": "photo",
-     "rang": 8,
-     "code": "Photo 4",
-     "ref": "Z2 · Photo 4",
-     "numero": 4,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x": 577,
-      "y": 552
-     }
-    },
-    {
-     "id": "mwteub7vgdy46f",
-     "genre": "question",
-     "rang": 9,
-     "code": "Q3",
-     "ref": "Z2 · Q3",
-     "numero": 3,
-     "libelle": "Possibilité de mettre du vinyle ou plutôt plaque de Dibond préconisée ?",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x": 635,
-      "y": 533
-     }
-    },
-    {
-     "id": "mwteylrobfz4sl",
-     "genre": "question",
-     "rang": 10,
-     "code": "Q4",
-     "ref": "Z2 · Q4",
-     "numero": 4,
-     "libelle": "État global ? Possibilité de se fixer dessus ? Dibond préconisé ?",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x": 339,
-      "y": 642
-     }
-    }
-   ]
-  },
-  {
-   "id": "auto-mwtesxfga92j64-1",
-   "numero": 3,
-   "code": "Z3",
-   "nom": "",
-   "titre": "vue 1",
-   "proposee": true,
-   "ensemble": false,
-   "totem": false,
-   "vues": [
-    {
-     "photo": "mwtesxfga92j64",
-     "x": 1261,
-     "y": 153,
-     "w": 250,
-     "h": 308
-    }
-   ],
-   "elements": [
-    {
-     "id": "mwtetr2gw4zpvk",
-     "genre": "cote",
-     "rang": 1,
-     "code": "H",
-     "ref": "Z3 · H",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x1": 1382,
-      "y1": 215,
-      "x2": 1380,
-      "y2": 425
-     }
-    },
-    {
-     "id": "mwtezx6yraeldq",
-     "genre": "photo",
-     "rang": 2,
-     "code": "Photo 5",
-     "ref": "Z3 · Photo 5",
-     "numero": 5,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x": 1311,
-      "y": 258
-     }
-    },
-    {
-     "id": "mwtetv69jpsn94",
-     "genre": "question",
-     "rang": 3,
-     "code": "Q5",
-     "ref": "Z3 · Q5",
-     "numero": 5,
-     "libelle": "Épaisseur du retour",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x": 1461,
-      "y": 203
-     }
-    }
-   ]
-  },
-  {
-   "id": "auto-mwtesxfga92j64-2",
-   "numero": 4,
-   "code": "Z4",
-   "nom": "",
-   "titre": "vue 1",
-   "proposee": true,
-   "ensemble": false,
-   "totem": false,
-   "vues": [
-    {
-     "photo": "mwtesxfga92j64",
-     "x": 1567,
-     "y": 171,
-     "w": 150,
-     "h": 162
-    }
-   ],
-   "elements": [
-    {
-     "id": "mwtezybprn8dgb",
-     "genre": "photo",
-     "rang": 1,
-     "code": "Photo 6",
-     "ref": "Z4 · Photo 6",
-     "numero": 6,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x": 1667,
-      "y": 283
-     }
-    },
-    {
-     "id": "mwtetzi38x3qow",
-     "genre": "question",
-     "rang": 2,
-     "code": "Q6",
-     "ref": "Z4 · Q6",
-     "numero": 6,
-     "libelle": "Matière (qualité et matière)",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesxfga92j64",
-     "position": {
-      "x": 1617,
-      "y": 221
-     }
-    }
-   ]
-  },
-  {
-   "id": "auto-mwtesxtgrd6ijb-0",
-   "numero": 5,
-   "code": "Z5",
-   "nom": "",
-   "titre": "vue 3",
-   "proposee": true,
-   "ensemble": false,
-   "totem": false,
-   "vues": [
-    {
-     "photo": "mwtesxtgrd6ijb",
-     "x": 367,
-     "y": 223,
-     "w": 410,
-     "h": 1172
-    }
-   ],
-   "elements": [
-    {
-     "id": "mwtf0sdxv135j8",
-     "genre": "cote",
-     "rang": 1,
-     "code": "L1",
-     "ref": "Z5 · L1",
-     "type": "Largeur",
-     "libelle": "Largeur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxtgrd6ijb",
-     "position": {
-      "x1": 495,
-      "y1": 729,
-      "x2": 736,
-      "y2": 668
-     }
-    },
-    {
-     "id": "mwtf0uco5q8o26",
-     "genre": "cote",
-     "rang": 2,
-     "code": "L2",
-     "ref": "Z5 · L2",
-     "type": "Largeur",
-     "libelle": "Largeur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxtgrd6ijb",
-     "position": {
-      "x1": 732,
-      "y1": 591,
-      "x2": 775,
-      "y2": 597
-     }
-    },
-    {
-     "id": "mwtf0xrwkksuas",
-     "genre": "cote",
-     "rang": 3,
-     "code": "H1",
-     "ref": "Z5 · H1",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxtgrd6ijb",
-     "position": {
-      "x1": 540,
-      "y1": 250,
-      "x2": 544,
-      "y2": 1368
-     }
-    },
-    {
-     "id": "mwtf11abe1b08m",
-     "genre": "cote",
-     "rang": 4,
-     "code": "H2",
-     "ref": "Z5 · H2",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxtgrd6ijb",
-     "position": {
-      "x1": 399,
-      "y1": 960,
-      "x2": 394,
-      "y2": 1363
-     }
-    },
-    {
-     "id": "mwtf17shkj7jps",
-     "genre": "question",
-     "rang": 5,
-     "code": "Q7",
-     "ref": "Z5 · Q7",
-     "numero": 7,
-     "libelle": "Quelles sont les possibilités d'accès ? Ouvrable ? Démontable ?",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesxtgrd6ijb",
-     "position": {
-      "x": 459,
-      "y": 1064
-     }
-    },
-    {
-     "id": "mwtf1anj2vq9iu",
-     "genre": "question",
-     "rang": 6,
-     "code": "Q8",
-     "ref": "Z5 · Q8",
-     "numero": 8,
-     "libelle": "La nature du sol ? Possibilité de se fixer dessus pour la nouvelle enseigne ? Massif béton à prévoir ?",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesxtgrd6ijb",
-     "position": {
-      "x": 763,
-      "y": 1381
-     }
-    },
-    {
-     "id": "mwtf3mxqjbjhea",
-     "genre": "question",
-     "rang": 7,
-     "code": "Q9",
-     "ref": "Z5 · Q9",
-     "numero": 9,
-     "libelle": "Comment pensez-vous démonter et évacuer l'ancien totem ?",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesxtgrd6ijb",
-     "position": {
-      "x": 606,
-      "y": 393
-     }
-    }
-   ]
-  },
-  {
-   "id": "auto-mwtesxzopiol3k-0",
-   "numero": 6,
-   "code": "Z6",
-   "nom": "",
-   "titre": "vue 4",
-   "proposee": true,
-   "ensemble": false,
-   "totem": false,
-   "vues": [
-    {
-     "photo": "mwtesxzopiol3k",
-     "x": 368,
-     "y": 621,
-     "w": 571,
-     "h": 1179
-    }
-   ],
-   "elements": [
-    {
-     "id": "mwtf4manz5mpos",
-     "genre": "cote",
-     "rang": 1,
-     "code": "L",
-     "ref": "Z6 · L",
-     "type": "Largeur",
-     "libelle": "Largeur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxzopiol3k",
-     "position": {
-      "x1": 448,
-      "y1": 1582,
-      "x2": 912,
-      "y2": 1549
-     }
-    },
-    {
-     "id": "mwtf4qq6zsrn4n",
-     "genre": "cote",
-     "rang": 2,
-     "code": "H1",
-     "ref": "Z6 · H1",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxzopiol3k",
-     "position": {
-      "x1": 796,
-      "y1": 1165,
-      "x2": 854,
-      "y2": 1792
-     }
-    },
-    {
-     "id": "mwtf4v5joaxvbx",
-     "genre": "cote",
-     "rang": 3,
-     "code": "H2",
-     "ref": "Z6 · H2",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesxzopiol3k",
-     "position": {
-      "x1": 403,
-      "y1": 648,
-      "x2": 395,
-      "y2": 1800
-     }
-    },
-    {
-     "id": "mwtf6mimmf9wzt",
-     "genre": "photo",
-     "rang": 4,
-     "code": "Photo 7",
-     "ref": "Z6 · Photo 7",
-     "numero": 7,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwtesxzopiol3k",
-     "position": {
-      "x": 772,
-      "y": 1168
-     }
-    },
-    {
-     "id": "mwtf547e78oa0k",
-     "genre": "question",
-     "rang": 5,
-     "code": "Q10",
-     "ref": "Z6 · Q10",
-     "numero": 10,
-     "libelle": "Nouveau panneau à poser, possible de le fixer sur la grille ou faut-il un mode sandwich ?",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesxzopiol3k",
-     "position": {
-      "x": 710,
-      "y": 1219
-     }
-    }
-   ]
-  },
-  {
-   "id": "gen-mwtesy5y69vecw",
-   "numero": 7,
-   "code": "Z7",
-   "nom": "",
-   "titre": "vue 5, ensemble",
-   "proposee": false,
-   "ensemble": true,
-   "totem": false,
-   "vues": [
-    {
-     "photo": "mwtesy5y69vecw",
-     "x": 0,
-     "y": 0,
-     "w": 1350,
-     "h": 1800
-    }
-   ],
-   "elements": [
-    {
-     "id": "mwtf7mxt17m9qh",
-     "genre": "cote",
-     "rang": 1,
-     "code": "L1",
-     "ref": "Z7 · L1",
-     "type": "Largeur",
-     "libelle": "Largeur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x1": 557,
-      "y1": 319,
-      "x2": 1224,
-      "y2": 554
-     }
-    },
-    {
-     "id": "mwtf7z2vn4r9is",
-     "genre": "cote",
-     "rang": 2,
-     "code": "L2",
-     "ref": "Z7 · L2",
-     "type": "Largeur",
-     "libelle": "Largeur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x1": 522,
-      "y1": 605,
-      "x2": 1193,
-      "y2": 744
-     }
-    },
-    {
-     "id": "mwtfbcaiignn8s",
-     "genre": "cote",
-     "rang": 3,
-     "code": "H",
-     "ref": "Z7 · H",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x1": 761,
-      "y1": 713,
-      "x2": 797,
-      "y2": 1494
-     }
-    },
-    {
-     "id": "mwtf8g1lmmnfn1",
-     "genre": "question",
-     "rang": 4,
-     "code": "Q11",
-     "ref": "Z7 · Q11",
-     "numero": 11,
-     "libelle": "Matière et profondeur intérieure",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x": 764,
-      "y": 355
-     }
-    }
-   ]
-  },
-  {
-   "id": "auto-mwtesy5y69vecw-0",
-   "numero": 8,
-   "code": "Z8",
-   "nom": "",
-   "titre": "vue 5",
-   "proposee": true,
-   "ensemble": false,
-   "totem": false,
-   "vues": [
-    {
-     "photo": "mwtesy5y69vecw",
-     "x": 443,
-     "y": 231,
-     "w": 225,
-     "h": 473
-    }
-   ],
-   "elements": [
-    {
-     "id": "mwtf87wi1zd503",
-     "genre": "cote",
-     "rang": 1,
-     "code": "L",
-     "ref": "Z8 · L",
-     "type": "Largeur",
-     "libelle": "Largeur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x1": 520,
-      "y1": 486,
-      "x2": 546,
-      "y2": 493
-     }
-    },
-    {
-     "id": "mwtf7bnnio9s0m",
-     "genre": "cote",
-     "rang": 2,
-     "code": "H1",
-     "ref": "Z8 · H1",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x1": 632,
-      "y1": 258,
-      "x2": 566,
-      "y2": 581
-     }
-    },
-    {
-     "id": "mwtf7v7ft8s54n",
-     "genre": "cote",
-     "rang": 3,
-     "code": "H2",
-     "ref": "Z8 · H2",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x1": 625,
-      "y1": 586,
-      "x2": 641,
-      "y2": 676
-     }
-    },
-    {
-     "id": "mwtfbn1m73vwa2",
-     "genre": "photo",
-     "rang": 4,
-     "code": "Photo 8",
-     "ref": "Z8 · Photo 8",
-     "numero": 8,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x": 519,
-      "y": 690
-     }
-    },
-    {
-     "id": "mwtfbo7eir1q2n",
-     "genre": "photo",
-     "rang": 5,
-     "code": "Photo 9",
-     "ref": "Z8 · Photo 9",
-     "numero": 9,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x": 484,
-      "y": 542
-     }
-    }
-   ]
-  },
-  {
-   "id": "auto-mwtesy5y69vecw-1",
-   "numero": 9,
-   "code": "Z9",
-   "nom": "",
-   "titre": "vue 5",
-   "proposee": true,
-   "ensemble": false,
-   "totem": false,
-   "vues": [
-    {
-     "photo": "mwtesy5y69vecw",
-     "x": 942,
-     "y": 716,
-     "w": 313,
-     "h": 684
-    }
-   ],
-   "elements": [
-    {
-     "id": "mwtf9c6uvjz6et",
-     "genre": "cote",
-     "rang": 1,
-     "code": "L",
-     "ref": "Z9 · L",
-     "type": "Largeur",
-     "libelle": "Largeur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x1": 1064,
-      "y1": 1165,
-      "x2": 1228,
-      "y2": 1162
-     }
-    },
-    {
-     "id": "mwtf9g040qayqn",
-     "genre": "cote",
-     "rang": 2,
-     "code": "H1",
-     "ref": "Z9 · H1",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x1": 1176,
-      "y1": 948,
-      "x2": 1212,
-      "y2": 1373
-     }
-    },
-    {
-     "id": "mwtfaqkd3ywa81",
-     "genre": "cote",
-     "rang": 3,
-     "code": "H2",
-     "ref": "Z9 · H2",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x1": 969,
-      "y1": 743,
-      "x2": 992,
-      "y2": 1158
-     }
-    },
-    {
-     "id": "mwtfbjzgoxtala",
-     "genre": "photo",
-     "rang": 4,
-     "code": "Photo 10",
-     "ref": "Z9 · Photo 10",
-     "numero": 10,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x": 1050,
-      "y": 969
-     }
-    },
-    {
-     "id": "mwtfbkv9q2h9ss",
-     "genre": "photo",
-     "rang": 5,
-     "code": "Photo 11",
-     "ref": "Z9 · Photo 11",
-     "numero": 11,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x": 1210,
-      "y": 942
-     }
-    },
-    {
-     "id": "mwtf9itfizr5g5",
-     "genre": "question",
-     "rang": 6,
-     "code": "Q12",
-     "ref": "Z9 · Q12",
-     "numero": 12,
-     "libelle": "Matière derrière ? Largeur et hauteur",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesy5y69vecw",
-     "position": {
-      "x": 1118,
-      "y": 1047
-     }
-    }
-   ]
-  },
-  {
-   "id": "gen-mwtesyc0srypzn",
-   "numero": 10,
-   "code": "Z10",
-   "nom": "",
-   "titre": "vue 6, ensemble",
-   "proposee": false,
-   "ensemble": true,
-   "totem": false,
-   "vues": [
-    {
-     "photo": "mwtesyc0srypzn",
-     "x": 0,
-     "y": 0,
-     "w": 1800,
-     "h": 1350
-    }
-   ],
-   "elements": [
-    {
-     "id": "mwtfc3xf9utq1x",
-     "genre": "cote",
-     "rang": 1,
-     "code": "L",
-     "ref": "Z10 · L",
-     "type": "Largeur",
-     "libelle": "Largeur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesyc0srypzn",
-     "position": {
-      "x1": 414,
-      "y1": 453,
-      "x2": 1355,
-      "y2": 477
-     }
-    },
-    {
-     "id": "mwtfc6pfqbn3ij",
-     "genre": "cote",
-     "rang": 2,
-     "code": "H",
-     "ref": "Z10 · H",
-     "type": "Hauteur",
-     "libelle": "Hauteur",
-     "consigne": "",
-     "unite": "mm",
-     "photo": "mwtesyc0srypzn",
-     "position": {
-      "x1": 1056,
-      "y1": 341,
-      "x2": 1088,
-      "y2": 658
-     }
-    },
-    {
-     "id": "mwtfbtqb3q4vdo",
-     "genre": "photo",
-     "rang": 3,
-     "code": "Photo 12",
-     "ref": "Z10 · Photo 12",
-     "numero": 12,
-     "libelle": "",
-     "consigne": "",
-     "photo": "mwtesyc0srypzn",
-     "position": {
-      "x": 479,
-      "y": 662
-     }
-    },
-    {
-     "id": "mwtfc8t9fgembd",
-     "genre": "question",
-     "rang": 4,
-     "code": "Q13",
-     "ref": "Z10 · Q13",
-     "numero": 13,
-     "libelle": "Comment est le cadre existant ? Peint ?",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesyc0srypzn",
-     "position": {
-      "x": 773,
-      "y": 652
-     }
-    },
-    {
-     "id": "mwtfd268f92w4g",
-     "genre": "question",
-     "rang": 5,
-     "code": "Q14",
-     "ref": "Z10 · Q14",
-     "numero": 14,
-     "libelle": "Épaisseur ?",
-     "attendu": "oui_non",
-     "choix": [],
-     "photo": "mwtesyc0srypzn",
-     "position": {
-      "x": 1357,
-      "y": 662
-     }
     }
    ]
   },
   {
    "id": "gen-mwtesyi7iz0tet",
-   "numero": 11,
-   "code": "Z11",
+   "numero": 10,
+   "code": "Z10",
    "nom": "",
    "titre": "vue 7, ensemble",
    "proposee": false,
@@ -1224,7 +1952,7 @@
      "genre": "cote",
      "rang": 1,
      "code": "L",
-     "ref": "Z11 · L",
+     "ref": "Z10 · L",
      "type": "Largeur",
      "libelle": "Largeur",
      "consigne": "",
@@ -1242,7 +1970,7 @@
      "genre": "cote",
      "rang": 2,
      "code": "H1",
-     "ref": "Z11 · H1",
+     "ref": "Z10 · H1",
      "type": "Hauteur",
      "libelle": "Hauteur",
      "consigne": "",
@@ -1260,7 +1988,7 @@
      "genre": "cote",
      "rang": 3,
      "code": "H2",
-     "ref": "Z11 · H2",
+     "ref": "Z10 · H2",
      "type": "Hauteur",
      "libelle": "Hauteur",
      "consigne": "",
@@ -1271,6 +1999,99 @@
       "y1": 593,
       "x2": 626,
       "y2": 1800
+     }
+    }
+   ]
+  },
+  {
+   "id": "gen-mwtesyoq7fgkqc",
+   "numero": 11,
+   "code": "Z11",
+   "nom": "",
+   "titre": "vue 8, ensemble",
+   "proposee": false,
+   "ensemble": true,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesyoq7fgkqc",
+     "x": 0,
+     "y": 0,
+     "w": 1350,
+     "h": 1800
+    }
+   ],
+   "elements": [
+    {
+     "id": "mx4umtnwgqpsf6",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L",
+     "ref": "Z11 · L",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesyoq7fgkqc",
+     "position": {
+      "x1": 185,
+      "y1": 516,
+      "x2": 973,
+      "y2": 418
+     }
+    },
+    {
+     "id": "mx4umw3xatult0",
+     "genre": "cote",
+     "rang": 2,
+     "code": "H",
+     "ref": "Z11 · H",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesyoq7fgkqc",
+     "position": {
+      "x1": 484,
+      "y1": 232,
+      "x2": 489,
+      "y2": 827
+     }
+    },
+    {
+     "id": "mx4un0a3we4j9f",
+     "genre": "photo",
+     "rang": 3,
+     "code": "Photo 20",
+     "ref": "Z11 · Photo 20",
+     "numero": 20,
+     "libelle": "",
+     "consigne": "Photographier la fixation pour voir comment c'est fixé.",
+     "photo": "mwtesyoq7fgkqc",
+     "position": {
+      "x": 564,
+      "y": 830
+     }
+    },
+    {
+     "id": "mx4uo6npcnzkjx",
+     "genre": "question",
+     "rang": 4,
+     "code": "Q15",
+     "ref": "Z11 · Q15",
+     "numero": 15,
+     "libelle": "Relever la matière du support existant.",
+     "attendu": "choix",
+     "choix": [
+      "Béton",
+      "Bois",
+      "Métal",
+      "Autre matériau"
+     ],
+     "photo": "mwtesyoq7fgkqc",
+     "position": {
+      "x": 881,
+      "y": 613
      }
     }
    ]

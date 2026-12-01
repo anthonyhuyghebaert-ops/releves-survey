@@ -1,6 +1,6 @@
 # PR-001872 · Zolpan · Bordeaux Medoc
 
-- Fiche : version 3
+- Fiche : version 4
 - Lien du poseur : https://anthonyhuyghebaert-ops.github.io/releves-survey/r/zwlcprge2jg45nzw/
 - Lien d’essai : https://anthonyhuyghebaert-ops.github.io/releves-survey/r/zwlcprge2jg45nzw/?essai=1
-- 57 points, 11 zones
+- 102 points, 11 zones, dont 1 zone(s) Totem
