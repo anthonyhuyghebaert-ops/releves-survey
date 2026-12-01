@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Relevés survey · suivi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Instrument+Sans:wght@400..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0F0D0C;--or:#E85E10;--smoke:#6E655C;--line:#DADADA;--mist:#F1F1F0;--ok:#1B8A3A}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.45 "Instrument Sans",Arial,sans-serif}
+header{background:var(--ink);color:#fff;padding:22px 18px 18px}
+.eyebrow{font:700 11px/1 "Space Mono","Courier New",monospace;letter-spacing:.09em;text-transform:uppercase;color:#FF7A2E;margin:0 0 10px}
+h1{font:800 40px/.92 "Bricolage Grotesque","Arial Black",sans-serif;letter-spacing:-.035em;margin:0}h1 em{font-style:normal;color:#FF7A2E}
+.sum{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:16px}
+.sum div{background:#1C1815;padding:10px 12px}.sum b{display:block;font:800 26px/1 "Bricolage Grotesque","Arial Black",sans-serif}.sum span{font:700 10px/1.2 "Space Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:#DADADA}
+.sum .g b{color:#5BD17E}.sum .o b{color:#FF7A2E}
+main{padding:14px 14px 40px;max-width:640px;margin:0 auto}
+.bar{display:flex;gap:8px;align-items:center;margin:0 0 12px}
+.bar button{flex:0 0 auto;min-height:48px;padding:0 16px;border:2px solid var(--ink);background:#fff;font:700 16px "Instrument Sans",Arial,sans-serif;color:var(--ink)}
+.bar p{margin:0;font-size:13px;color:var(--smoke);line-height:1.3}
+.tabs{display:flex;gap:6px;margin:0 0 12px}.tabs button{flex:1;min-height:44px;border:2px solid var(--line);background:#fff;font:700 14px "Instrument Sans",Arial,sans-serif;color:var(--smoke)}.tabs button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.card{border:1px solid var(--line);margin:0 0 12px;border-left:6px solid var(--or)}
+.card.ok{border-left-color:var(--ok)}
+.top{padding:12px 12px 8px}
+.pr{font:700 11px/1 "Space Mono",monospace;letter-spacing:.08em;color:var(--smoke)}
+h2{font:800 22px/1.05 "Bricolage Grotesque","Arial Black",sans-serif;letter-spacing:-.02em;margin:5px 0 3px}
+.ad{font-size:13px;color:var(--smoke);margin:0}
+.st{display:inline-block;margin-top:8px;padding:6px 9px;font:700 11px/1.2 "Space Mono",monospace;letter-spacing:.05em;text-transform:uppercase;background:var(--or);color:#fff}
+.ok .st{background:var(--ok)}
+.meta{font-size:13px;color:var(--smoke);margin:8px 0 0}
+.act{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.act a{background:#fff;min-height:48px;display:flex;align-items:center;justify-content:center;text-align:center;padding:6px;font-weight:700;font-size:14px;color:var(--ink);text-decoration:none}
+.act a.full{grid-column:1/-1;background:var(--ok);color:#fff}
+.err{padding:14px;border:2px solid #D4121E;color:#D4121E;font-weight:600}
+footer{font:400 11px/1.4 "Space Mono",monospace;color:var(--smoke);text-transform:uppercase;letter-spacing:.06em;text-align:center;padding:0 14px 30px}
+</style></head><body>
+<header><p class="eyebrow">DT Signs × DK Printing · suivi</p><h1>Relevés<br><em>survey</em>.</h1>
+<div class="sum"><div><b id="n-all">–</b><span>dossiers en ligne</span></div><div class="g"><b id="n-ok">–</b><span>relevés reçus</span></div><div class="o"><b id="n-ko">–</b><span>en attente</span></div></div></header>
+<main>
+<div class="bar"><button type="button" id="rf">Rafraîchir</button><p id="maj">Chargement…</p></div>
+<div class="tabs"><button type="button" data-f="all" aria-pressed="true">Tous</button><button type="button" data-f="ko" aria-pressed="false">En attente</button><button type="button" data-f="ok" aria-pressed="false">Reçus</button></div>
+<div id="list"></div>
+</main>
+<footer>Page de suivi privée · ne pas diffuser</footer>
+<script>
+(function () {
+  var BASE = '../../r/', APERCU = '../../apercu.html?l=', D = null, FIL = 'all';
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function dt(s) { var d = new Date(s); return isNaN(d) ? '' : d.toLocaleString('fr-FR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).replace(',', ' à'); }
+  function draw() {
+    var ok = D.dossiers.filter(function (x) { return x.recu; }).length, h = '';
+    document.getElementById('n-all').textContent = D.dossiers.length; document.getElementById('n-ok').textContent = ok; document.getElementById('n-ko').textContent = D.dossiers.length - ok;
+    document.getElementById('maj').innerHTML = 'Relevés reçus vérifiés le <b>' + esc(dt(D.verifieLe)) + '</b>.<br>Liste des dossiers du ' + esc(dt(D.majLe)) + '.';
+    D.dossiers.forEach(function (x) {
+      if ((FIL === 'ok' && !x.recu) || (FIL === 'ko' && x.recu)) return;
+      h += '<article class="card' + (x.recu ? ' ok' : '') + '"><div class="top"><span class="pr">' + esc(x.pr) + ' · V' + esc(x.v) + '</span><h2>' + esc(x.site) + '</h2><p class="ad">' + esc(x.adresse) + '</p>' +
+        '<span class="st">' + (x.recu ? 'Relevé reçu le ' + esc(dt(x.recu.le)) : 'Relevé en attente') + '</span>' +
+        '<p class="meta">' + x.points + ' points · ' + x.zones + ' zone' + (x.zones > 1 ? 's' : '') + (x.totems ? ' · ' + x.totems + ' totem' + (x.totems > 1 ? 's' : '') : '') + '</p></div><div class="act">' +
+        (x.recu && x.recu.dossier ? '<a class="full" href="' + esc(x.recu.dossier) + '">Ouvrir le relevé reçu (Drive)</a>' : '') +
+        '<a href="' + BASE + esc(x.lien) + '/?essai=1">Formulaire en mode essai</a><a href="' + APERCU + esc(x.lien) + '">Aperçu iPhone</a></div></article>';
+    });
+    document.getElementById('list').innerHTML = h || '<p class="ad">Aucun dossier dans cette vue.</p>';
+  }
+  function load() {
+    document.getElementById('maj').textContent = 'Chargement…';
+    fetch('etat.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) { D = j; draw(); }, function () { document.getElementById('list').innerHTML = '<p class="err">Impossible de charger la liste. Vérifie le réseau puis touche « Rafraîchir ».</p>'; document.getElementById('maj').textContent = ''; });
+  }
+  document.getElementById('rf').addEventListener('click', load);
+  document.querySelector('.tabs').addEventListener('click', function (ev) { var b = ev.target.closest('button'); if (!b) return; FIL = b.dataset.f; [].forEach.call(document.querySelectorAll('.tabs button'), function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); if (D) draw(); });
+  load();
+})();
+</script></body></html>

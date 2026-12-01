@@ -1,0 +1,165 @@
+{
+ "majLe": "2026-12-01T15:58:25.250Z",
+ "verifieLe": "2026-12-01T17:00:00+01:00",
+ "dossiers": [
+  {
+   "pr": "PR-003713",
+   "site": "Tollens Lorient",
+   "enseigne": "Cromology",
+   "adresse": "6 rue François Toullec, 56100 Lorient",
+   "v": 1,
+   "lien": "wplbqkddkkkplym5",
+   "points": 75,
+   "zones": 4,
+   "totems": 1,
+   "recu": null
+  },
+  {
+   "pr": "PR-003712",
+   "site": "Tollens Pontivy",
+   "enseigne": "Cromology",
+   "adresse": "rue Henri Moissan, parc d'activités de Gohélève Nord, 56920 Noyal-Pontivy.",
+   "v": 1,
+   "lien": "nndzvwde2afkulgi",
+   "points": 53,
+   "zones": 5,
+   "totems": 0,
+   "recu": null
+  },
+  {
+   "pr": "PR-003671",
+   "site": "Tollens Grigny",
+   "enseigne": "Cromology",
+   "adresse": "15 rue des Halles, 91350 GRIGNY",
+   "v": 4,
+   "lien": "b7bbd2fjzxde5bps",
+   "points": 73,
+   "zones": 4,
+   "totems": 0,
+   "recu": null
+  },
+  {
+   "pr": "PR-003667",
+   "site": "Tollens Saint-Quentin",
+   "enseigne": "Cromology",
+   "adresse": "21 boulevard Léon Blum, 02100 SAINT QUENTIN",
+   "v": 5,
+   "lien": "jo3pifxt5dilsloi",
+   "points": 58,
+   "zones": 7,
+   "totems": 0,
+   "recu": null
+  },
+  {
+   "pr": "PR-003666",
+   "site": "Tollens Massy",
+   "enseigne": "Cromology",
+   "adresse": "ADHIKA PARK, 16 Rue du Zéphyr, 91140 Villejust",
+   "v": 3,
+   "lien": "jylpblhnzbata4u4",
+   "points": 43,
+   "zones": 3,
+   "totems": 0,
+   "recu": null
+  },
+  {
+   "pr": "PR-003665",
+   "site": "Tollens Boulogne",
+   "enseigne": "Cromology",
+   "adresse": "109 bis route de la Reine, 92100 BOULOGNE BILLANCOURT",
+   "v": 5,
+   "lien": "lns5nbdtwtjgwnoo",
+   "points": 61,
+   "zones": 5,
+   "totems": 0,
+   "recu": null
+  },
+  {
+   "pr": "PR-003664",
+   "site": "Zolpan Chambourcy",
+   "enseigne": "Cromology",
+   "adresse": "43 route de Mantes, 78240 CHAMBOURCY",
+   "v": 5,
+   "lien": "dach2ucxwnwth73q",
+   "points": 77,
+   "zones": 7,
+   "totems": 1,
+   "recu": null
+  },
+  {
+   "pr": "PR-003663",
+   "site": "Zolpan Mantes-La-Jolie",
+   "enseigne": "Cromology",
+   "adresse": "5 rue de la Dordogne, 78200 BUCHELAY",
+   "v": 5,
+   "lien": "krx5oph7gcl2e5ew",
+   "points": 52,
+   "zones": 7,
+   "totems": 0,
+   "recu": null
+  },
+  {
+   "pr": "PR-003662",
+   "site": "Zolpan Beauvais",
+   "enseigne": "Cromology",
+   "adresse": "10 rue Arago, 60000 BEAUVAIS",
+   "v": 16,
+   "lien": "5fa6mk3ktcrmuvqw",
+   "points": 40,
+   "zones": 5,
+   "totems": 0,
+   "recu": {
+    "le": "2026-11-30T23:38:00+01:00",
+    "dossier": "https://drive.google.com/drive/folders/1gIbbES0PKqNi5ZBmnx519u1y-Xpg2vW-"
+   }
+  },
+  {
+   "pr": "PR-003651",
+   "site": "Zolpan Rosny-Sous-Bois",
+   "enseigne": "Cromology",
+   "adresse": "5 Rue Joseph et Etienne Montgolfier, 93110 ROSNY SOUS BOIS",
+   "v": 5,
+   "lien": "dgweub6aekvgiq4g",
+   "points": 127,
+   "zones": 7,
+   "totems": 3,
+   "recu": null
+  },
+  {
+   "pr": "PR-003534",
+   "site": "Amiens",
+   "enseigne": "Socoo'C",
+   "adresse": "Zone d'activité commerciale de l'Arc, Rue Jean-Baptiste Delambre, 80330 Longueau",
+   "v": 1,
+   "lien": "wchd7ipkc4yhvl4d",
+   "points": 43,
+   "zones": 4,
+   "totems": 0,
+   "recu": null
+  },
+  {
+   "pr": "PR-003108",
+   "site": "Amiens",
+   "enseigne": "Socoo'C",
+   "adresse": "",
+   "v": 4,
+   "lien": "wv52qdefig2mqxxw",
+   "points": 15,
+   "zones": 1,
+   "totems": 0,
+   "recu": null
+  },
+  {
+   "pr": "PR-001872",
+   "site": "Bordeaux Medoc",
+   "enseigne": "Zolpan",
+   "adresse": "168 ter Cr du Médoc, 33000 Bordeaux",
+   "v": 4,
+   "lien": "zwlcprge2jg45nzw",
+   "points": 103,
+   "zones": 11,
+   "totems": 1,
+   "recu": null
+  }
+ ]
+}
