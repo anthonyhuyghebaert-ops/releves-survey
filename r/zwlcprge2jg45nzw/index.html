@@ -92,6 +92,7 @@ input:focus,textarea:focus,button:focus-visible{outline:3px solid var(--or);outl
 .zl button{min-height:68px}.zl .lb b{display:block;font-size:17px}.zl .lb small{display:block;color:var(--gray);font-size:14px}
 .lst .st{font-size:14px;color:var(--gray);white-space:nowrap}
 .lst .st.ok{color:var(--ok);font-weight:700}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}.shots figure{margin:0;position:relative}.shots img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:1px solid var(--line);background:var(--mist)}.shots button{position:absolute;top:4px;right:4px;width:34px;height:34px;border:2px solid #fff;border-radius:50%;background:#0F0D0C;color:#fff;font-size:18px;font-weight:700;line-height:1;padding:0}.shots figcaption{font-size:12px;text-align:center;color:var(--smoke,#6E655C)}
 .shot{width:100%;max-height:46vh;object-fit:contain;background:var(--mist);border:1px solid var(--line);display:block;margin:10px 0}
 .card{background:#fff;border:1px solid #CFC7BB;border-left:4px solid var(--red);padding:12px;scroll-margin-top:150px;min-width:0}
 .card.ok{border-left-color:var(--ok)}.card.opt{border-left:1px solid #CFC7BB}
@@ -234,11 +235,22 @@ function idbPut(id, data) {
   if (!IDB) return;
   try { var t = IDB.transaction('shots', 'readwrite'); t.objectStore('shots').put(data, KEY + '|' + id); t.onerror = t.onabort = function () { idbOk = false; }; } catch (e) { idbOk = false; }
 }
+function idbDel(id) { if (!IDB) return; try { IDB.transaction('shots', 'readwrite').objectStore('shots').delete(KEY + '|' + id); } catch (e) { /* restera sur l'appareil, sans effet */ } }
+/* plusieurs photos par point : la premi\u00e8re sous l'identifiant du point, les suivantes sous id~n ; photos suppl\u00e9mentaires de fin de relev\u00e9 sous sup~n */
+var SUP = 'sup', MAXP = 8, MAXSUP = 20;
+function shotKeys(id) { var p = id + '~'; return Object.keys(SHOTS).filter(function (k) { return k === id || k.indexOf(p) === 0; }).sort(function (a, b) { return (a === id ? 0 : Number(a.slice(p.length)) || 0) - (b === id ? 0 : Number(b.slice(p.length)) || 0); }); }
+function shotNew(id) { if (id !== SUP && !SHOTS[id]) return id; var p = id + '~', n = 1; Object.keys(SHOTS).forEach(function (k) { if (k.indexOf(p) === 0) n = Math.max(n, Number(k.slice(p.length)) || 0); }); return p + (n + 1); }
+function shotDrop(k) {
+  var id = k.split('~')[0]; if (!SHOTS[k]) return;
+  delete SHOTS[k]; idbDel(k);
+  if (k === id && id !== SUP) { var ks = shotKeys(id); if (ks.length) { var l = ks[ks.length - 1]; SHOTS[id] = SHOTS[l]; idbPut(id, SHOTS[id]); delete SHOTS[l]; idbDel(l); } else if (R.rep[id]) delete R.rep[id].prise; }
+}
+function shotGrid(id, lab) { var ks = shotKeys(id); if (!ks.length) return ''; var h = '<div class="shots">'; ks.forEach(function (k, i) { h += '<figure><img alt="' + lab + ' ' + (i + 1) + '" src="' + SHOTS[k] + '"><button type="button" data-sx="' + esc(k) + '" aria-label="Retirer cette photo">\u00d7</button><figcaption>' + (i + 1) + '</figcaption></figure>'; }); return h + '</div>'; }
 function idbLoad(cb) {
   if (!IDB) { cb(); return; }
   try {
     var st = IDB.transaction('shots', 'readonly').objectStore('shots'), rg = IDBKeyRange.bound(KEY + '|', KEY + '|\uffff'), q = st.openCursor(rg);
-    q.onsuccess = function () { var c = q.result; if (!c) { cb(); return; } var id = String(c.key).slice(KEY.length + 1); if (ELS[id] && typeof c.value === 'string' && !SHOTS[id]) SHOTS[id] = c.value; c.continue(); };
+    q.onsuccess = function () { var c = q.result; if (!c) { cb(); return; } var id = String(c.key).slice(KEY.length + 1); var b0 = id.split('~')[0]; if ((ELS[b0] || b0 === SUP) && typeof c.value === 'string' && !SHOTS[id]) SHOTS[id] = c.value; c.continue(); };
     q.onerror = function () { cb(); };
   } catch (e) { cb(); }
 }
@@ -708,9 +720,12 @@ function field(e) {
     if (!WIDE) h += '<label class="f" for="n-' + id + '">Remarque (facultatif)</label><input id="n-' + id + '" type="text" data-f="' + id + ':n" value="' + esc(r.n || '') + '">';
   } else if (e.genre === 'photo') {
     if (e.consigne) h += '<p class="cons">' + esc(e.consigne) + '</p>';
-    if (SHOTS[e.id]) h += '<img class="shot" alt="Photo ' + e.numero + ' prise" src="' + SHOTS[e.id] + '">';
+    var nk = shotKeys(e.id).length, full = nk >= MAXP;
+    if (nk === 1) h += '<img class="shot" alt="Photo ' + e.numero + ' prise" src="' + SHOTS[e.id] + '"><div class="row"><button type="button" class="btn sm" data-sx="' + id + '">Retirer cette photo</button></div>';
+    else if (nk > 1) h += shotGrid(e.id, 'Photo ' + e.numero);
     else if (r.prise && !r.imp) h += '<p class="note err">La photo prise n\u2019a pas \u00e9t\u00e9 conserv\u00e9e (page ferm\u00e9e). Reprends-la.</p>';
-    h += '<div class="row"><label class="btn btn-ink shot" style="flex:1 1 220px">' + (SHOTS[e.id] ? 'Reprendre la photo' : 'Prendre la photo') + '<input type="file" accept="image/*" capture="environment" data-shot="' + id + '" hidden' + (r.imp ? ' disabled' : '') + '></label><label class="btn" style="flex:1 1 220px">Choisir dans mes photos<input type="file" accept="image/*" data-shot="' + id + '" hidden' + (r.imp ? ' disabled' : '') + '></label>';
+    if (nk) h += '<p class="note ok">' + nk + ' photo' + (nk > 1 ? 's' : '') + ' prise' + (nk > 1 ? 's' : '') + '. ' + (full ? 'Maximum atteint pour ce point.' : 'Tu peux en ajouter d\u2019autres, ou passer \u00e0 la suite.') + '</p>';
+    h += '<div class="row"><label class="btn btn-ink shot" style="flex:1 1 220px">' + (nk ? 'Ajouter une autre photo' : 'Prendre la photo') + '<input type="file" accept="image/*" capture="environment" data-shot="' + id + '" hidden' + (r.imp || full ? ' disabled' : '') + '></label><label class="btn" style="flex:1 1 220px">Choisir dans mes photos<input type="file" accept="image/*" multiple data-shot="' + id + '" hidden' + (r.imp || full ? ' disabled' : '') + '></label>';
     h += '<button type="button" class="btn" data-t="' + id + ':imp" aria-pressed="' + (r.imp ? 'true' : 'false') + '">Photo impossible</button></div>';
     if (!OBLIGATOIRE) h += '<div class="row"><button type="button" class="btn sm tsk" data-ts="' + id + '">Passer cette photo (essai)</button></div>';
     if (r.imp) h += reason(e, r);
@@ -906,6 +921,11 @@ function render(keepScroll) {
       fix.slice(0, 60).forEach(function (c) { h += '<li><button type="button" ' + (c.e ? 'data-go="' + esc(c.e.id) + '"' : 'data-intro="1"') + '>' + (c.e ? pill(c.e) : '') + '<span class="lb">' + (c.e ? (c.e.zone ? esc(c.e.zone.code) + ' \u00b7 ' : '') + title(c.e) : 'Poseur') + '</span><span class="st">' + esc(c.why) + '</span></button></li>'; });
       h += '</ul><p class="note' + (OBLIGATOIRE ? ' err' : '') + '">' + (OBLIGATOIRE ? 'Le relev\u00e9 ne peut pas \u00eatre envoy\u00e9 tant que cette liste n\u2019est pas vide : chaque point doit \u00eatre renseign\u00e9, ou marqu\u00e9 \u00ab non mesurable \u00bb / \u00ab photo impossible \u00bb avec sa raison. ' : 'Mode essai : l\u2019envoi reste possible. ') + 'Tu peux fermer la page et revenir plus tard en rescannant le QR code : tout est gard\u00e9 sur ce t\u00e9l\u00e9phone.</p>';
     } else h += '<p class="hint">Tout est renseign\u00e9 : le relev\u00e9 peut \u00eatre envoy\u00e9.</p>';
+    var ns = shotKeys(SUP).length;
+    h += '<h2>Photos suppl\u00e9mentaires</h2><p class="cons">Tu as d\u2019autres photos utiles (acc\u00e8s, d\u00e9tail, d\u00e9faut, environnement) ? Ajoute-les ici avant d\u2019envoyer.</p>' + shotGrid(SUP, 'Photo suppl\u00e9mentaire');
+    if (ns) h += '<p class="note ok">' + ns + ' photo' + (ns > 1 ? 's' : '') + ' suppl\u00e9mentaire' + (ns > 1 ? 's' : '') + '.' + (ns >= MAXSUP ? ' Maximum atteint.' : '') + '</p>';
+    h += '<div class="row"><label class="btn btn-ink shot" style="flex:1 1 220px">' + (ns ? 'Ajouter une autre photo' : 'Prendre une photo en plus') + '<input type="file" accept="image/*" capture="environment" data-shot="' + SUP + '" hidden' + (ns >= MAXSUP ? ' disabled' : '') + '></label><label class="btn" style="flex:1 1 220px">Choisir dans mes photos<input type="file" accept="image/*" multiple data-shot="' + SUP + '" hidden' + (ns >= MAXSUP ? ' disabled' : '') + '></label></div>';
+    if (!ns) h += '<p class="hint">Rien \u00e0 ajouter ? Envoie directement.</p>';
     if (!ENVOI) h += '<div class="note">Le relev\u00e9 produit deux fichiers : les <b>donn\u00e9es</b> (.json) et un <b>r\u00e9capitulatif</b> (.pdf) avec les photos. Envoie les deux \u00e0 ton charg\u00e9 de projet.</div>';
     h += '<button type="button" class="btn btn-or btn-block" id="b-send"' + (OBLIGATOIRE && fix.length ? ' disabled' : '') + '>' + (sent ? 'Renvoyer le relev\u00e9' : 'Envoyer le relev\u00e9') + '</button><div class="row"><button type="button" class="btn btn-block" id="b-dl">' + (ENVOI ? 'T\u00e9l\u00e9charger une copie' : 'T\u00e9l\u00e9charger les fichiers') + '</button></div><p class="hint" id="send-msg" role="status" style="margin-top:12px"></p>';
   }
@@ -1102,7 +1122,7 @@ app.addEventListener('input', function (ev) {
   var card = t.closest('[data-card]'); if (card) card.classList.toggle('ok', isDone(ELS[card.dataset.card]));
 });
 app.addEventListener('click', function (ev) {
-  var b = ev.target.closest('[data-go],[data-t],[data-yn],[data-rs],[data-zone],[data-intro],[data-ok],[data-resume],[data-fin],[data-cm],[data-clr],[data-cant],[data-camko],[data-camskip],[data-ch],[data-tn],[data-ts],[data-okp],[data-okt],[data-tx],[data-back],[data-fill],#b-send,#b-dl');
+  var b = ev.target.closest('[data-sx],[data-go],[data-t],[data-yn],[data-rs],[data-zone],[data-intro],[data-ok],[data-resume],[data-fin],[data-cm],[data-clr],[data-cant],[data-camko],[data-camskip],[data-ch],[data-tn],[data-ts],[data-okp],[data-okt],[data-tx],[data-back],[data-fill],#b-send,#b-dl');
   if (!b) {
     /* c\u00e2blage : un appui sur la photo pose un rep\u00e8re \u00e0 l'endroit de l'arriv\u00e9e \u00e9lectrique */
     var sv = ev.target.closest && ev.target.closest('svg.view'), ce = WIDE ? (selId ? ELS[selId] : null) : (STEPS[cur].t === 'el' ? STEPS[cur].e : null);
@@ -1135,6 +1155,7 @@ app.addEventListener('click', function (ev) {
   if (d.okt) { ttAck(); render(); return; }
   if (d.tx) { var qx = rep(d.tx); if (qx.np && qx.rs === '\u00c7a ne correspond pas') { qx.np = false; qx.rs = ''; } else { qx.np = true; qx.rs = '\u00c7a ne correspond pas'; qx.r = ''; } save(); render(true); var tx2 = document.getElementById('p-' + d.tx); if (tx2) { tx2.focus(); if (tx2.scrollIntoView) tx2.scrollIntoView({ block: 'center' }); } return; }
   if (d.okp) { R.okp = true; noteOn = false; save(); selId = null; go(findStep('start')); return; }
+  if (d.sx) { shotDrop(d.sx); save(); render(true); return; }
   if (d.ts) { var e0 = ELS[d.ts], q0 = rep(d.ts); if (!e0) return; if (e0.genre === 'photo') q0.imp = true; else if (e0.genre === 'cote') q0.nm = true; else q0.np = true; q0.rs = 'Essai'; save(); if (!WIDE && STEPS[cur].t === 'el' && STEPS[cur].e.id === d.ts) { goNext(); return; } render(true); return; }
   if (d.tn) { i = d.tn.indexOf(':'); id = d.tn.slice(0, i); var tq = rep(id), tv = d.tn.slice(i + 1); if (tq.np && tq.rs === tv) { tq.np = false; tq.rs = ''; } else { tq.np = true; tq.rs = tv; tq.r = ''; } save(); if (tq.np && !WIDE && STEPS[cur].t === 'el' && STEPS[cur].e.id === id) { goNext(); return; } render(true); return; }
   if (d.camko) { R.cam = 'ko'; save(); render(true); return; }
@@ -1157,16 +1178,23 @@ app.addEventListener('change', function (ev) {
   var t = ev.target;
   if (t.dataset.camtest && t.files && t.files[0]) { R.cam = 'ok'; try { localStorage.setItem(CAM_VU, '1'); } catch (e) { /* redemand\u00e9 la prochaine fois */ } save(); render(true); toast('Appareil photo : \u00e7a marche. Tu peux commencer.'); return; }
   if (!t.dataset.shot || !t.files || !t.files[0]) return;
-  var id = t.dataset.shot, url = URL.createObjectURL(t.files[0]), img = new Image();
-  img.onload = function () {
-    var m = 1600, k = Math.min(1, m / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement('canvas');
-    c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
-    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
-    SHOTS[id] = c.toDataURL('image/jpeg', 0.82); URL.revokeObjectURL(url); idbPut(id, SHOTS[id]);
-    var r = rep(id); r.prise = new Date().toISOString(); r.imp = false; r.np = false; delete r.rs; delete r.rd; save(); render(true);
+  var id = t.dataset.shot, isSup = id === SUP, isPh = !isSup && ELS[id] && ELS[id].genre === 'photo', fs = [].slice.call(t.files), max = isSup ? MAXSUP : isPh ? MAXP : 1;
+  var one = function () {
+    var f = fs.shift(); if (!f || ((isSup || isPh) && shotKeys(id).length >= max)) { save(); render(true); return; }
+    var url = URL.createObjectURL(f), img = new Image();
+    img.onload = function () {
+      var first = !isSup && (!isPh || !SHOTS[id]), m = first ? 1600 : 1280, k = Math.min(1, m / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement('canvas');
+      c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      var key = isSup || isPh ? shotNew(id) : id;
+      SHOTS[key] = c.toDataURL('image/jpeg', first ? 0.82 : 0.78); URL.revokeObjectURL(url); idbPut(key, SHOTS[key]);
+      if (!isSup) { var r = rep(id); r.prise = new Date().toISOString(); r.imp = false; r.np = false; delete r.rs; delete r.rd; }
+      one();
+    };
+    img.onerror = function () { URL.revokeObjectURL(url); one(); };
+    img.src = url;
   };
-  img.onerror = function () { URL.revokeObjectURL(url); };
-  img.src = url;
+  one();
 });
 app.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' && ev.target.matches && ev.target.matches('.big input')) { ev.preventDefault(); ev.target.blur(); goNext(); } });
 document.getElementById('b-prev').addEventListener('click', goBack);
@@ -1245,10 +1273,11 @@ document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && 
 /* ---------- sortie : donn\u00e9es + r\u00e9capitulatif ---------- */
 function answer() {
   var out = { format: 'releve-survey', schema: 1, fiche: { id: F.id, version: F.version, empreinte: F.empreinte, pr: F.pr, site: F.site }, poseur: R.poseur, debut: R.debut, fin: new Date().toISOString(), unite: U, test: !OBLIGATOIRE, reponses: {}, zones: {}, photos: {} };
+  var plus = [];
   ALL.forEach(function (e) {
     var r = R.rep[e.id] || {}, o = { ref: e.ref, genre: e.genre };
     if (e.genre === 'cote') { o.valeur = r.nm ? null : num(r.v); o.unite = e.unite || U; o.nonMesurable = !!r.nm; if (r.nm) o.raison = [r.rs, r.rd].filter(Boolean).join(' : '); if (ttNA(e)) { o.valeur = null; o.nonMesurable = true; o.raison = !e.totemCote ? 'Remplac\u00e9e par les cotes sur le dessin du totem' : ttMode(e.zone) === 'photo' ? 'Mode photo choisi par le poseur' : 'Sans objet pour ce totem'; } }
-    else if (e.genre === 'photo') { o.prise = !!SHOTS[e.id]; o.impossible = !!r.imp; if (r.imp) o.raison = [r.rs, r.rd].filter(Boolean).join(' : '); if (SHOTS[e.id]) out.photos[e.id] = SHOTS[e.id]; }
+    else if (e.genre === 'photo') { o.prise = !!SHOTS[e.id]; o.impossible = !!r.imp; if (r.imp) o.raison = [r.rs, r.rd].filter(Boolean).join(' : '); if (SHOTS[e.id]) out.photos[e.id] = SHOTS[e.id]; var xs = shotKeys(e.id).slice(1); if (xs.length) { o.photosEnPlus = xs.length; xs.forEach(function (k, i) { plus.push([e.ref + ' (' + (i + 2) + ')', SHOTS[k]]); }); } }
     else if (e.genre === 'question') {
       o.attendu = e.attendu || 'oui_non'; o.reponse = o.attendu === 'oui_non' ? (r.r || null) : o.attendu === 'choix' ? (r.r === '__autre' ? String(r.p || '').trim() || null : r.r || null) : null; o.precisions = o.attendu === 'choix' && r.r === '__autre' ? '' : r.p || '';
       if (o.attendu === 'schema') { o.prise = !!SHOTS[e.id]; if (SHOTS[e.id]) out.photos[e.id] = SHOTS[e.id]; }
@@ -1262,6 +1291,10 @@ function answer() {
     if (e.genre === 'question' && ttNA(e)) { o.impossible = true; o.raison = 'Sans objet pour ce totem'; }
     out.reponses[e.id] = o;
   });
+  /* photos en plus : apr\u00e8s les photos des points, pour que celles-ci restent en t\u00eate */
+  shotKeys(SUP).forEach(function (k, i) { plus.push(['Photo supplementaire ' + (i + 1), SHOTS[k]]); });
+  out.photosSupplementaires = shotKeys(SUP).length;
+  plus.forEach(function (q) { out.photos[q[0]] = q[1]; });
   DATA.zones.forEach(function (z) { var t = (R.zones[z.id] || {}).r; if (t) out.zones[z.id] = { ref: z.code, remarque: t }; });
   return out;
 }
@@ -1284,7 +1317,7 @@ function recap(a) {
   function rowEl(e) {
     var r = a.reponses[e.id], val, col = '#0F0D0C';
     if (e.genre === 'cote') { val = r.nonMesurable ? 'NON MESURABLE' + (r.raison ? ' (' + r.raison + ')' : '') : r.valeur == null ? 'non renseigne' : r.valeur + ' ' + (r.unite || U); if (r.nonMesurable || r.valeur == null) col = '#D4121E'; }
-    else if (e.genre === 'photo') { val = r.impossible ? 'IMPOSSIBLE' + (r.raison ? ' (' + r.raison + ')' : '') : r.prise ? 'prise' : 'non prise'; if (!r.prise) col = '#D4121E'; }
+    else if (e.genre === 'photo') { val = r.impossible ? 'IMPOSSIBLE' + (r.raison ? ' (' + r.raison + ')' : '') : r.prise ? 'prise' + (r.photosEnPlus ? ' + ' + r.photosEnPlus + ' en plus (fichiers joints)' : '') : 'non prise'; if (!r.prise) col = '#D4121E'; }
     else if (e.genre === 'question') { var okq = r.impossible || (r.attendu === 'schema' ? r.prise : r.attendu === 'texte' ? !!r.precisions : !!r.reponse); val = (r.impossible ? 'IMPOSSIBLE' + (r.raison ? ' (' + r.raison + ')' : '') : r.attendu === 'schema' ? (r.prise ? 'SCHEMA PHOTOGRAPHIE' : 'schema manquant') : r.attendu === 'texte' ? (r.precisions || 'sans reponse') : (r.reponse ? r.reponse.toUpperCase() : 'sans reponse')) + (r.precisions && r.attendu !== 'texte' ? ' - ' + r.precisions : ''); if (!okq) col = '#D4121E'; }
     else { val = 'Arrivee electrique : ' + ({ vue: 'pointee sur la photo (' + (r.points || []).length + ' repere(s))', supposee: 'supposee, pointee sur la photo', inconnue: 'non visible', aucune: 'pas d arrivee' }[r.arrivee] || 'non renseignee') + (r.champs && r.champs.a_retenir ? ' | A retenir : ' + r.champs.a_retenir : ''); }
     var lab = e.genre === 'cote' ? e.code + '  ' + e.libelle : e.genre === 'photo' ? 'Photo ' + e.numero + (e.libelle ? '  ' + e.libelle : '') : e.genre === 'question' ? e.code + '  ' + e.libelle : 'Cablage';
@@ -1299,6 +1332,7 @@ function recap(a) {
     y += 3;
   });
   if (DATA.cablageGeneral) { need(16); line('Cablage et arrivees electriques', 13, true, '#E85E10'); y += 2; rowEl(DATA.cablageGeneral); }
+  if (a.photosSupplementaires) { need(12); line('Photos supplementaires : ' + a.photosSupplementaires + ' (fichiers joints au releve)', 11, true); y += 2; }
   ALL.forEach(function (e) {
     if (!a.photos[e.id]) return;
     page(); line(e.ref + (e.libelle ? ' - ' + e.libelle : ''), 13, true); y += 2;
