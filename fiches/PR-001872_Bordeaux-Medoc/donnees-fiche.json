@@ -1,0 +1,1290 @@
+{
+ "format": "fiche-survey",
+ "schema": 1,
+ "moteur": 11,
+ "exporteLe": "2026-12-01T15:15:23.433Z",
+ "fiche": {
+  "id": "mwtesc586wwair",
+  "version": 3,
+  "empreinte": "2c980b41",
+  "pr": "PR-001872",
+  "dossier": "ZOLPAN - BORDEAUX MEDOC - ENSEIGNE",
+  "enseigne": "Zolpan",
+  "enseigneExistante": "",
+  "site": "Bordeaux Medoc",
+  "adresse": "168 ter Cr du Médoc, 33000 Bordeaux",
+  "date": "",
+  "poseur": "",
+  "priorite": "Importante",
+  "envoiPhotos": "WeTransfer",
+  "photosWeb": false,
+  "lien": "zwlcprge2jg45nzw",
+  "url": "https://anthonyhuyghebaert-ops.github.io/releves-survey/r/zwlcprge2jg45nzw/"
+ },
+ "unite": "mm",
+ "repere": "pixels de la photo d’origine, origine en haut à gauche",
+ "photos": [
+  {
+   "id": "mwtesxfga92j64",
+   "rang": 1,
+   "libelle": "vue 1",
+   "w": 1800,
+   "h": 1350
+  },
+  {
+   "id": "mwtesxmzlnd67h",
+   "rang": 2,
+   "libelle": "vue 2",
+   "w": 1800,
+   "h": 1350
+  },
+  {
+   "id": "mwtesxtgrd6ijb",
+   "rang": 3,
+   "libelle": "vue 3",
+   "w": 1350,
+   "h": 1800
+  },
+  {
+   "id": "mwtesxzopiol3k",
+   "rang": 4,
+   "libelle": "vue 4",
+   "w": 1350,
+   "h": 1800
+  },
+  {
+   "id": "mwtesy5y69vecw",
+   "rang": 5,
+   "libelle": "vue 5",
+   "w": 1350,
+   "h": 1800
+  },
+  {
+   "id": "mwtesyc0srypzn",
+   "rang": 6,
+   "libelle": "vue 6",
+   "w": 1800,
+   "h": 1350
+  },
+  {
+   "id": "mwtesyi7iz0tet",
+   "rang": 7,
+   "libelle": "vue 7",
+   "w": 1350,
+   "h": 1800
+  },
+  {
+   "id": "mwtesyoq7fgkqc",
+   "rang": 8,
+   "libelle": "vue 8",
+   "w": 1350,
+   "h": 1800
+  }
+ ],
+ "zones": [
+  {
+   "id": "gen-mwtesxfga92j64",
+   "numero": 1,
+   "code": "Z1",
+   "nom": "",
+   "titre": "vue 1, ensemble",
+   "proposee": false,
+   "ensemble": true,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesxfga92j64",
+     "x": 0,
+     "y": 0,
+     "w": 1800,
+     "h": 1350
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwteu7fskfmq3t",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L",
+     "ref": "Z1 · L",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 62,
+      "y1": 504,
+      "x2": 1651,
+      "y2": 332
+     }
+    },
+    {
+     "id": "mwtetnk3ym0n2l",
+     "genre": "cote",
+     "rang": 2,
+     "code": "H",
+     "ref": "Z1 · H",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 1188,
+      "y1": 300,
+      "x2": 1190,
+      "y2": 439
+     }
+    },
+    {
+     "id": "mwtezv6qaco46c",
+     "genre": "photo",
+     "rang": 3,
+     "code": "Photo 1",
+     "ref": "Z1 · Photo 1",
+     "numero": 1,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1056,
+      "y": 511
+     }
+    },
+    {
+     "id": "mwtezz8y4efdyk",
+     "genre": "photo",
+     "rang": 4,
+     "code": "Photo 2",
+     "ref": "Z1 · Photo 2",
+     "numero": 2,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1641,
+      "y": 421
+     }
+    },
+    {
+     "id": "mwtf03vrvskqp1",
+     "genre": "photo",
+     "rang": 5,
+     "code": "Photo 3",
+     "ref": "Z1 · Photo 3",
+     "numero": 3,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 61,
+      "y": 495
+     }
+    },
+    {
+     "id": "mwtev4z2grtg3b",
+     "genre": "question",
+     "rang": 6,
+     "code": "Q1",
+     "ref": "Z1 · Q1",
+     "numero": 1,
+     "libelle": "Profondeur du retour ?",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1517,
+      "y": 421
+     }
+    },
+    {
+     "id": "mwtevgixm0q50x",
+     "genre": "question",
+     "rang": 7,
+     "code": "Q2",
+     "ref": "Z1 · Q2",
+     "numero": 2,
+     "libelle": "État global ? Possibilité de se fixer dessus ?",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1567,
+      "y": 711
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mwtesxfga92j64-0",
+   "numero": 2,
+   "code": "Z2",
+   "nom": "",
+   "titre": "vue 1",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesxfga92j64",
+     "x": 241,
+     "y": 440,
+     "w": 732,
+     "h": 469
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwteunb7p9dmi6",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z2 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 768,
+      "y1": 509,
+      "x2": 450,
+      "y2": 535
+     }
+    },
+    {
+     "id": "mwteux3ubk26fq",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z2 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 935,
+      "y1": 597,
+      "x2": 766,
+      "y2": 594
+     }
+    },
+    {
+     "id": "mwtevclwg6ulu4",
+     "genre": "cote",
+     "rang": 3,
+     "code": "L3",
+     "ref": "Z2 · L3",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 938,
+      "y1": 757,
+      "x2": 973,
+      "y2": 754
+     }
+    },
+    {
+     "id": "mwtez82opx5mid",
+     "genre": "cote",
+     "rang": 4,
+     "code": "L4",
+     "ref": "Z2 · L4",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 277,
+      "y1": 733,
+      "x2": 426,
+      "y2": 749
+     }
+    },
+    {
+     "id": "mwteuj14tp2fdh",
+     "genre": "cote",
+     "rang": 5,
+     "code": "H1",
+     "ref": "Z2 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 457,
+      "y1": 510,
+      "x2": 484,
+      "y2": 562
+     }
+    },
+    {
+     "id": "mwtev0t3xh3djg",
+     "genre": "cote",
+     "rang": 6,
+     "code": "H2",
+     "ref": "Z2 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 807,
+      "y1": 476,
+      "x2": 808,
+      "y2": 873
+     }
+    },
+    {
+     "id": "mwtez5cn33qqd0",
+     "genre": "cote",
+     "rang": 7,
+     "code": "H3",
+     "ref": "Z2 · H3",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 333,
+      "y1": 519,
+      "x2": 333,
+      "y2": 805
+     }
+    },
+    {
+     "id": "mwteztx1g8meqr",
+     "genre": "photo",
+     "rang": 8,
+     "code": "Photo 4",
+     "ref": "Z2 · Photo 4",
+     "numero": 4,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 577,
+      "y": 552
+     }
+    },
+    {
+     "id": "mwteub7vgdy46f",
+     "genre": "question",
+     "rang": 9,
+     "code": "Q3",
+     "ref": "Z2 · Q3",
+     "numero": 3,
+     "libelle": "Possibilité de mettre du vinyle ou plutôt plaque de Dibond préconisée ?",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 635,
+      "y": 533
+     }
+    },
+    {
+     "id": "mwteylrobfz4sl",
+     "genre": "question",
+     "rang": 10,
+     "code": "Q4",
+     "ref": "Z2 · Q4",
+     "numero": 4,
+     "libelle": "État global ? Possibilité de se fixer dessus ? Dibond préconisé ?",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 339,
+      "y": 642
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mwtesxfga92j64-1",
+   "numero": 3,
+   "code": "Z3",
+   "nom": "",
+   "titre": "vue 1",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesxfga92j64",
+     "x": 1261,
+     "y": 153,
+     "w": 250,
+     "h": 308
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtetr2gw4zpvk",
+     "genre": "cote",
+     "rang": 1,
+     "code": "H",
+     "ref": "Z3 · H",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x1": 1382,
+      "y1": 215,
+      "x2": 1380,
+      "y2": 425
+     }
+    },
+    {
+     "id": "mwtezx6yraeldq",
+     "genre": "photo",
+     "rang": 2,
+     "code": "Photo 5",
+     "ref": "Z3 · Photo 5",
+     "numero": 5,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1311,
+      "y": 258
+     }
+    },
+    {
+     "id": "mwtetv69jpsn94",
+     "genre": "question",
+     "rang": 3,
+     "code": "Q5",
+     "ref": "Z3 · Q5",
+     "numero": 5,
+     "libelle": "Épaisseur du retour",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1461,
+      "y": 203
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mwtesxfga92j64-2",
+   "numero": 4,
+   "code": "Z4",
+   "nom": "",
+   "titre": "vue 1",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesxfga92j64",
+     "x": 1567,
+     "y": 171,
+     "w": 150,
+     "h": 162
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtezybprn8dgb",
+     "genre": "photo",
+     "rang": 1,
+     "code": "Photo 6",
+     "ref": "Z4 · Photo 6",
+     "numero": 6,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1667,
+      "y": 283
+     }
+    },
+    {
+     "id": "mwtetzi38x3qow",
+     "genre": "question",
+     "rang": 2,
+     "code": "Q6",
+     "ref": "Z4 · Q6",
+     "numero": 6,
+     "libelle": "Matière (qualité et matière)",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesxfga92j64",
+     "position": {
+      "x": 1617,
+      "y": 221
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mwtesxtgrd6ijb-0",
+   "numero": 5,
+   "code": "Z5",
+   "nom": "",
+   "titre": "vue 3",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesxtgrd6ijb",
+     "x": 367,
+     "y": 223,
+     "w": 410,
+     "h": 1172
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtf0sdxv135j8",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z5 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x1": 495,
+      "y1": 729,
+      "x2": 736,
+      "y2": 668
+     }
+    },
+    {
+     "id": "mwtf0uco5q8o26",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z5 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x1": 732,
+      "y1": 591,
+      "x2": 775,
+      "y2": 597
+     }
+    },
+    {
+     "id": "mwtf0xrwkksuas",
+     "genre": "cote",
+     "rang": 3,
+     "code": "H1",
+     "ref": "Z5 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x1": 540,
+      "y1": 250,
+      "x2": 544,
+      "y2": 1368
+     }
+    },
+    {
+     "id": "mwtf11abe1b08m",
+     "genre": "cote",
+     "rang": 4,
+     "code": "H2",
+     "ref": "Z5 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x1": 399,
+      "y1": 960,
+      "x2": 394,
+      "y2": 1363
+     }
+    },
+    {
+     "id": "mwtf17shkj7jps",
+     "genre": "question",
+     "rang": 5,
+     "code": "Q7",
+     "ref": "Z5 · Q7",
+     "numero": 7,
+     "libelle": "Quelles sont les possibilités d'accès ? Ouvrable ? Démontable ?",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x": 459,
+      "y": 1064
+     }
+    },
+    {
+     "id": "mwtf1anj2vq9iu",
+     "genre": "question",
+     "rang": 6,
+     "code": "Q8",
+     "ref": "Z5 · Q8",
+     "numero": 8,
+     "libelle": "La nature du sol ? Possibilité de se fixer dessus pour la nouvelle enseigne ? Massif béton à prévoir ?",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x": 763,
+      "y": 1381
+     }
+    },
+    {
+     "id": "mwtf3mxqjbjhea",
+     "genre": "question",
+     "rang": 7,
+     "code": "Q9",
+     "ref": "Z5 · Q9",
+     "numero": 9,
+     "libelle": "Comment pensez-vous démonter et évacuer l'ancien totem ?",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesxtgrd6ijb",
+     "position": {
+      "x": 606,
+      "y": 393
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mwtesxzopiol3k-0",
+   "numero": 6,
+   "code": "Z6",
+   "nom": "",
+   "titre": "vue 4",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesxzopiol3k",
+     "x": 368,
+     "y": 621,
+     "w": 571,
+     "h": 1179
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtf4manz5mpos",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L",
+     "ref": "Z6 · L",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x1": 448,
+      "y1": 1582,
+      "x2": 912,
+      "y2": 1549
+     }
+    },
+    {
+     "id": "mwtf4qq6zsrn4n",
+     "genre": "cote",
+     "rang": 2,
+     "code": "H1",
+     "ref": "Z6 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x1": 796,
+      "y1": 1165,
+      "x2": 854,
+      "y2": 1792
+     }
+    },
+    {
+     "id": "mwtf4v5joaxvbx",
+     "genre": "cote",
+     "rang": 3,
+     "code": "H2",
+     "ref": "Z6 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x1": 403,
+      "y1": 648,
+      "x2": 395,
+      "y2": 1800
+     }
+    },
+    {
+     "id": "mwtf6mimmf9wzt",
+     "genre": "photo",
+     "rang": 4,
+     "code": "Photo 7",
+     "ref": "Z6 · Photo 7",
+     "numero": 7,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x": 772,
+      "y": 1168
+     }
+    },
+    {
+     "id": "mwtf547e78oa0k",
+     "genre": "question",
+     "rang": 5,
+     "code": "Q10",
+     "ref": "Z6 · Q10",
+     "numero": 10,
+     "libelle": "Nouveau panneau à poser, possible de le fixer sur la grille ou faut-il un mode sandwich ?",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesxzopiol3k",
+     "position": {
+      "x": 710,
+      "y": 1219
+     }
+    }
+   ]
+  },
+  {
+   "id": "gen-mwtesy5y69vecw",
+   "numero": 7,
+   "code": "Z7",
+   "nom": "",
+   "titre": "vue 5, ensemble",
+   "proposee": false,
+   "ensemble": true,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesy5y69vecw",
+     "x": 0,
+     "y": 0,
+     "w": 1350,
+     "h": 1800
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtf7mxt17m9qh",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z7 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 557,
+      "y1": 319,
+      "x2": 1224,
+      "y2": 554
+     }
+    },
+    {
+     "id": "mwtf7z2vn4r9is",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z7 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 522,
+      "y1": 605,
+      "x2": 1193,
+      "y2": 744
+     }
+    },
+    {
+     "id": "mwtfbcaiignn8s",
+     "genre": "cote",
+     "rang": 3,
+     "code": "H",
+     "ref": "Z7 · H",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 761,
+      "y1": 713,
+      "x2": 797,
+      "y2": 1494
+     }
+    },
+    {
+     "id": "mwtf8g1lmmnfn1",
+     "genre": "question",
+     "rang": 4,
+     "code": "Q11",
+     "ref": "Z7 · Q11",
+     "numero": 11,
+     "libelle": "Matière et profondeur intérieure",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x": 764,
+      "y": 355
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mwtesy5y69vecw-0",
+   "numero": 8,
+   "code": "Z8",
+   "nom": "",
+   "titre": "vue 5",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesy5y69vecw",
+     "x": 443,
+     "y": 231,
+     "w": 225,
+     "h": 473
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtf87wi1zd503",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L",
+     "ref": "Z8 · L",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 520,
+      "y1": 486,
+      "x2": 546,
+      "y2": 493
+     }
+    },
+    {
+     "id": "mwtf7bnnio9s0m",
+     "genre": "cote",
+     "rang": 2,
+     "code": "H1",
+     "ref": "Z8 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 632,
+      "y1": 258,
+      "x2": 566,
+      "y2": 581
+     }
+    },
+    {
+     "id": "mwtf7v7ft8s54n",
+     "genre": "cote",
+     "rang": 3,
+     "code": "H2",
+     "ref": "Z8 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 625,
+      "y1": 586,
+      "x2": 641,
+      "y2": 676
+     }
+    },
+    {
+     "id": "mwtfbn1m73vwa2",
+     "genre": "photo",
+     "rang": 4,
+     "code": "Photo 8",
+     "ref": "Z8 · Photo 8",
+     "numero": 8,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x": 519,
+      "y": 690
+     }
+    },
+    {
+     "id": "mwtfbo7eir1q2n",
+     "genre": "photo",
+     "rang": 5,
+     "code": "Photo 9",
+     "ref": "Z8 · Photo 9",
+     "numero": 9,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x": 484,
+      "y": 542
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mwtesy5y69vecw-1",
+   "numero": 9,
+   "code": "Z9",
+   "nom": "",
+   "titre": "vue 5",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesy5y69vecw",
+     "x": 942,
+     "y": 716,
+     "w": 313,
+     "h": 684
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtf9c6uvjz6et",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L",
+     "ref": "Z9 · L",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 1064,
+      "y1": 1165,
+      "x2": 1228,
+      "y2": 1162
+     }
+    },
+    {
+     "id": "mwtf9g040qayqn",
+     "genre": "cote",
+     "rang": 2,
+     "code": "H1",
+     "ref": "Z9 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 1176,
+      "y1": 948,
+      "x2": 1212,
+      "y2": 1373
+     }
+    },
+    {
+     "id": "mwtfaqkd3ywa81",
+     "genre": "cote",
+     "rang": 3,
+     "code": "H2",
+     "ref": "Z9 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x1": 969,
+      "y1": 743,
+      "x2": 992,
+      "y2": 1158
+     }
+    },
+    {
+     "id": "mwtfbjzgoxtala",
+     "genre": "photo",
+     "rang": 4,
+     "code": "Photo 10",
+     "ref": "Z9 · Photo 10",
+     "numero": 10,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x": 1050,
+      "y": 969
+     }
+    },
+    {
+     "id": "mwtfbkv9q2h9ss",
+     "genre": "photo",
+     "rang": 5,
+     "code": "Photo 11",
+     "ref": "Z9 · Photo 11",
+     "numero": 11,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x": 1210,
+      "y": 942
+     }
+    },
+    {
+     "id": "mwtf9itfizr5g5",
+     "genre": "question",
+     "rang": 6,
+     "code": "Q12",
+     "ref": "Z9 · Q12",
+     "numero": 12,
+     "libelle": "Matière derrière ? Largeur et hauteur",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesy5y69vecw",
+     "position": {
+      "x": 1118,
+      "y": 1047
+     }
+    }
+   ]
+  },
+  {
+   "id": "gen-mwtesyc0srypzn",
+   "numero": 10,
+   "code": "Z10",
+   "nom": "",
+   "titre": "vue 6, ensemble",
+   "proposee": false,
+   "ensemble": true,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesyc0srypzn",
+     "x": 0,
+     "y": 0,
+     "w": 1800,
+     "h": 1350
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtfc3xf9utq1x",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L",
+     "ref": "Z10 · L",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesyc0srypzn",
+     "position": {
+      "x1": 414,
+      "y1": 453,
+      "x2": 1355,
+      "y2": 477
+     }
+    },
+    {
+     "id": "mwtfc6pfqbn3ij",
+     "genre": "cote",
+     "rang": 2,
+     "code": "H",
+     "ref": "Z10 · H",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesyc0srypzn",
+     "position": {
+      "x1": 1056,
+      "y1": 341,
+      "x2": 1088,
+      "y2": 658
+     }
+    },
+    {
+     "id": "mwtfbtqb3q4vdo",
+     "genre": "photo",
+     "rang": 3,
+     "code": "Photo 12",
+     "ref": "Z10 · Photo 12",
+     "numero": 12,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mwtesyc0srypzn",
+     "position": {
+      "x": 479,
+      "y": 662
+     }
+    },
+    {
+     "id": "mwtfc8t9fgembd",
+     "genre": "question",
+     "rang": 4,
+     "code": "Q13",
+     "ref": "Z10 · Q13",
+     "numero": 13,
+     "libelle": "Comment est le cadre existant ? Peint ?",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesyc0srypzn",
+     "position": {
+      "x": 773,
+      "y": 652
+     }
+    },
+    {
+     "id": "mwtfd268f92w4g",
+     "genre": "question",
+     "rang": 5,
+     "code": "Q14",
+     "ref": "Z10 · Q14",
+     "numero": 14,
+     "libelle": "Épaisseur ?",
+     "attendu": "oui_non",
+     "choix": [],
+     "photo": "mwtesyc0srypzn",
+     "position": {
+      "x": 1357,
+      "y": 662
+     }
+    }
+   ]
+  },
+  {
+   "id": "gen-mwtesyi7iz0tet",
+   "numero": 11,
+   "code": "Z11",
+   "nom": "",
+   "titre": "vue 7, ensemble",
+   "proposee": false,
+   "ensemble": true,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mwtesyi7iz0tet",
+     "x": 0,
+     "y": 0,
+     "w": 1350,
+     "h": 1800
+    }
+   ],
+   "elements": [
+    {
+     "id": "mwtfds6tzzee71",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L",
+     "ref": "Z11 · L",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesyi7iz0tet",
+     "position": {
+      "x1": 229,
+      "y1": 1183,
+      "x2": 1225,
+      "y2": 1171
+     }
+    },
+    {
+     "id": "mwtfdukszkxzk4",
+     "genre": "cote",
+     "rang": 2,
+     "code": "H1",
+     "ref": "Z11 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesyi7iz0tet",
+     "position": {
+      "x1": 854,
+      "y1": 860,
+      "x2": 884,
+      "y2": 1799
+     }
+    },
+    {
+     "id": "mwtfdz5tm7dogz",
+     "genre": "cote",
+     "rang": 3,
+     "code": "H2",
+     "ref": "Z11 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mwtesyi7iz0tet",
+     "position": {
+      "x1": 597,
+      "y1": 593,
+      "x2": 626,
+      "y2": 1800
+     }
+    }
+   ]
+  }
+ ],
+ "cablageGeneral": {
+  "id": "cablage-general",
+  "libelle": "Câblage et arrivées électriques",
+  "champs": [
+   {
+    "id": "a_retenir",
+    "libelle": "À retenir (coffret, passage des câbles…)",
+    "unite": ""
+   }
+  ]
+ }
+}
