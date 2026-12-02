@@ -2,10 +2,10 @@
  "format": "fiche-survey",
  "schema": 1,
  "moteur": 11,
- "exporteLe": "2026-12-01T15:33:08.131Z",
+ "exporteLe": "2026-12-02T08:13:18.861Z",
  "fiche": {
   "id": "mwtesc586wwair",
-  "version": 4,
+  "version": 5,
   "empreinte": "8686dfd3",
   "pr": "PR-001872",
   "dossier": "ZOLPAN - BORDEAUX MEDOC - ENSEIGNE",
@@ -32,50 +32,43 @@
    "h": 1350
   },
   {
-   "id": "mwtesxmzlnd67h",
-   "rang": 2,
-   "libelle": "vue 2",
-   "w": 1800,
-   "h": 1350
-  },
-  {
    "id": "mwtesxtgrd6ijb",
-   "rang": 3,
+   "rang": 2,
    "libelle": "vue 3",
    "w": 1350,
    "h": 1800
   },
   {
    "id": "mwtesxzopiol3k",
-   "rang": 4,
+   "rang": 3,
    "libelle": "vue 4",
    "w": 1350,
    "h": 1800
   },
   {
    "id": "mwtesy5y69vecw",
-   "rang": 5,
+   "rang": 4,
    "libelle": "vue 5",
    "w": 1350,
    "h": 1800
   },
   {
    "id": "mwtesyc0srypzn",
-   "rang": 6,
+   "rang": 5,
    "libelle": "vue 6",
    "w": 1800,
    "h": 1350
   },
   {
    "id": "mwtesyi7iz0tet",
-   "rang": 7,
+   "rang": 6,
    "libelle": "vue 7",
    "w": 1350,
    "h": 1800
   },
   {
    "id": "mwtesyoq7fgkqc",
-   "rang": 8,
+   "rang": 7,
    "libelle": "vue 8",
    "w": 1350,
    "h": 1800
@@ -592,13 +585,8 @@
      "ref": "Z1 · Q1",
      "numero": 1,
      "libelle": "Quelles sont les possibilités d'accès ? Ouvrable ? Démontable ?",
-     "attendu": "choix",
-     "choix": [
-      "Ouvrable",
-      "Démontable",
-      "Les deux",
-      "Ni l'un ni l'autre"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesxtgrd6ijb",
      "position": {
       "x": 459,
@@ -613,12 +601,8 @@
      "ref": "Z1 · Q2",
      "numero": 2,
      "libelle": "La nature du sol ? Possibilité de se fixer dessus pour la nouvelle enseigne ? Massif béton à prévoir ?",
-     "attendu": "choix",
-     "choix": [
-      "Fixation directe possible",
-      "Massif béton nécessaire",
-      "Étude de sol requise"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesxtgrd6ijb",
      "position": {
       "x": 763,
@@ -633,13 +617,8 @@
      "ref": "Z1 · Q3",
      "numero": 3,
      "libelle": "Comment pensez-vous démonter et évacuer l'ancien totem ?",
-     "attendu": "choix",
-     "choix": [
-      "Dévisser puis évacuer en camion",
-      "Découper en tronçons pour évacuer",
-      "Nacelle ou grue nécessaire",
-      "Démontage délicat, à prévoir"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesxtgrd6ijb",
      "position": {
       "x": 606,
@@ -744,13 +723,8 @@
      "ref": "Z2 · Q4",
      "numero": 4,
      "libelle": "Nouveau panneau à poser, possible de le fixer sur la grille ou faut-il un mode sandwich ?",
-     "attendu": "choix",
-     "choix": [
-      "Fixation directe sur la grille",
-      "Mode sandwich nécessaire",
-      "Fixation par entretoises",
-      "Grille à renforcer d'abord"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesxzopiol3k",
      "position": {
       "x": 710,
@@ -852,13 +826,8 @@
      "ref": "Z3 · Q5",
      "numero": 5,
      "libelle": "Comment est le cadre existant ? Peint ?",
-     "attendu": "choix",
-     "choix": [
-      "Peint",
-      "Acier brut",
-      "Galvanisé",
-      "Aluminium"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesyc0srypzn",
      "position": {
       "x": 773,
@@ -873,13 +842,8 @@
      "ref": "Z3 · Q6",
      "numero": 6,
      "libelle": "Épaisseur ?",
-     "attendu": "choix",
-     "choix": [
-      "10 mm",
-      "Pas encore mesurée",
-      "Variable selon zone",
-      "Sans objet"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesyc0srypzn",
      "position": {
       "x": 1357,
@@ -1137,13 +1101,8 @@
      "ref": "Z4 · Q7",
      "numero": 7,
      "libelle": "Matière et profondeur intérieure",
-     "attendu": "choix",
-     "choix": [
-      "Caisson aluminium, 10 cm",
-      "Caisson PVC, 15 cm",
-      "Plexi sur fond, 8 cm",
-      "Caisson acier, 12 cm"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesy5y69vecw",
      "position": {
       "x": 764,
@@ -1158,13 +1117,8 @@
      "ref": "Z4 · Q8",
      "numero": 8,
      "libelle": "Matière derrière ? Largeur et hauteur",
-     "attendu": "choix",
-     "choix": [
-      "Mur béton plein",
-      "Mur en brique creuse",
-      "Bardage bois ou métal",
-      "Vitrage ou verrière"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesy5y69vecw",
      "position": {
       "x": 1118,
@@ -1446,12 +1400,8 @@
      "ref": "Z6 · Q9",
      "numero": 9,
      "libelle": "État global ? Possibilité de se fixer dessus ? Dibond préconisé ?",
-     "attendu": "choix",
-     "choix": [
-      "Sain, fixation directe",
-      "Fixable avec Dibond",
-      "Dégradé, non fixable"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesxfga92j64",
      "position": {
       "x": 339,
@@ -1622,12 +1572,8 @@
      "ref": "Z7 · Q10",
      "numero": 10,
      "libelle": "Possibilité de mettre du vinyle ou plutôt plaque de Dibond préconisée ?",
-     "attendu": "choix",
-     "choix": [
-      "Vinyle adhésif possible",
-      "Plaque Dibond préconisée",
-      "Les deux conviennent"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesxfga92j64",
      "position": {
       "x": 635,
@@ -1816,13 +1762,8 @@
      "ref": "Z8 · Q11",
      "numero": 11,
      "libelle": "Épaisseur du retour",
-     "attendu": "choix",
-     "choix": [
-      "3 mm",
-      "5 mm",
-      "10 mm",
-      "Plus de 10 mm"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesxfga92j64",
      "position": {
       "x": 1461,
@@ -1837,13 +1778,8 @@
      "ref": "Z8 · Q12",
      "numero": 12,
      "libelle": "Matière (qualité et matière)",
-     "attendu": "choix",
-     "choix": [
-      "Aluminium",
-      "Acier galvanisé",
-      "Inox",
-      "PVC expansé"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesxfga92j64",
      "position": {
       "x": 1617,
@@ -1858,13 +1794,8 @@
      "ref": "Z8 · Q13",
      "numero": 13,
      "libelle": "Profondeur du retour ?",
-     "attendu": "choix",
-     "choix": [
-      "5 cm",
-      "10 cm",
-      "15 cm",
-      "20 cm"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesxfga92j64",
      "position": {
       "x": 1517,
@@ -2081,13 +2012,8 @@
      "ref": "Z11 · Q15",
      "numero": 15,
      "libelle": "Relever la matière du support existant.",
-     "attendu": "choix",
-     "choix": [
-      "Béton",
-      "Bois",
-      "Métal",
-      "Autre matériau"
-     ],
+     "attendu": "oui_non",
+     "choix": [],
      "photo": "mwtesyoq7fgkqc",
      "position": {
       "x": 881,
