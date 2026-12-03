@@ -1,6 +1,6 @@
 {
- "majLe": "2026-12-03T06:36:07.192Z",
- "verifieLe": "2026-12-01T17:00:00+01:00",
+ "majLe": "2026-12-03T06:49:23.553Z",
+ "verifieLe": "2026-12-03T07:50:00+01:00",
  "auto": false,
  "dossiers": [
   {
@@ -124,7 +124,10 @@
    "points": 127,
    "zones": 7,
    "totems": 3,
-   "recu": null
+   "recu": {
+    "le": "2026-12-02T23:42:00+01:00",
+    "dossier": "https://drive.google.com/drive/folders/1x6-O4IQQKjlwHSjVUtaoZO5rvY2P0uhJ"
+   }
   },
   {
    "pr": "PR-003650",
