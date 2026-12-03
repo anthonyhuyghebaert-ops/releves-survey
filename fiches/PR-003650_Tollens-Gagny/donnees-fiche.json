@@ -1,0 +1,1987 @@
+{
+ "format": "fiche-survey",
+ "schema": 1,
+ "moteur": 11,
+ "exporteLe": "2026-12-03T06:34:25.731Z",
+ "fiche": {
+  "id": "mx75x85ifmoyai",
+  "version": 1,
+  "empreinte": "3967c1fa",
+  "pr": "PR-003650",
+  "dossier": "CROMOLOGY - TOLLENS GAGNY - SURVEY 2027",
+  "enseigne": "Cromology",
+  "enseigneExistante": "",
+  "site": "Tollens Gagny",
+  "adresse": "6 Rue de Paris, 93220 Gagny",
+  "date": "",
+  "poseur": "",
+  "priorite": "",
+  "envoiPhotos": "",
+  "photosWeb": false,
+  "lien": "yzrqktqby5qkovwv",
+  "url": "https://anthonyhuyghebaert-ops.github.io/releves-survey/r/yzrqktqby5qkovwv/"
+ },
+ "unite": "mm",
+ "repere": "pixels de la photo d’origine, origine en haut à gauche",
+ "photos": [
+  {
+   "id": "mx75z9zz05phpg",
+   "rang": 1,
+   "libelle": "vue 1",
+   "w": 570,
+   "h": 447
+  },
+  {
+   "id": "mx75za0zi9tnqs",
+   "rang": 2,
+   "libelle": "vue 2",
+   "w": 535,
+   "h": 449
+  },
+  {
+   "id": "mx75za1ztp32ll",
+   "rang": 3,
+   "libelle": "vue 3",
+   "w": 1024,
+   "h": 596
+  },
+  {
+   "id": "mx75za2y428778",
+   "rang": 4,
+   "libelle": "vue 4",
+   "w": 1109,
+   "h": 630
+  }
+ ],
+ "zones": [
+  {
+   "id": "mx76io5xon8eeq",
+   "numero": 1,
+   "code": "Z1",
+   "nom": "",
+   "titre": "vue 4",
+   "proposee": false,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mx75za2y428778",
+     "x": 75,
+     "y": 159,
+     "w": 364,
+     "h": 318
+    }
+   ],
+   "elements": [
+    {
+     "id": "mx769hcmhuvk4y",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z1 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 149,
+      "y1": 374,
+      "x2": 292,
+      "y2": 374
+     }
+    },
+    {
+     "id": "mx769pel5m4bo7",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z1 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 130,
+      "y1": 382,
+      "x2": 148,
+      "y2": 382
+     }
+    },
+    {
+     "id": "mx769s4r9wkc8a",
+     "genre": "cote",
+     "rang": 3,
+     "code": "L3",
+     "ref": "Z1 · L3",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 113,
+      "y1": 360,
+      "x2": 128,
+      "y2": 360
+     }
+    },
+    {
+     "id": "mx76adystb5v4e",
+     "genre": "cote",
+     "rang": 4,
+     "code": "L4",
+     "ref": "Z1 · L4",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 152,
+      "y1": 283,
+      "x2": 290,
+      "y2": 284
+     }
+    },
+    {
+     "id": "mx76anolnf740m",
+     "genre": "cote",
+     "rang": 5,
+     "code": "L5",
+     "ref": "Z1 · L5",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 298,
+      "y1": 285,
+      "x2": 439,
+      "y2": 285
+     }
+    },
+    {
+     "id": "mx76ax9tus3qs1",
+     "genre": "cote",
+     "rang": 6,
+     "code": "L6",
+     "ref": "Z1 · L6",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 289,
+      "y1": 271,
+      "x2": 301,
+      "y2": 271
+     }
+    },
+    {
+     "id": "mx76b5z71ztq53",
+     "genre": "cote",
+     "rang": 7,
+     "code": "L7",
+     "ref": "Z1 · L7",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 367,
+      "y1": 223,
+      "x2": 137,
+      "y2": 222
+     }
+    },
+    {
+     "id": "mx76d4yvnt68pr",
+     "genre": "cote",
+     "rang": 8,
+     "code": "L8",
+     "ref": "Z1 · L8",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 298,
+      "y1": 371,
+      "x2": 439,
+      "y2": 372
+     }
+    },
+    {
+     "id": "mx769jprmh7oy1",
+     "genre": "cote",
+     "rang": 9,
+     "code": "H1",
+     "ref": "Z1 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 267,
+      "y1": 349,
+      "x2": 267,
+      "y2": 409
+     }
+    },
+    {
+     "id": "mx769msi8s5xto",
+     "genre": "cote",
+     "rang": 10,
+     "code": "H2",
+     "ref": "Z1 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 278,
+      "y1": 411,
+      "x2": 277,
+      "y2": 422
+     }
+    },
+    {
+     "id": "mx76a85dgpky1a",
+     "genre": "cote",
+     "rang": 11,
+     "code": "H3",
+     "ref": "Z1 · H3",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 121,
+      "y1": 194,
+      "x2": 118,
+      "y2": 425
+     }
+    },
+    {
+     "id": "mx76agvxs8y0ea",
+     "genre": "cote",
+     "rang": 12,
+     "code": "H4",
+     "ref": "Z1 · H4",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 203,
+      "y1": 258,
+      "x2": 202,
+      "y2": 327
+     }
+    },
+    {
+     "id": "mx76aq2pd5pgu3",
+     "genre": "cote",
+     "rang": 13,
+     "code": "H5",
+     "ref": "Z1 · H5",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 385,
+      "y1": 259,
+      "x2": 387,
+      "y2": 324
+     }
+    },
+    {
+     "id": "mx76aubf9chtoq",
+     "genre": "cote",
+     "rang": 14,
+     "code": "H6",
+     "ref": "Z1 · H6",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 247,
+      "y1": 327,
+      "x2": 247,
+      "y2": 346
+     }
+    },
+    {
+     "id": "mx76b3cwpsizkc",
+     "genre": "cote",
+     "rang": 15,
+     "code": "H7",
+     "ref": "Z1 · H7",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 393,
+      "y1": 191,
+      "x2": 393,
+      "y2": 254
+     }
+    },
+    {
+     "id": "mx76b84yw8bht9",
+     "genre": "cote",
+     "rang": 16,
+     "code": "H8",
+     "ref": "Z1 · H8",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 146,
+      "y1": 198,
+      "x2": 146,
+      "y2": 248
+     }
+    },
+    {
+     "id": "mx76d8kyvs22u7",
+     "genre": "cote",
+     "rang": 17,
+     "code": "H9",
+     "ref": "Z1 · H9",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 403,
+      "y1": 357,
+      "x2": 403,
+      "y2": 410
+     }
+    },
+    {
+     "id": "mx76dam1j6dfh6",
+     "genre": "cote",
+     "rang": 18,
+     "code": "H10",
+     "ref": "Z1 · H10",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 389,
+      "y1": 406,
+      "x2": 389,
+      "y2": 423
+     }
+    },
+    {
+     "id": "mx769wngh4bwfv",
+     "genre": "cote",
+     "rang": 19,
+     "code": "P1",
+     "ref": "Z1 · P1",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 122,
+      "y1": 419,
+      "x2": 135,
+      "y2": 409
+     }
+    },
+    {
+     "id": "mx769yn11eyffe",
+     "genre": "cote",
+     "rang": 20,
+     "code": "P2",
+     "ref": "Z1 · P2",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 144,
+      "y1": 407,
+      "x2": 152,
+      "y2": 401
+     }
+    },
+    {
+     "id": "mx76a23yq4bios",
+     "genre": "cote",
+     "rang": 21,
+     "code": "P3",
+     "ref": "Z1 · P3",
+     "type": "Profondeur",
+     "libelle": "Profondeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 183,
+      "y1": 354,
+      "x2": 193,
+      "y2": 347
+     }
+    },
+    {
+     "id": "mx768cmk2t2qdj",
+     "genre": "question",
+     "rang": 22,
+     "code": "Q1",
+     "ref": "Z1 · Q1",
+     "numero": 1,
+     "libelle": "Faire un schéma des déports.",
+     "attendu": "schema",
+     "choix": [],
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 146,
+      "y": 344
+     }
+    },
+    {
+     "id": "mx76bb362g8ihd",
+     "genre": "question",
+     "rang": 23,
+     "code": "Q2",
+     "ref": "Z1 · Q2",
+     "numero": 2,
+     "libelle": "Relever la matière, l'épaisseur et la fixation.",
+     "attendu": "schema",
+     "choix": [],
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 277,
+      "y": 232
+     }
+    },
+    {
+     "id": "mx76hdj5zn2wsw",
+     "genre": "question",
+     "rang": 24,
+     "code": "Q3",
+     "ref": "Z1 · Q3",
+     "numero": 3,
+     "libelle": "Couleur à relever",
+     "attendu": "couleur",
+     "choix": [],
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 313,
+      "y": 333
+     }
+    },
+    {
+     "id": "mx76i76v9mlw9s",
+     "genre": "cablage",
+     "rang": 25,
+     "code": "Câblage",
+     "ref": "Z1 · Câblage",
+     "libelle": "Câblage et arrivées électriques",
+     "pointage": true,
+     "champs": [
+      {
+       "id": "a_retenir",
+       "libelle": "À retenir (coffret, passage des câbles…)",
+       "unite": ""
+      }
+     ],
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 128,
+      "y": 194,
+      "w": 261,
+      "h": 59
+     }
+    }
+   ]
+  },
+  {
+   "id": "mx76iu0fz0bc6x",
+   "numero": 2,
+   "code": "Z2",
+   "nom": "",
+   "titre": "vue 4",
+   "proposee": false,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mx75za2y428778",
+     "x": 419,
+     "y": 153,
+     "w": 186,
+     "h": 340
+    }
+   ],
+   "elements": [
+    {
+     "id": "mx76eptughj3v7",
+     "genre": "photo",
+     "rang": 1,
+     "code": "Photo 1",
+     "ref": "Z2 · Photo 1",
+     "numero": 1,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 591,
+      "y": 353
+     }
+    },
+    {
+     "id": "mx76hk3vp3a2ay",
+     "genre": "photo",
+     "rang": 2,
+     "code": "Photo 2",
+     "ref": "Z2 · Photo 2",
+     "numero": 2,
+     "libelle": "",
+     "consigne": "Photographier les spots.",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 485,
+      "y": 189
+     }
+    },
+    {
+     "id": "mx76haz7jlnwmz",
+     "genre": "question",
+     "rang": 3,
+     "code": "Q4",
+     "ref": "Z2 · Q4",
+     "numero": 4,
+     "libelle": "Couleur à relever",
+     "attendu": "couleur",
+     "choix": [],
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 486,
+      "y": 352
+     }
+    },
+    {
+     "id": "mx76i8qukwb67h",
+     "genre": "cablage",
+     "rang": 4,
+     "code": "Câblage",
+     "ref": "Z2 · Câblage",
+     "libelle": "Câblage et arrivées électriques",
+     "pointage": true,
+     "champs": [
+      {
+       "id": "a_retenir",
+       "libelle": "À retenir (coffret, passage des câbles…)",
+       "unite": ""
+      }
+     ],
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 440,
+      "y": 167,
+      "w": 103,
+      "h": 43
+     }
+    }
+   ]
+  },
+  {
+   "id": "mx76iwn6ahzzsn",
+   "numero": 3,
+   "code": "Z3",
+   "nom": "",
+   "titre": "vue 4",
+   "proposee": false,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mx75za2y428778",
+     "x": 553,
+     "y": 155,
+     "w": 377,
+     "h": 334
+    }
+   ],
+   "elements": [
+    {
+     "id": "mx76di0zyp12ym",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z3 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 586,
+      "y1": 269,
+      "x2": 725,
+      "y2": 269
+     }
+    },
+    {
+     "id": "mx76dtzodtdgnq",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z3 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 733,
+      "y1": 282,
+      "x2": 869,
+      "y2": 283
+     }
+    },
+    {
+     "id": "mx76e0pr8oq80m",
+     "genre": "cote",
+     "rang": 3,
+     "code": "L3",
+     "ref": "Z3 · L3",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 593,
+      "y1": 375,
+      "x2": 656,
+      "y2": 378
+     }
+    },
+    {
+     "id": "mx76e5gc6j4bt6",
+     "genre": "cote",
+     "rang": 4,
+     "code": "L4",
+     "ref": "Z3 · L4",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 661,
+      "y1": 390,
+      "x2": 726,
+      "y2": 388
+     }
+    },
+    {
+     "id": "mx76eh8j6aj7qv",
+     "genre": "cote",
+     "rang": 5,
+     "code": "L5",
+     "ref": "Z3 · L5",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 732,
+      "y1": 366,
+      "x2": 876,
+      "y2": 366
+     }
+    },
+    {
+     "id": "mx76f1jphtjzyw",
+     "genre": "cote",
+     "rang": 6,
+     "code": "L6",
+     "ref": "Z3 · L6",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 553,
+      "y1": 244,
+      "x2": 884,
+      "y2": 243
+     }
+    },
+    {
+     "id": "mx76f5knz4atsx",
+     "genre": "cote",
+     "rang": 7,
+     "code": "L7",
+     "ref": "Z3 · L7",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 673,
+      "y1": 229,
+      "x2": 884,
+      "y2": 230
+     }
+    },
+    {
+     "id": "mx76dnhj6uoxe7",
+     "genre": "cote",
+     "rang": 8,
+     "code": "H1",
+     "ref": "Z3 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 683,
+      "y1": 259,
+      "x2": 683,
+      "y2": 322
+     }
+    },
+    {
+     "id": "mx76dwdj6brlut",
+     "genre": "cote",
+     "rang": 9,
+     "code": "H2",
+     "ref": "Z3 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 837,
+      "y1": 259,
+      "x2": 839,
+      "y2": 325
+     }
+    },
+    {
+     "id": "mx76e333ybni13",
+     "genre": "cote",
+     "rang": 10,
+     "code": "H3",
+     "ref": "Z3 · H3",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 639,
+      "y1": 356,
+      "x2": 638,
+      "y2": 408
+     }
+    },
+    {
+     "id": "mx76e7uhzxo8bh",
+     "genre": "cote",
+     "rang": 11,
+     "code": "H4",
+     "ref": "Z3 · H4",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 695,
+      "y1": 357,
+      "x2": 696,
+      "y2": 409
+     }
+    },
+    {
+     "id": "mx76ek00pqhyiy",
+     "genre": "cote",
+     "rang": 12,
+     "code": "H5",
+     "ref": "Z3 · H5",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 857,
+      "y1": 348,
+      "x2": 857,
+      "y2": 416
+     }
+    },
+    {
+     "id": "mx76f3fwk03spp",
+     "genre": "cote",
+     "rang": 13,
+     "code": "H6",
+     "ref": "Z3 · H6",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 821,
+      "y1": 226,
+      "x2": 822,
+      "y2": 252
+     }
+    },
+    {
+     "id": "mx76ggnv7l850x",
+     "genre": "cote",
+     "rang": 14,
+     "code": "H7",
+     "ref": "Z3 · H7",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x1": 777,
+      "y1": 326,
+      "x2": 777,
+      "y2": 349
+     }
+    },
+    {
+     "id": "mx76endjiumhmx",
+     "genre": "photo",
+     "rang": 15,
+     "code": "Photo 3",
+     "ref": "Z3 · Photo 3",
+     "numero": 3,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 888,
+      "y": 329
+     }
+    },
+    {
+     "id": "mx76eoxnmfz95h",
+     "genre": "photo",
+     "rang": 16,
+     "code": "Photo 4",
+     "ref": "Z3 · Photo 4",
+     "numero": 4,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 725,
+      "y": 351
+     }
+    },
+    {
+     "id": "mx76es0o6ef541",
+     "genre": "photo",
+     "rang": 17,
+     "code": "Photo 5",
+     "ref": "Z3 · Photo 5",
+     "numero": 5,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 661,
+      "y": 412
+     }
+    },
+    {
+     "id": "mx76eu6y5uihgp",
+     "genre": "photo",
+     "rang": 18,
+     "code": "Photo 6",
+     "ref": "Z3 · Photo 6",
+     "numero": 6,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 893,
+      "y": 255
+     }
+    },
+    {
+     "id": "mx76f7hdvbyc4u",
+     "genre": "question",
+     "rang": 19,
+     "code": "Q5",
+     "ref": "Z3 · Q5",
+     "numero": 5,
+     "libelle": "Relever la matière, la fixation et l'épaisseur.",
+     "attendu": "texte",
+     "choix": [],
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 758,
+      "y": 237
+     }
+    },
+    {
+     "id": "mx76gk5uf1uxgz",
+     "genre": "question",
+     "rang": 20,
+     "code": "Q6",
+     "ref": "Z3 · Q6",
+     "numero": 6,
+     "libelle": "Relever la couleur.",
+     "attendu": "couleur",
+     "choix": [],
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 612,
+      "y": 218
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mx75z9zz05phpg-0",
+   "numero": 4,
+   "code": "Z4",
+   "nom": "",
+   "titre": "vue 1",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mx75z9zz05phpg",
+     "x": 166,
+     "y": 153,
+     "w": 273,
+     "h": 182
+    }
+   ],
+   "elements": [
+    {
+     "id": "mx75zpwt3lh8vw",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z4 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75z9zz05phpg",
+     "position": {
+      "x1": 190,
+      "y1": 205,
+      "x2": 307,
+      "y2": 211
+     }
+    },
+    {
+     "id": "mx75zygf1i9qal",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z4 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75z9zz05phpg",
+     "position": {
+      "x1": 323,
+      "y1": 208,
+      "x2": 415,
+      "y2": 211
+     }
+    },
+    {
+     "id": "mx75ztymru6ecx",
+     "genre": "cote",
+     "rang": 3,
+     "code": "H1",
+     "ref": "Z4 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75z9zz05phpg",
+     "position": {
+      "x1": 229,
+      "y1": 177,
+      "x2": 228,
+      "y2": 254
+     }
+    },
+    {
+     "id": "mx76012611e8o5",
+     "genre": "cote",
+     "rang": 4,
+     "code": "H2",
+     "ref": "Z4 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75z9zz05phpg",
+     "position": {
+      "x1": 354,
+      "y1": 186,
+      "x2": 353,
+      "y2": 252
+     }
+    },
+    {
+     "id": "mx76048j3ig03l",
+     "genre": "cote",
+     "rang": 5,
+     "code": "H3",
+     "ref": "Z4 · H3",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75z9zz05phpg",
+     "position": {
+      "x1": 203,
+      "y1": 258,
+      "x2": 203,
+      "y2": 311
+     }
+    },
+    {
+     "id": "mx7608ct8q93ch",
+     "genre": "cote",
+     "rang": 6,
+     "code": "H4",
+     "ref": "Z4 · H4",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75z9zz05phpg",
+     "position": {
+      "x1": 410,
+      "y1": 256,
+      "x2": 411,
+      "y2": 305
+     }
+    },
+    {
+     "id": "mx763mlfu0kuor",
+     "genre": "photo",
+     "rang": 7,
+     "code": "Photo 7",
+     "ref": "Z4 · Photo 7",
+     "numero": 7,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mx75z9zz05phpg",
+     "position": {
+      "x": 249,
+      "y": 194
+     }
+    },
+    {
+     "id": "mx763ntafsa039",
+     "genre": "photo",
+     "rang": 8,
+     "code": "Photo 8",
+     "ref": "Z4 · Photo 8",
+     "numero": 8,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mx75z9zz05phpg",
+     "position": {
+      "x": 340,
+      "y": 201
+     }
+    },
+    {
+     "id": "mx760egka5n195",
+     "genre": "question",
+     "rang": 9,
+     "code": "Q7",
+     "ref": "Z4 · Q7",
+     "numero": 7,
+     "libelle": "Relever la matière et l'état.",
+     "attendu": "choix",
+     "choix": [
+      "Béton, bon état",
+      "Bois, à traiter",
+      "Crépi dégradé",
+      "Métal oxydé"
+     ],
+     "photo": "mx75z9zz05phpg",
+     "position": {
+      "x": 271,
+      "y": 195
+     }
+    },
+    {
+     "id": "mx76115701erz0",
+     "genre": "question",
+     "rang": 10,
+     "code": "Q8",
+     "ref": "Z4 · Q8",
+     "numero": 8,
+     "libelle": "Relever la matière et l'état.",
+     "attendu": "choix",
+     "choix": [
+      "Béton, bon état",
+      "Bois, à traiter",
+      "Crépi dégradé",
+      "Métal oxydé"
+     ],
+     "photo": "mx75z9zz05phpg",
+     "position": {
+      "x": 395,
+      "y": 196
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mx75za0zi9tnqs-0",
+   "numero": 5,
+   "code": "Z5",
+   "nom": "",
+   "titre": "vue 2",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mx75za0zi9tnqs",
+     "x": 60,
+     "y": 78,
+     "w": 384,
+     "h": 288
+    }
+   ],
+   "elements": [
+    {
+     "id": "mx761vuzryn7gj",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z5 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za0zi9tnqs",
+     "position": {
+      "x1": 240,
+      "y1": 189,
+      "x2": 420,
+      "y2": 182
+     }
+    },
+    {
+     "id": "mx76256cfigus0",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z5 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za0zi9tnqs",
+     "position": {
+      "x1": 84,
+      "y1": 192,
+      "x2": 192,
+      "y2": 185
+     }
+    },
+    {
+     "id": "mx76216x42wx89",
+     "genre": "cote",
+     "rang": 3,
+     "code": "H1",
+     "ref": "Z5 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za0zi9tnqs",
+     "position": {
+      "x1": 367,
+      "y1": 102,
+      "x2": 369,
+      "y2": 266
+     }
+    },
+    {
+     "id": "mx7628g8z3qlqu",
+     "genre": "cote",
+     "rang": 4,
+     "code": "H2",
+     "ref": "Z5 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za0zi9tnqs",
+     "position": {
+      "x1": 158,
+      "y1": 132,
+      "x2": 158,
+      "y2": 251
+     }
+    },
+    {
+     "id": "mx762c5karjnvd",
+     "genre": "cote",
+     "rang": 5,
+     "code": "H3",
+     "ref": "Z5 · H3",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za0zi9tnqs",
+     "position": {
+      "x1": 274,
+      "y1": 264,
+      "x2": 273,
+      "y2": 358
+     }
+    },
+    {
+     "id": "mx762en4u6fdco",
+     "genre": "cote",
+     "rang": 6,
+     "code": "H4",
+     "ref": "Z5 · H4",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za0zi9tnqs",
+     "position": {
+      "x1": 115,
+      "y1": 253,
+      "x2": 119,
+      "y2": 342
+     }
+    },
+    {
+     "id": "mx763cfcva6cyz",
+     "genre": "photo",
+     "rang": 7,
+     "code": "Photo 9",
+     "ref": "Z5 · Photo 9",
+     "numero": 9,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mx75za0zi9tnqs",
+     "position": {
+      "x": 168,
+      "y": 162
+     }
+    },
+    {
+     "id": "mx763e6csec43l",
+     "genre": "photo",
+     "rang": 8,
+     "code": "Photo 10",
+     "ref": "Z5 · Photo 10",
+     "numero": 10,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mx75za0zi9tnqs",
+     "position": {
+      "x": 334,
+      "y": 139
+     }
+    },
+    {
+     "id": "mx762l7c6hncpg",
+     "genre": "question",
+     "rang": 9,
+     "code": "Q9",
+     "ref": "Z5 · Q9",
+     "numero": 9,
+     "libelle": "Relever la cote intérieure et l'état.",
+     "attendu": "choix",
+     "choix": [
+      "Cote relevée, RAS",
+      "Cote relevée, dégradé",
+      "Relevé impossible"
+     ],
+     "photo": "mx75za0zi9tnqs",
+     "position": {
+      "x": 123,
+      "y": 169
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mx75za1ztp32ll-0",
+   "numero": 6,
+   "code": "Z6",
+   "nom": "",
+   "titre": "vue 3",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mx75za1ztp32ll",
+     "x": 402,
+     "y": 284,
+     "w": 206,
+     "h": 166
+    }
+   ],
+   "elements": [
+    {
+     "id": "mx764998z8bj12",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z6 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 555,
+      "y1": 379,
+      "x2": 562,
+      "y2": 377
+     }
+    },
+    {
+     "id": "mx764k4jhj3zwy",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z6 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 554,
+      "y1": 400,
+      "x2": 560,
+      "y2": 397
+     }
+    },
+    {
+     "id": "mx764lxswo88ip",
+     "genre": "cote",
+     "rang": 3,
+     "code": "L3",
+     "ref": "Z6 · L3",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 561,
+      "y1": 403,
+      "x2": 567,
+      "y2": 399
+     }
+    },
+    {
+     "id": "mx764nrign81me",
+     "genre": "cote",
+     "rang": 4,
+     "code": "L4",
+     "ref": "Z6 · L4",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 569,
+      "y1": 393,
+      "x2": 575,
+      "y2": 391
+     }
+    },
+    {
+     "id": "mx764vw0lgmrio",
+     "genre": "cote",
+     "rang": 5,
+     "code": "L5",
+     "ref": "Z6 · L5",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 556,
+      "y1": 316,
+      "x2": 573,
+      "y2": 316
+     }
+    },
+    {
+     "id": "mx7663sp64mu3s",
+     "genre": "cote",
+     "rang": 6,
+     "code": "L6",
+     "ref": "Z6 · L6",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 428,
+      "y1": 329,
+      "x2": 442,
+      "y2": 329
+     }
+    },
+    {
+     "id": "mx766bkxpeqgfv",
+     "genre": "cote",
+     "rang": 7,
+     "code": "L7",
+     "ref": "Z6 · L7",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 445,
+      "y1": 336,
+      "x2": 532,
+      "y2": 337
+     }
+    },
+    {
+     "id": "mx766fqmb3ap94",
+     "genre": "cote",
+     "rang": 8,
+     "code": "L8",
+     "ref": "Z6 · L8",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 535,
+      "y1": 323,
+      "x2": 551,
+      "y2": 323
+     }
+    },
+    {
+     "id": "mx766lpa9nju8y",
+     "genre": "cote",
+     "rang": 9,
+     "code": "L9",
+     "ref": "Z6 · L9",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 426,
+      "y1": 384,
+      "x2": 440,
+      "y2": 385
+     }
+    },
+    {
+     "id": "mx766r0ggd96ug",
+     "genre": "cote",
+     "rang": 10,
+     "code": "L10",
+     "ref": "Z6 · L10",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 535,
+      "y1": 389,
+      "x2": 549,
+      "y2": 389
+     }
+    },
+    {
+     "id": "mx766wjq3l2v8u",
+     "genre": "cote",
+     "rang": 11,
+     "code": "L11",
+     "ref": "Z6 · L11",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 531,
+      "y1": 395,
+      "x2": 513,
+      "y2": 395
+     }
+    },
+    {
+     "id": "mx7674jorh7l13",
+     "genre": "cote",
+     "rang": 12,
+     "code": "L12",
+     "ref": "Z6 · L12",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 488,
+      "y1": 399,
+      "x2": 510,
+      "y2": 400
+     }
+    },
+    {
+     "id": "mx7677sx9lpjvx",
+     "genre": "cote",
+     "rang": 13,
+     "code": "L13",
+     "ref": "Z6 · L13",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 462,
+      "y1": 395,
+      "x2": 486,
+      "y2": 395
+     }
+    },
+    {
+     "id": "mx767dt554mnog",
+     "genre": "cote",
+     "rang": 14,
+     "code": "L14",
+     "ref": "Z6 · L14",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 445,
+      "y1": 390,
+      "x2": 462,
+      "y2": 390
+     }
+    },
+    {
+     "id": "mx764c6jhsus3n",
+     "genre": "cote",
+     "rang": 15,
+     "code": "H1",
+     "ref": "Z6 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 557,
+      "y1": 363,
+      "x2": 557,
+      "y2": 412
+     }
+    },
+    {
+     "id": "mx764f6z390oln",
+     "genre": "cote",
+     "rang": 16,
+     "code": "H2",
+     "ref": "Z6 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 566,
+      "y1": 408,
+      "x2": 566,
+      "y2": 363
+     }
+    },
+    {
+     "id": "mx764hxmtlt6o9",
+     "genre": "cote",
+     "rang": 17,
+     "code": "H3",
+     "ref": "Z6 · H3",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 573,
+      "y1": 361,
+      "x2": 573,
+      "y2": 405
+     }
+    },
+    {
+     "id": "mx764r0fily7qb",
+     "genre": "cote",
+     "rang": 18,
+     "code": "H4",
+     "ref": "Z6 · H4",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 563,
+      "y1": 349,
+      "x2": 563,
+      "y2": 365
+     }
+    },
+    {
+     "id": "mx764tjoelqiwo",
+     "genre": "cote",
+     "rang": 19,
+     "code": "H5",
+     "ref": "Z6 · H5",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 570,
+      "y1": 349,
+      "x2": 570,
+      "y2": 308
+     }
+    },
+    {
+     "id": "mx76686wvs494g",
+     "genre": "cote",
+     "rang": 20,
+     "code": "H6",
+     "ref": "Z6 · H6",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 434,
+      "y1": 308,
+      "x2": 434,
+      "y2": 348
+     }
+    },
+    {
+     "id": "mx766e088xca75",
+     "genre": "cote",
+     "rang": 21,
+     "code": "H7",
+     "ref": "Z6 · H7",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 495,
+      "y1": 308,
+      "x2": 495,
+      "y2": 349
+     }
+    },
+    {
+     "id": "mx766i7cmsefli",
+     "genre": "cote",
+     "rang": 22,
+     "code": "H8",
+     "ref": "Z6 · H8",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 543,
+      "y1": 308,
+      "x2": 543,
+      "y2": 350
+     }
+    },
+    {
+     "id": "mx766o35lry3ud",
+     "genre": "cote",
+     "rang": 23,
+     "code": "H9",
+     "ref": "Z6 · H9",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 432,
+      "y1": 363,
+      "x2": 432,
+      "y2": 406
+     }
+    },
+    {
+     "id": "mx766tp181b6w7",
+     "genre": "cote",
+     "rang": 24,
+     "code": "H10",
+     "ref": "Z6 · H10",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 541,
+      "y1": 366,
+      "x2": 541,
+      "y2": 412
+     }
+    },
+    {
+     "id": "mx76701gvp7em4",
+     "genre": "cote",
+     "rang": 25,
+     "code": "H11",
+     "ref": "Z6 · H11",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 523,
+      "y1": 364,
+      "x2": 523,
+      "y2": 425
+     }
+    },
+    {
+     "id": "mx76721jzgpob0",
+     "genre": "cote",
+     "rang": 26,
+     "code": "H12",
+     "ref": "Z6 · H12",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 498,
+      "y1": 363,
+      "x2": 496,
+      "y2": 425
+     }
+    },
+    {
+     "id": "mx767ait4z195a",
+     "genre": "cote",
+     "rang": 27,
+     "code": "H13",
+     "ref": "Z6 · H13",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 468,
+      "y1": 362,
+      "x2": 468,
+      "y2": 424
+     }
+    },
+    {
+     "id": "mx767fw8qlxdt5",
+     "genre": "cote",
+     "rang": 28,
+     "code": "H14",
+     "ref": "Z6 · H14",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x1": 452,
+      "y1": 363,
+      "x2": 451,
+      "y2": 426
+     }
+    },
+    {
+     "id": "mx76548j96mlxb",
+     "genre": "photo",
+     "rang": 29,
+     "code": "Photo 11",
+     "ref": "Z6 · Photo 11",
+     "numero": 11,
+     "libelle": "",
+     "consigne": "Photographier la structure en gros plan.",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x": 570,
+      "y": 354
+     }
+    },
+    {
+     "id": "mx765v3qv604s2",
+     "genre": "photo",
+     "rang": 30,
+     "code": "Photo 12",
+     "ref": "Z6 · Photo 12",
+     "numero": 12,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x": 479,
+      "y": 356
+     }
+    },
+    {
+     "id": "mx767icc1zrsbt",
+     "genre": "photo",
+     "rang": 31,
+     "code": "Photo 13",
+     "ref": "Z6 · Photo 13",
+     "numero": 13,
+     "libelle": "",
+     "consigne": "",
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x": 482,
+      "y": 377
+     }
+    },
+    {
+     "id": "mx767msva1v245",
+     "genre": "question",
+     "rang": 32,
+     "code": "Q10",
+     "ref": "Z6 · Q10",
+     "numero": 10,
+     "libelle": "Prendre les mesures des huisseries.",
+     "attendu": "schema",
+     "choix": [],
+     "photo": "mx75za1ztp32ll",
+     "position": {
+      "x": 491,
+      "y": 377
+     }
+    }
+   ]
+  },
+  {
+   "id": "gen-mx75za2y428778",
+   "numero": 7,
+   "code": "Z7",
+   "nom": "",
+   "titre": "vue 4, ensemble",
+   "proposee": false,
+   "ensemble": true,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mx75za2y428778",
+     "x": 0,
+     "y": 0,
+     "w": 1109,
+     "h": 630
+    }
+   ],
+   "elements": [
+    {
+     "id": "mx76c4rb93s48b",
+     "genre": "question",
+     "rang": 1,
+     "code": "Q11",
+     "ref": "Z7 · Q11",
+     "numero": 11,
+     "libelle": "Prendre plusieurs photos pour savoir de quoi il s'agit.",
+     "attendu": "schema",
+     "choix": [],
+     "photo": "mx75za2y428778",
+     "position": {
+      "x": 418,
+      "y": 350
+     }
+    }
+   ]
+  }
+ ],
+ "cablageGeneral": null
+}
