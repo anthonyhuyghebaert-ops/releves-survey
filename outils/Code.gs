@@ -7,6 +7,8 @@
  * Depuis le 01/12/2026, le script met aussi en ligne, tout seul, les formulaires produits par le générateur
  * (fichiers « survey_attente_<lien>_v<n>.html » déposés dans Drive) et tient à jour la page de suivi.
  * Pour cela il lui faut un jeton GitHub, rangé dans Paramètres du projet > Propriétés du script, sous le nom GITHUB_TOKEN.
+ * Depuis le 03/12/2026, il dépose aussi le survey rempli et les photos dans Monday (bouton « Envoyer dans Monday » du générateur).
+ * Pour cela : propriété MONDAY_TOKEN = clé API Monday (Monday > avatar > Développeurs > Mes jetons d'accès).
  *
  * Déploiement : Déployer > Gérer les déploiements > Modifier > Nouvelle version (l'adresse ne change pas)
  *   Exécuter en tant que : Moi   ·   Qui a accès : Tout le monde
@@ -19,6 +21,8 @@ var ENVOIS_MAX_PAR_HEURE = 20;       // par fiche
 var DEPOT = 'anthonyhuyghebaert-ops/releves-survey';
 var SUIVI = 'h/on4mpypmxbiryqiv/etat.json';   // données de la page de suivi
 var PUBLIES = '_formulaires mis en ligne';
+var MON_COL_SURVEY = 'file_mkzkj2dk';   // PROJ - SUIVI > « Survey Fichiers »
+var MON_TRAITES = '_envois Monday';
 
 function doPost(e) {
   try {
@@ -183,15 +187,80 @@ function publierEnAttente() {
     }
   } finally { verrou.releaseLock(); }
 }
+/* ---------- envoi du survey dans Monday ---------- */
+function jetonMonday() { return PropertiesService.getScriptProperties().getProperty('MONDAY_TOKEN') || ''; }
+function mondayFichier(itemId, blob, updateId) {
+  var q = updateId ? 'mutation ($file: File!) { add_file_to_update (update_id: ' + Number(updateId) + ', file: $file) { id } }'
+                   : 'mutation ($file: File!) { add_file_to_column (item_id: ' + Number(itemId) + ', column_id: "' + MON_COL_SURVEY + '", file: $file) { id } }';
+  for (var essai = 0; essai < 3; essai++) {
+    var r = UrlFetchApp.fetch('https://api.monday.com/v2/file', { method: 'post', muteHttpExceptions: true, headers: { Authorization: jetonMonday(), 'API-Version': '2024-10' }, payload: { query: q, 'variables[file]': blob } });
+    var c = r.getResponseCode(), t = r.getContentText();
+    if (c === 200 && t.indexOf('"errors"') < 0 && t.indexOf('error_code') < 0) return;
+    if (c !== 429 && c < 500) throw new Error('Monday a refusé ' + blob.getName() + ' (' + c + ' ' + t.slice(0, 160) + ')');
+    Utilities.sleep(4000);
+  }
+  throw new Error('Monday ne répond pas pour ' + blob.getName());
+}
+function mondayGql(q) {
+  var r = UrlFetchApp.fetch('https://api.monday.com/v2', { method: 'post', contentType: 'application/json', muteHttpExceptions: true, headers: { Authorization: jetonMonday(), 'API-Version': '2024-10' }, payload: JSON.stringify({ query: q }) });
+  var j = JSON.parse(r.getContentText() || '{}'); if (r.getResponseCode() !== 200 || j.errors) throw new Error('Monday : ' + r.getContentText().slice(0, 200)); return j.data;
+}
+/* Lancé toutes les minutes : traite les demandes « survey_monday_attente_*.json » déposées par le générateur. */
+function envoyerMondayEnAttente() {
+  if (!jetonMonday()) return;
+  var verrou = LockService.getScriptLock(); if (!verrou.tryLock(500)) return;
+  try {
+    var it = DriveApp.searchFiles('title contains "survey_monday_attente_" and trashed = false'), faits = 0;
+    while (it.hasNext() && faits < 2) {
+      var f = it.next(), m = /^survey_monday_attente_(\d{6,})_(\d{14})\.json$/.exec(f.getName()); if (!m) continue;
+      faits++;
+      try {
+        var d = JSON.parse(f.getBlob().getDataAsString('UTF-8'));
+        if (d.format !== 'survey-monday' || String(d.com) !== m[1] || !d.pdf) throw new Error('demande illisible');
+        var pdf = DriveApp.getFileById(d.pdf), photos = [], dossier = null;
+        if (d.releve) { try { var ps = DriveApp.getFileById(d.releve).getParents(); if (ps.hasNext()) dossier = ps.next(); } catch (e0) { dossier = null; } }
+        if (dossier) {
+          var fs = dossier.getFiles();
+          while (fs.hasNext()) { var x = fs.next(); if (/^image\//.test(x.getMimeType())) photos.push(x); }
+          photos.sort(function (a, b) { var sa = /^Photo-supplementaire/i.test(a.getName()) ? 1 : 0, sb = /^Photo-supplementaire/i.test(b.getName()) ? 1 : 0; return sa - sb || (a.getName() < b.getName() ? -1 : 1); });
+          try { pdf.moveTo(dossier); } catch (e1) { /* le PDF reste à la racine, sans conséquence */ }
+        }
+        var titre = 'Survey reçu du poseur · ' + propre(d.pr) + ' ' + propre(d.site);
+        if (d.proj) {
+          mondayFichier(d.proj, pdf.getBlob());
+          photos.forEach(function (p) { mondayFichier(d.proj, p.getBlob()); });
+        } else {
+          var u = mondayGql('mutation { create_update (item_id: ' + Number(d.com) + ', body: "' + (titre + ' : PDF rempli et ' + photos.length + ' photo(s) en pièces jointes. Aucun projet PROJ - SUIVI lié à ce dossier.').replace(/"/g, '\\"') + '") { id } }');
+          var uid = u && u.create_update && u.create_update.id;
+          mondayFichier(null, pdf.getBlob(), uid);
+          photos.forEach(function (p) { mondayFichier(null, p.getBlob(), uid); });
+        }
+        f.setName('survey_monday_ok_' + m[1] + '_' + m[2] + '_' + (photos.length + 1) + 'f.json');
+      } catch (err) {
+        f.setName('survey_monday_erreur_' + m[1] + '_' + m[2] + '.json');
+        try { MailApp.sendEmail(Session.getEffectiveUser().getEmail(), 'Survey non envoyé dans Monday · ' + m[1], 'Le survey n’a pas pu être déposé dans Monday : ' + err.message + '.\n\nRelance « Envoyer dans Monday » depuis le générateur, ou dépose le PDF à la main.'); } catch (e3) { /* rien */ }
+      }
+      try { f.moveTo(sousDossier(sousDossier(DriveApp.getRootFolder(), DOSSIER), MON_TRAITES)); } catch (e2) { /* reste en place */ }
+    }
+  } finally { verrou.releaseLock(); }
+}
+/* Toutes les minutes : formulaires à mettre en ligne, puis surveys à envoyer dans Monday. */
+function toutesLesMinutes() {
+  try { publierEnAttente(); } catch (e) { /* une erreur n'empêche pas l'autre tâche */ }
+  try { envoyerMondayEnAttente(); } catch (e) { /* idem */ }
+}
+
 /* À lancer une fois à la main (bouton Exécuter) après avoir rangé le jeton GitHub : vérifie l'accès et programme la mise en ligne. */
 function installer() {
   autoriser();
+  if (jetonMonday()) { var me = mondayGql('query { me { name } }'); Logger.log('Clé Monday valide : ' + (me && me.me && me.me.name)); }
+  else Logger.log('Pas de clé MONDAY_TOKEN : l’envoi dans Monday restera inactif.');
   if (!jeton()) throw new Error('Jeton absent : Paramètres du projet > Propriétés du script > ajouter GITHUB_TOKEN.');
   var r = gh('get', 'r');
   if (r.getResponseCode() !== 200) throw new Error('Le jeton ne donne pas accès au dépôt ' + DEPOT + ' (code ' + r.getResponseCode() + '). Vérifie qu’il a le droit « Contents : Read and write » sur ce dépôt.');
   majSuivi(function (E) { /* simple réécriture : prouve que l'écriture fonctionne */ });
-  ScriptApp.getProjectTriggers().forEach(function (t) { if (t.getHandlerFunction() === 'publierEnAttente') ScriptApp.deleteTrigger(t); });
-  ScriptApp.newTrigger('publierEnAttente').timeBased().everyMinutes(1).create();
+  ScriptApp.getProjectTriggers().forEach(function (t) { if (['publierEnAttente', 'toutesLesMinutes'].indexOf(t.getHandlerFunction()) >= 0) ScriptApp.deleteTrigger(t); });
+  ScriptApp.newTrigger('toutesLesMinutes').timeBased().everyMinutes(1).create();
   Logger.log('Installation terminée : accès GitHub vérifié, page de suivi réécrite, mise en ligne programmée toutes les minutes.');
 }
 
