@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-03T06:49:23.553Z",
+ "majLe": "2026-12-10T10:29:30.337Z",
  "verifieLe": "2026-12-03T07:50:00+01:00",
  "auto": false,
  "dossiers": [
@@ -162,6 +162,18 @@
    "lien": "wv52qdefig2mqxxw",
    "points": 15,
    "zones": 1,
+   "totems": 0,
+   "recu": null
+  },
+  {
+   "pr": "PR-002666",
+   "site": "Zolpan Hyeres",
+   "enseigne": "Cromology",
+   "adresse": "170 Chem. de la Villette, 83400 Hyères",
+   "v": 1,
+   "lien": "sysvcnudnszv6va3",
+   "points": 75,
+   "zones": 5,
    "totems": 0,
    "recu": null
   },

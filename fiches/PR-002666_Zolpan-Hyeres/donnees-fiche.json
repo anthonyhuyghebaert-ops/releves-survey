@@ -1,0 +1,1498 @@
+{
+ "format": "fiche-survey",
+ "schema": 1,
+ "moteur": 11,
+ "exporteLe": "2026-12-10T10:28:09.617Z",
+ "fiche": {
+  "id": "mxheig1bp6w6dc",
+  "version": 1,
+  "empreinte": "fae2f37",
+  "pr": "PR-002666",
+  "dossier": "CROMOLOGY - ZOLPAN HYERES - ENSEIGNES",
+  "enseigne": "Cromology",
+  "enseigneExistante": "",
+  "site": "Zolpan Hyeres",
+  "adresse": "170 Chem. de la Villette, 83400 Hyères",
+  "date": "",
+  "poseur": "",
+  "priorite": "",
+  "envoiPhotos": "",
+  "photosWeb": false,
+  "lien": "sysvcnudnszv6va3",
+  "url": "https://anthonyhuyghebaert-ops.github.io/releves-survey/r/sysvcnudnszv6va3/"
+ },
+ "unite": "mm",
+ "repere": "pixels de la photo d’origine, origine en haut à gauche",
+ "photos": [
+  {
+   "id": "mxhemxsd3mwjv4",
+   "rang": 1,
+   "libelle": "vue 1",
+   "w": 312,
+   "h": 640
+  },
+  {
+   "id": "mxhemxu434y8hl",
+   "rang": 2,
+   "libelle": "vue 2",
+   "w": 1546,
+   "h": 526
+  }
+ ],
+ "zones": [
+  {
+   "id": "mxhencvwkdo8yx",
+   "numero": 1,
+   "code": "Z1",
+   "nom": "",
+   "titre": "vue 1",
+   "proposee": false,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mxhemxsd3mwjv4",
+     "x": 64,
+     "y": 28,
+     "w": 188,
+     "h": 564
+    }
+   ],
+   "elements": [
+    {
+     "id": "mxhenw51wduspu",
+     "genre": "cote",
+     "rang": 1,
+     "code": "L1",
+     "ref": "Z1 · L1",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxsd3mwjv4",
+     "position": {
+      "x1": 83,
+      "y1": 115,
+      "x2": 223,
+      "y2": 97
+     }
+    },
+    {
+     "id": "mxheo0tersenr9",
+     "genre": "cote",
+     "rang": 2,
+     "code": "L2",
+     "ref": "Z1 · L2",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxsd3mwjv4",
+     "position": {
+      "x1": 93,
+      "y1": 138,
+      "x2": 211,
+      "y2": 124
+     }
+    },
+    {
+     "id": "mxheolewhbft30",
+     "genre": "cote",
+     "rang": 3,
+     "code": "L3",
+     "ref": "Z1 · L3",
+     "type": "Largeur",
+     "libelle": "Largeur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxsd3mwjv4",
+     "position": {
+      "x1": 100,
+      "y1": 229,
+      "x2": 206,
+      "y2": 221
+     }
+    },
+    {
+     "id": "mxheof54n6kpnl",
+     "genre": "cote",
+     "rang": 4,
+     "code": "H1",
+     "ref": "Z1 · H1",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxsd3mwjv4",
+     "position": {
+      "x1": 88,
+      "y1": 60,
+      "x2": 86,
+      "y2": 552
+     }
+    },
+    {
+     "id": "mxheorgm98ylii",
+     "genre": "cote",
+     "rang": 5,
+     "code": "H2",
+     "ref": "Z1 · H2",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxsd3mwjv4",
+     "position": {
+      "x1": 192,
+      "y1": 202,
+      "x2": 192,
+      "y2": 62
+     }
+    },
+    {
+     "id": "mxheow8nvzgb10",
+     "genre": "cote",
+     "rang": 6,
+     "code": "H3",
+     "ref": "Z1 · H3",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxsd3mwjv4",
+     "position": {
+      "x1": 208,
+      "y1": 84,
+      "x2": 209,
+      "y2": 180
+     }
+    },
+    {
+     "id": "mxhep1s2u50xih",
+     "genre": "cote",
+     "rang": 7,
+     "code": "H4",
+     "ref": "Z1 · H4",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxsd3mwjv4",
+     "position": {
+      "x1": 209,
+      "y1": 184,
+      "x2": 209,
+      "y2": 224
+     }
+    },
+    {
+     "id": "mxhep8yirtjy2w",
+     "genre": "cote",
+     "rang": 8,
+     "code": "H5",
+     "ref": "Z1 · H5",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxsd3mwjv4",
+     "position": {
+      "x1": 210,
+      "y1": 229,
+      "x2": 211,
+      "y2": 369
+     }
+    },
+    {
+     "id": "mxhepdrwfirn23",
+     "genre": "cote",
+     "rang": 9,
+     "code": "H6",
+     "ref": "Z1 · H6",
+     "type": "Hauteur",
+     "libelle": "Hauteur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxsd3mwjv4",
+     "position": {
+      "x1": 211,
+      "y1": 375,
+      "x2": 215,
+      "y2": 525
+     }
+    },
+    {
+     "id": "mxhepy8dfia4e6",
+     "genre": "cote",
+     "rang": 10,
+     "code": "E1",
+     "ref": "Z1 · E1",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxsd3mwjv4",
+     "position": {
+      "x1": 219,
+      "y1": 274,
+      "x2": 230,
+      "y2": 270
+     }
+    },
+    {
+     "id": "mxheq1cdfz5j2n",
+     "genre": "cote",
+     "rang": 11,
+     "code": "E2",
+     "ref": "Z1 · E2",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxsd3mwjv4",
+     "position": {
+      "x1": 226,
+      "y1": 334,
+      "x2": 214,
+      "y2": 335
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mxhemxu434y8hl-0",
+   "numero": 2,
+   "code": "Z2",
+   "nom": "",
+   "titre": "vue 2",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mxhemxu434y8hl",
+     "x": 123,
+     "y": 150,
+     "w": 512,
+     "h": 173
+    }
+   ],
+   "elements": [
+    {
+     "id": "mxheqz5w7di25r",
+     "genre": "cote",
+     "rang": 1,
+     "code": "E1",
+     "ref": "Z2 · E1",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 158,
+      "y1": 256,
+      "x2": 200,
+      "y2": 257
+     }
+    },
+    {
+     "id": "mxher1qih4em83",
+     "genre": "cote",
+     "rang": 2,
+     "code": "E2",
+     "ref": "Z2 · E2",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 171,
+      "y1": 207,
+      "x2": 176,
+      "y2": 290
+     }
+    },
+    {
+     "id": "mxher4k1zmvi7t",
+     "genre": "cote",
+     "rang": 3,
+     "code": "E3",
+     "ref": "Z2 · E3",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 154,
+      "y1": 193,
+      "x2": 198,
+      "y2": 194
+     }
+    },
+    {
+     "id": "mxher6uli11oux",
+     "genre": "cote",
+     "rang": 4,
+     "code": "E4",
+     "ref": "Z2 · E4",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 163,
+      "y1": 186,
+      "x2": 163,
+      "y2": 205
+     }
+    },
+    {
+     "id": "mxherb5jhy7lkf",
+     "genre": "cote",
+     "rang": 5,
+     "code": "E5",
+     "ref": "Z2 · E5",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 205,
+      "y1": 237,
+      "x2": 293,
+      "y2": 236
+     }
+    },
+    {
+     "id": "mxherdnxcp93ny",
+     "genre": "cote",
+     "rang": 6,
+     "code": "E6",
+     "ref": "Z2 · E6",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 259,
+      "y1": 206,
+      "x2": 259,
+      "y2": 288
+     }
+    },
+    {
+     "id": "mxhergrs7bdl9l",
+     "genre": "cote",
+     "rang": 7,
+     "code": "E7",
+     "ref": "Z2 · E7",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 243,
+      "y1": 200,
+      "x2": 243,
+      "y2": 182
+     }
+    },
+    {
+     "id": "mxherj56dy9df7",
+     "genre": "cote",
+     "rang": 8,
+     "code": "E8",
+     "ref": "Z2 · E8",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 205,
+      "y1": 194,
+      "x2": 289,
+      "y2": 193
+     }
+    },
+    {
+     "id": "mxherl3xkh04gr",
+     "genre": "cote",
+     "rang": 9,
+     "code": "E9",
+     "ref": "Z2 · E9",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 295,
+      "y1": 195,
+      "x2": 336,
+      "y2": 195
+     }
+    },
+    {
+     "id": "mxhernfv2w66pm",
+     "genre": "cote",
+     "rang": 10,
+     "code": "E10",
+     "ref": "Z2 · E10",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 329,
+      "y1": 183,
+      "x2": 330,
+      "y2": 202
+     }
+    },
+    {
+     "id": "mxherqjztzh801",
+     "genre": "cote",
+     "rang": 11,
+     "code": "E11",
+     "ref": "Z2 · E11",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 297,
+      "y1": 255,
+      "x2": 343,
+      "y2": 254
+     }
+    },
+    {
+     "id": "mxhersjvyc2jfr",
+     "genre": "cote",
+     "rang": 12,
+     "code": "E12",
+     "ref": "Z2 · E12",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 303,
+      "y1": 206,
+      "x2": 306,
+      "y2": 292
+     }
+    },
+    {
+     "id": "mxheryhxlw96ha",
+     "genre": "cote",
+     "rang": 13,
+     "code": "E13",
+     "ref": "Z2 · E13",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 403,
+      "y1": 191,
+      "x2": 447,
+      "y2": 191
+     }
+    },
+    {
+     "id": "mxhes0jlpoj9ne",
+     "genre": "cote",
+     "rang": 14,
+     "code": "E14",
+     "ref": "Z2 · E14",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 412,
+      "y1": 184,
+      "x2": 412,
+      "y2": 202
+     }
+    },
+    {
+     "id": "mxhes25pejqhlu",
+     "genre": "cote",
+     "rang": 15,
+     "code": "E15",
+     "ref": "Z2 · E15",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 400,
+      "y1": 229,
+      "x2": 448,
+      "y2": 229
+     }
+    },
+    {
+     "id": "mxhes44qun3yo6",
+     "genre": "cote",
+     "rang": 16,
+     "code": "E16",
+     "ref": "Z2 · E16",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 434,
+      "y1": 205,
+      "x2": 428,
+      "y2": 288
+     }
+    },
+    {
+     "id": "mxhes5zfpksa51",
+     "genre": "cote",
+     "rang": 17,
+     "code": "E17",
+     "ref": "Z2 · E17",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 455,
+      "y1": 190,
+      "x2": 549,
+      "y2": 190
+     }
+    },
+    {
+     "id": "mxhes7t1yxp5ba",
+     "genre": "cote",
+     "rang": 18,
+     "code": "E18",
+     "ref": "Z2 · E18",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 525,
+      "y1": 183,
+      "x2": 526,
+      "y2": 203
+     }
+    },
+    {
+     "id": "mxhes9xh9p9b7j",
+     "genre": "cote",
+     "rang": 19,
+     "code": "E19",
+     "ref": "Z2 · E19",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "Mesurer la largeur des huisseries.",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 457,
+      "y1": 237,
+      "x2": 548,
+      "y2": 235
+     }
+    },
+    {
+     "id": "mxhesc9aspdkrq",
+     "genre": "cote",
+     "rang": 20,
+     "code": "E20",
+     "ref": "Z2 · E20",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 480,
+      "y1": 206,
+      "x2": 479,
+      "y2": 285
+     }
+    },
+    {
+     "id": "mxhesf0oyoveme",
+     "genre": "cote",
+     "rang": 21,
+     "code": "E21",
+     "ref": "Z2 · E21",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 553,
+      "y1": 221,
+      "x2": 603,
+      "y2": 221
+     }
+    },
+    {
+     "id": "mxhesh1nwk3eoa",
+     "genre": "cote",
+     "rang": 22,
+     "code": "E22",
+     "ref": "Z2 · E22",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 590,
+      "y1": 206,
+      "x2": 590,
+      "y2": 288
+     }
+    },
+    {
+     "id": "mxhesir1g880ba",
+     "genre": "cote",
+     "rang": 23,
+     "code": "E23",
+     "ref": "Z2 · E23",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 583,
+      "y1": 200,
+      "x2": 583,
+      "y2": 181
+     }
+    },
+    {
+     "id": "mxhesk6thxv9wu",
+     "genre": "cote",
+     "rang": 24,
+     "code": "E24",
+     "ref": "Z2 · E24",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 556,
+      "y1": 192,
+      "x2": 604,
+      "y2": 194
+     }
+    },
+    {
+     "id": "mxheweyxlmuxee",
+     "genre": "question",
+     "rang": 25,
+     "code": "Q1",
+     "ref": "Z2 · Q1",
+     "numero": 1,
+     "libelle": "Mesurer la largeur des huisseries.",
+     "attendu": "choix",
+     "choix": [
+      "Mesures faites",
+      "Pas encore fait",
+      "Accès impossible"
+     ],
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x": 200,
+      "y": 218
+     }
+    },
+    {
+     "id": "mxhexf3dd7g0gh",
+     "genre": "question",
+     "rang": 26,
+     "code": "Q2",
+     "ref": "Z2 · Q2",
+     "numero": 2,
+     "libelle": "Mesurer la largeur des huisseries.",
+     "attendu": "choix",
+     "choix": [
+      "Mesures faites",
+      "Pas encore fait",
+      "Accès impossible"
+     ],
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x": 458,
+      "y": 212
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mxhemxu434y8hl-1",
+   "numero": 3,
+   "code": "Z3",
+   "nom": "",
+   "titre": "vue 2",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mxhemxu434y8hl",
+     "x": 652,
+     "y": 149,
+     "w": 210,
+     "h": 179
+    }
+   ],
+   "elements": [
+    {
+     "id": "mxhespjwcm6yip",
+     "genre": "cote",
+     "rang": 1,
+     "code": "E1",
+     "ref": "Z3 · E1",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 685,
+      "y1": 223,
+      "x2": 732,
+      "y2": 222
+     }
+    },
+    {
+     "id": "mxhesrcdyrzss2",
+     "genre": "cote",
+     "rang": 2,
+     "code": "E2",
+     "ref": "Z3 · E2",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 739,
+      "y1": 226,
+      "x2": 830,
+      "y2": 224
+     }
+    },
+    {
+     "id": "mxhest8hjp8gew",
+     "genre": "cote",
+     "rang": 3,
+     "code": "E3",
+     "ref": "Z3 · E3",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "Mesurer la largeur des huisseries.",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 756,
+      "y1": 206,
+      "x2": 757,
+      "y2": 292
+     }
+    },
+    {
+     "id": "mxhesv2o15xqsz",
+     "genre": "cote",
+     "rang": 4,
+     "code": "E4",
+     "ref": "Z3 · E4",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 701,
+      "y1": 206,
+      "x2": 699,
+      "y2": 292
+     }
+    },
+    {
+     "id": "mxhesx7yy6hqd5",
+     "genre": "cote",
+     "rang": 5,
+     "code": "E5",
+     "ref": "Z3 · E5",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 715,
+      "y1": 200,
+      "x2": 717,
+      "y2": 180
+     }
+    },
+    {
+     "id": "mxhesz4zf4rshd",
+     "genre": "cote",
+     "rang": 6,
+     "code": "E6",
+     "ref": "Z3 · E6",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 683,
+      "y1": 193,
+      "x2": 727,
+      "y2": 194
+     }
+    },
+    {
+     "id": "mxhet0v2zl0l3p",
+     "genre": "cote",
+     "rang": 7,
+     "code": "E7",
+     "ref": "Z3 · E7",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 739,
+      "y1": 192,
+      "x2": 831,
+      "y2": 190
+     }
+    },
+    {
+     "id": "mxhetfpvowwg7l",
+     "genre": "cote",
+     "rang": 8,
+     "code": "E8",
+     "ref": "Z3 · E8",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 807,
+      "y1": 181,
+      "x2": 806,
+      "y2": 203
+     }
+    },
+    {
+     "id": "mxhexmop6ixd7p",
+     "genre": "question",
+     "rang": 9,
+     "code": "Q3",
+     "ref": "Z3 · Q3",
+     "numero": 3,
+     "libelle": "Mesurer la largeur des huisseries.",
+     "attendu": "choix",
+     "choix": [
+      "Mesures faites",
+      "Pas encore fait",
+      "Accès impossible"
+     ],
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x": 738,
+      "y": 283
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mxhemxu434y8hl-2",
+   "numero": 4,
+   "code": "Z4",
+   "nom": "",
+   "titre": "vue 2",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mxhemxu434y8hl",
+     "x": 864,
+     "y": 144,
+     "w": 293,
+     "h": 180
+    }
+   ],
+   "elements": [
+    {
+     "id": "mxhetkotsj6ivn",
+     "genre": "cote",
+     "rang": 1,
+     "code": "E1",
+     "ref": "Z4 · E1",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 895,
+      "y1": 242,
+      "x2": 951,
+      "y2": 244
+     }
+    },
+    {
+     "id": "mxhetmv6mvmglx",
+     "genre": "cote",
+     "rang": 2,
+     "code": "E2",
+     "ref": "Z4 · E2",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 934,
+      "y1": 202,
+      "x2": 933,
+      "y2": 293
+     }
+    },
+    {
+     "id": "mxhetpo0zm133k",
+     "genre": "cote",
+     "rang": 3,
+     "code": "E3",
+     "ref": "Z4 · E3",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 936,
+      "y1": 195,
+      "x2": 937,
+      "y2": 179
+     }
+    },
+    {
+     "id": "mxhetrj9w0j6ta",
+     "genre": "cote",
+     "rang": 4,
+     "code": "E4",
+     "ref": "Z4 · E4",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 897,
+      "y1": 188,
+      "x2": 950,
+      "y2": 187
+     }
+    },
+    {
+     "id": "mxhetuichljpjg",
+     "genre": "cote",
+     "rang": 5,
+     "code": "E5",
+     "ref": "Z4 · E5",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 958,
+      "y1": 185,
+      "x2": 1062,
+      "y2": 188
+     }
+    },
+    {
+     "id": "mxhetwjtyf7foq",
+     "genre": "cote",
+     "rang": 6,
+     "code": "E6",
+     "ref": "Z4 · E6",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1041,
+      "y1": 175,
+      "x2": 1041,
+      "y2": 196
+     }
+    },
+    {
+     "id": "mxhetz0l608mtg",
+     "genre": "cote",
+     "rang": 7,
+     "code": "E7",
+     "ref": "Z4 · E7",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 959,
+      "y1": 232,
+      "x2": 1061,
+      "y2": 233
+     }
+    },
+    {
+     "id": "mxheu2a1ntr7z4",
+     "genre": "cote",
+     "rang": 8,
+     "code": "E8",
+     "ref": "Z4 · E8",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 983,
+      "y1": 203,
+      "x2": 984,
+      "y2": 292
+     }
+    },
+    {
+     "id": "mxheu4lv6365gp",
+     "genre": "cote",
+     "rang": 9,
+     "code": "E9",
+     "ref": "Z4 · E9",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1071,
+      "y1": 227,
+      "x2": 1126,
+      "y2": 228
+     }
+    },
+    {
+     "id": "mxheu6to5r9qx0",
+     "genre": "cote",
+     "rang": 10,
+     "code": "E10",
+     "ref": "Z4 · E10",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1110,
+      "y1": 203,
+      "x2": 1111,
+      "y2": 292
+     }
+    },
+    {
+     "id": "mxheu9xzgfe4nb",
+     "genre": "cote",
+     "rang": 11,
+     "code": "E11",
+     "ref": "Z4 · E11",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1092,
+      "y1": 198,
+      "x2": 1091,
+      "y2": 177
+     }
+    },
+    {
+     "id": "mxheuc4pkvpal8",
+     "genre": "cote",
+     "rang": 12,
+     "code": "E12",
+     "ref": "Z4 · E12",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1068,
+      "y1": 185,
+      "x2": 1123,
+      "y2": 189
+     }
+    },
+    {
+     "id": "mxhexs77hlg95j",
+     "genre": "question",
+     "rang": 13,
+     "code": "Q4",
+     "ref": "Z4 · Q4",
+     "numero": 4,
+     "libelle": "Mesurer la largeur des huisseries.",
+     "attendu": "texte",
+     "choix": [],
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x": 1056,
+      "y": 267
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto-mxhemxu434y8hl-3",
+   "numero": 5,
+   "code": "Z5",
+   "nom": "",
+   "titre": "vue 2",
+   "proposee": true,
+   "ensemble": false,
+   "totem": false,
+   "vues": [
+    {
+     "photo": "mxhemxu434y8hl",
+     "x": 1169,
+     "y": 143,
+     "w": 301,
+     "h": 195
+    }
+   ],
+   "elements": [
+    {
+     "id": "mxheui4r5mpt3b",
+     "genre": "cote",
+     "rang": 1,
+     "code": "E1",
+     "ref": "Z5 · E1",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1201,
+      "y1": 230,
+      "x2": 1258,
+      "y2": 230
+     }
+    },
+    {
+     "id": "mxheuk8t8p1mje",
+     "genre": "cote",
+     "rang": 2,
+     "code": "E2",
+     "ref": "Z5 · E2",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1210,
+      "y1": 204,
+      "x2": 1211,
+      "y2": 299
+     }
+    },
+    {
+     "id": "mxheumgp7em8yn",
+     "genre": "cote",
+     "rang": 3,
+     "code": "E3",
+     "ref": "Z5 · E3",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1239,
+      "y1": 195,
+      "x2": 1241,
+      "y2": 175
+     }
+    },
+    {
+     "id": "mxheuoivozlr1u",
+     "genre": "cote",
+     "rang": 4,
+     "code": "E4",
+     "ref": "Z5 · E4",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1200,
+      "y1": 187,
+      "x2": 1260,
+      "y2": 187
+     }
+    },
+    {
+     "id": "mxhevwamt6h4xi",
+     "genre": "cote",
+     "rang": 5,
+     "code": "E5",
+     "ref": "Z5 · E5",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1266,
+      "y1": 187,
+      "x2": 1374,
+      "y2": 186
+     }
+    },
+    {
+     "id": "mxhevxhsqgpdli",
+     "genre": "cote",
+     "rang": 6,
+     "code": "E6",
+     "ref": "Z5 · E6",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1353,
+      "y1": 177,
+      "x2": 1353,
+      "y2": 199
+     }
+    },
+    {
+     "id": "mxhevzeaibddci",
+     "genre": "cote",
+     "rang": 7,
+     "code": "E7",
+     "ref": "Z5 · E7",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1261,
+      "y1": 244,
+      "x2": 1316,
+      "y2": 245
+     }
+    },
+    {
+     "id": "mxhew0mkrlbwov",
+     "genre": "cote",
+     "rang": 8,
+     "code": "E8",
+     "ref": "Z5 · E8",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1284,
+      "y1": 203,
+      "x2": 1280,
+      "y2": 303
+     }
+    },
+    {
+     "id": "mxhew1vlvyie1c",
+     "genre": "cote",
+     "rang": 9,
+     "code": "E9",
+     "ref": "Z5 · E9",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1322,
+      "y1": 226,
+      "x2": 1373,
+      "y2": 225
+     }
+    },
+    {
+     "id": "mxhew3dverlhyh",
+     "genre": "cote",
+     "rang": 10,
+     "code": "E10",
+     "ref": "Z5 · E10",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1351,
+      "y1": 202,
+      "x2": 1346,
+      "y2": 305
+     }
+    },
+    {
+     "id": "mxhew4y9072763",
+     "genre": "cote",
+     "rang": 11,
+     "code": "E11",
+     "ref": "Z5 · E11",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1374,
+      "y1": 246,
+      "x2": 1432,
+      "y2": 247
+     }
+    },
+    {
+     "id": "mxhew6en2ckhfv",
+     "genre": "cote",
+     "rang": 12,
+     "code": "E12",
+     "ref": "Z5 · E12",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1402,
+      "y1": 205,
+      "x2": 1398,
+      "y2": 307
+     }
+    },
+    {
+     "id": "mxhew7sytxw3j0",
+     "genre": "cote",
+     "rang": 13,
+     "code": "E13",
+     "ref": "Z5 · E13",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1405,
+      "y1": 192,
+      "x2": 1402,
+      "y2": 174
+     }
+    },
+    {
+     "id": "mxhew9pw5jrlaa",
+     "genre": "cote",
+     "rang": 14,
+     "code": "E14",
+     "ref": "Z5 · E14",
+     "type": "Épaisseur",
+     "libelle": "Épaisseur",
+     "consigne": "",
+     "unite": "mm",
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x1": 1381,
+      "y1": 185,
+      "x2": 1439,
+      "y2": 186
+     }
+    },
+    {
+     "id": "mxhey4uy97kqck",
+     "genre": "question",
+     "rang": 15,
+     "code": "Q5",
+     "ref": "Z5 · Q5",
+     "numero": 5,
+     "libelle": "Mesurer la largeur des huisseries.",
+     "attendu": "choix",
+     "choix": [
+      "Mesures faites",
+      "Pas encore fait",
+      "Accès impossible"
+     ],
+     "photo": "mxhemxu434y8hl",
+     "position": {
+      "x": 1308,
+      "y": 221
+     }
+    }
+   ]
+  }
+ ],
+ "cablageGeneral": {
+  "id": "cablage-general",
+  "libelle": "Câblage et arrivées électriques",
+  "champs": [
+   {
+    "id": "a_retenir",
+    "libelle": "À retenir (coffret, passage des câbles…)",
+    "unite": ""
+   }
+  ]
+ }
+}
